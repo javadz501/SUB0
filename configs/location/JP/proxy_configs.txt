@@ -2,7 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1M2RlYTUwNjNkZmY0NWU0OTYxZmI5Y2JhNWQzZjgzYQ@104.105.136.111:1080#SS 🇯🇵 AEAD [1080]
-
 hysteria2://Yuike2026cat@43.130.234.128:8443?sni=43-130-234-128.sslip.io#Hysteria2 🇯🇵 QUIC [8443]
 
