@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://Yuike2026cat@43.130.234.128:8443?sni=43-130-234-128.sslip.io#Hysteria2 🇯🇵 QUIC [8443]
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@85.234.83.253:443?security=tls&encryption=none&insecure=0&host=kuruish.org&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#VLESS 🇯🇵 TLS [443]
 

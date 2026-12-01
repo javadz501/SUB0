@@ -2,7 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.176.12:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+vless://076799f8-d922-4bf1-805d-e758e6eb925f@free.server.darknetlk.com:443?security=tls&type=tcp&sni=free.server.darknetlk.com&fp=chrome#VLESS 🇸🇬 TLS+UTLS [443]
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@56.10.145.63:443?insecure=1&sni=www.bing.com&pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#Hysteria2 🇸🇬 QUIC [443]
+vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?security=reality&encryption=none&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=07a66150eac3db28#VLESS 🇸🇬 REALITY+PBK+SID+UTLS [2053]
+
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.176.12:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
 
