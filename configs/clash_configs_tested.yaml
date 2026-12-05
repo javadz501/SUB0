@@ -78,7 +78,41 @@
   },
   "proxies": [
     {
-      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
+      "name": "VLESS 🇷🇺 RAW+REALITY+PBK+VISION+UTLS [443] #1",
+      "type": "vless",
+      "server": "82.202.177.107",
+      "port": 443,
+      "uuid": "008b075f-7e6a-4671-ba93-37a6659d4be3",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "smart-api01.burevestnik.io",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ",
+        "short-id": ""
+      }
+    },
+    {
+      "name": "VLESS 🇷🇺 REALITY+PBK+VISION+UTLS [443] #2",
+      "type": "vless",
+      "server": "smart-api01.burevestnik.io",
+      "port": 443,
+      "uuid": "008b075f-7e6a-4671-ba93-37a6659d4be3",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "smart-api01.burevestnik.io",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ",
+        "short-id": ""
+      }
+    },
+    {
+      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #5",
       "type": "vless",
       "server": "147.45.61.144",
       "port": 443,
@@ -95,11 +129,11 @@
       }
     },
     {
-      "name": "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
+      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #6",
       "type": "vless",
-      "server": "82.118.22.161",
+      "server": "47.253.226.114",
       "port": 443,
-      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "tls": true,
@@ -107,12 +141,12 @@
       "skip-cert-verify": false,
       "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-        "short-id": "fa3ea655619a3e78"
+        "public-key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+        "short-id": ""
       }
     },
     {
-      "name": "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #3",
+      "name": "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #7",
       "type": "vless",
       "server": "212.227.235.66",
       "port": 2053,
@@ -128,23 +162,7 @@
       }
     },
     {
-      "name": "VLESS 🇸🇬 TLS+UTLS [443] #4",
-      "type": "vless",
-      "server": "172.104.55.246",
-      "port": 443,
-      "uuid": "076799f8-d922-4bf1-805d-e758e6eb925f",
-      "network": "tcp",
-      "tls": true,
-      "servername": "free.server.darknetlk.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #5",
+      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #8",
       "type": "vless",
       "server": "38.145.220.193",
       "port": 443,
@@ -161,44 +179,99 @@
       }
     },
     {
-      "name": "VLESS 🇧🇪 GRPC+TLS+UTLS [443] #7",
+      "name": "VLESS 🇪🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #11",
       "type": "vless",
-      "server": "2.27.244.54",
+      "server": "46.28.71.247",
       "port": 443,
-      "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "mobile.api.Event"
-      },
+      "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
       "tls": true,
-      "servername": "pl4.mediacorp.fyi",
+      "servername": "www.cloudflare.com",
       "skip-cert-verify": false,
       "client-fingerprint": "firefox",
-      "alpn": [
-        "h2"
-      ]
-    },
-    {
-      "name": "VLESS 🇩🇪 GRPC+REALITY+PBK+SID [443] #8",
-      "type": "vless",
-      "server": "main.novaencrypt.com",
-      "port": 443,
-      "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "api.v1.StreamService"
-      },
-      "tls": true,
-      "servername": "main.novaencrypt.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "_wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs",
-        "short-id": "a2c90a606765ae2f"
+        "public-key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+        "short-id": "0dfc23fe80778c00"
       }
     },
     {
-      "name": "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #13",
+      "name": "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #12",
+      "type": "vless",
+      "server": "159.89.87.21",
+      "port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "aws.amazon.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+        "short-id": ""
+      }
+    },
+    {
+      "name": "VLESS 🇫🇮 WS+TLS+UTLS [993] #13",
+      "type": "vless",
+      "server": "89.167.2.185",
+      "port": 993,
+      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/",
+        "headers": {
+          "Host": "89.167.2.185"
+        }
+      },
+      "tls": true,
+      "servername": "ifi1.modemjibi.com.",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "alpn": [
+        "http/1.1"
+      ]
+    },
+    {
+      "name": "VLESS 🇫🇮 WS+TLS+UTLS [993] #14",
+      "type": "vless",
+      "server": "ifi1.modemjibi.com",
+      "port": 993,
+      "uuid": "17ead557-8407-42ae-b9a1-f11a869f99c6",
+      "network": "ws",
+      "ws-opts": {
+        "path": "/",
+        "headers": {
+          "Host": "ifi1.modemjibi.com"
+        }
+      },
+      "tls": true,
+      "servername": "ifi1.modemjibi.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "alpn": [
+        "http/1.1"
+      ]
+    },
+    {
+      "name": "VLESS 🇭🇰 REALITY+PBK+SID+UTLS [443] #15",
+      "type": "vless",
+      "server": "55661dt.nl9.hopnode.icu",
+      "port": 443,
+      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+      "network": "tcp",
+      "tls": true,
+      "servername": "55661dt.nl9.hopnode.icu",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
+        "short-id": "e1fe01eaac657173"
+      }
+    },
+    {
+      "name": "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #16",
       "type": "vless",
       "server": "178.172.227.124",
       "port": 10444,
@@ -215,7 +288,58 @@
       }
     },
     {
-      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #15",
+      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #17",
+      "type": "vless",
+      "server": "195.211.98.43",
+      "port": 443,
+      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "www.cloudflare.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
+        "short-id": "9c56fddf237e8eaf"
+      }
+    },
+    {
+      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #18",
+      "type": "vless",
+      "server": "177.3.216.57",
+      "port": 443,
+      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "tradingview.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
+        "short-id": "8f3c6e2a1b5d4f09"
+      }
+    },
+    {
+      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #19",
+      "type": "vless",
+      "server": "leviko-de7255.shopingggg.ir",
+      "port": 443,
+      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "tradingview.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
+        "short-id": "8f3c6e2a1b5d4f09"
+      }
+    },
+    {
+      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #20",
       "type": "vless",
       "server": "185.95.231.156",
       "port": 443,
@@ -232,31 +356,15 @@
       }
     },
     {
-      "name": "SS 🇭🇰 2022+BLAKE3 [8388] #1",
+      "name": "SS 🇵🇱 AEAD [51628] #1",
       "type": "ss",
-      "server": "27.124.5.86",
-      "port": 8388,
-      "cipher": "2022-blake3-aes-256-gcm",
-      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [443] #2",
-      "type": "ss",
-      "server": "108.181.124.226",
-      "port": 443,
+      "server": "156.67.120.205",
+      "port": 51628,
       "cipher": "chacha20-ietf-poly1305",
-      "password": "6daLqV3AjUb3"
+      "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
     },
     {
-      "name": "SS 🇺🇸 AEAD [443] #3",
-      "type": "ss",
-      "server": "108.181.88.2",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "6yzcGxLalx0T"
-    },
-    {
-      "name": "SS 🇫🇷 AEAD [443] #5",
+      "name": "SS 🇫🇷 AEAD [443] #2",
       "type": "ss",
       "server": "23.162.152.245",
       "port": 443,
@@ -264,7 +372,7 @@
       "password": "ySGkGhr2sKHV"
     },
     {
-      "name": "SS 🇺🇸 AEAD [23331] #6",
+      "name": "SS 🇺🇸 AEAD [23331] #3",
       "type": "ss",
       "server": "198.46.171.187",
       "port": 23331,
@@ -272,7 +380,7 @@
       "password": "A6034C4106C14A54EBB79A3F9B843297"
     },
     {
-      "name": "SS 🇦🇹 AEAD [8388] #7",
+      "name": "SS 🇦🇹 AEAD [8388] #4",
       "type": "ss",
       "server": "152.53.1.57",
       "port": 8388,
@@ -280,12 +388,36 @@
       "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
-      "name": "SS 🇺🇸 AEAD [443] #8",
+      "name": "SS 🇺🇸 AEAD [443] #5",
       "type": "ss",
       "server": "67.220.73.247",
       "port": 443,
       "cipher": "chacha20-ietf-poly1305",
       "password": "DGjtV63aPW3E"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [28960] #6",
+      "type": "ss",
+      "server": "138.197.89.234",
+      "port": 28960,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
+    },
+    {
+      "name": "SS 🇦🇱 AEAD [43558] #7",
+      "type": "ss",
+      "server": "130.49.189.158",
+      "port": 43558,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "name": "SS 🇩🇪 AEAD [8388] #8",
+      "type": "ss",
+      "server": "57.129.113.16",
+      "port": 8388,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "NcAXc0UZI6yQJE1p8QmOv8"
     },
     {
       "name": "SS 🇳🇱 AEAD [8080] #9",
@@ -304,7 +436,23 @@
       "password": "QCXDxuDlTTMD7jtgHUjIoj"
     },
     {
-      "name": "Hysteria2 🇳🇱 QUIC [42848] #2",
+      "name": "SS 🇺🇸 AEAD [443] #11",
+      "type": "ss",
+      "server": "136.176.66.193",
+      "port": 443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "SWBJ2eOCrLJkAAA"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [443] #12",
+      "type": "ss",
+      "server": "38.99.82.34",
+      "port": 443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "TyWIy6paiFUX"
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [42848] #1",
       "type": "hysteria2",
       "server": "171.22.183.158",
       "port": 42848,
@@ -313,7 +461,7 @@
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇵🇱 QUIC [42848] #3",
+      "name": "Hysteria2 🇵🇱 QUIC [42848] #2",
       "type": "hysteria2",
       "server": "91.211.27.231",
       "port": 42848,
@@ -322,292 +470,163 @@
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #12",
+      "name": "Hysteria2 🇺🇸 QUIC [8443] #10",
       "type": "hysteria2",
-      "server": "5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
-      "sni": "5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com",
+      "server": "47.89.232.46",
+      "port": 8443,
+      "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
+      "sni": "hysteria2.local",
+      "skip-cert-verify": true
+    },
+    {
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #24",
+      "type": "hysteria2",
+      "server": "128.254.186.146",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "off",
+      "skip-cert-verify": true
+    },
+    {
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #25",
+      "type": "hysteria2",
+      "server": "128.254.186.163",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #14",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #26",
       "type": "hysteria2",
-      "server": "b92c4c9e-tpneo0-tphvvu-gacy.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
-      "sni": "b92c4c9e-tpneo0-tphvvu-gacy.sg7.hyhuawei.com",
+      "server": "128.254.186.190",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #19",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #27",
       "type": "hysteria2",
-      "server": "07789c48-tpneo0-tqgocx-1plv4.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "28213b50-7ed5-11ee-add6-f23c91369f2d",
-      "sni": "07789c48-tpneo0-tqgocx-1plv4.nw4.hyhuawei.com",
+      "server": "128.254.186.213",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #22",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #28",
       "type": "hysteria2",
-      "server": "cd09688e-tpneo0-twnp5a-ahsb.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d",
-      "sni": "cd09688e-tpneo0-twnp5a-ahsb.sg7.hyhuawei.com",
+      "server": "128.254.186.222",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #30",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #29",
       "type": "hysteria2",
-      "server": "54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "31676725-b0fd-fed2-c857-2da8ce5a6e4f",
-      "sni": "54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com",
+      "server": "128.254.186.38",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
       "skip-cert-verify": false
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #31",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #30",
       "type": "hysteria2",
-      "server": "25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "336501b6-51d2-11ee-a993-f23c9164ca5d",
-      "sni": "25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "128.254.186.82",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "127.0.0.1",
+      "skip-cert-verify": true
     },
     {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #32",
+      "name": "Hysteria2 🇺🇸 QUIC [13337] #31",
       "type": "hysteria2",
-      "server": "69d9117a-tpneo0-uaf248-1c9em.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "336501b6-51d2-11ee-a993-f23c9164ca5d",
-      "sni": "69d9117a-tpneo0-uaf248-1c9em.sg7.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "uk-tube-01.stre4m.net",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "127.0.0.1",
+      "skip-cert-verify": true
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #36",
+      "name": "Hysteria2 🇹🇼 QUIC [443] #43",
       "type": "hysteria2",
-      "server": "198dba04-tpneo0-u093mf-1mina.nw4.hyhuawei.com",
+      "server": "103.115.109.49",
       "port": 443,
-      "password": "367e233c-2f54-11ee-9ae1-f23c9164ca5d",
-      "sni": "198dba04-tpneo0-u093mf-1mina.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #37",
-      "type": "hysteria2",
-      "server": "2fa8cd30-tpneo0-u093mf-1mina.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "367e233c-2f54-11ee-9ae1-f23c9164ca5d",
-      "sni": "2fa8cd30-tpneo0-u093mf-1mina.sg7.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #41",
-      "type": "hysteria2",
-      "server": "cfcda062-tpneo0-u4ai7k-z7a1.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "3bd247a8-993e-11ec-a8bf-f23c91cfbbc9",
-      "sni": "cfcda062-tpneo0-u4ai7k-z7a1.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #43",
-      "type": "hysteria2",
-      "server": "1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "3be8cba8-b721-11ec-8b04-f23c91cfbbc9",
-      "sni": "1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com",
-      "skip-cert-verify": false
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "sni": "https://t.me/oneclickvpnkeys",
+      "skip-cert-verify": true
     },
     {
       "name": "Hysteria2 🇭🇰 QUIC [443] #45",
       "type": "hysteria2",
-      "server": "9d4994ed-tpneo0-twuk0i-1hzyr.nw4.hyhuawei.com",
+      "server": "202.146.222.29",
       "port": 443,
-      "password": "3be8cba8-b721-11ec-8b04-f23c91cfbbc9",
-      "sni": "9d4994ed-tpneo0-twuk0i-1hzyr.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "sni": "202.146.222.29",
+      "skip-cert-verify": true
     },
     {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #47",
+      "name": "Hysteria2 🇹🇼 QUIC [443] #49",
       "type": "hysteria2",
-      "server": "c1f25bdb-tmm5c0-tmj4pk-1kcpe.sg7.hyhuawei.com",
+      "server": "vpn-tw-002.fastervpn.world",
       "port": 443,
-      "password": "3f514ea2-4662-11ed-a8bf-f23c91cfbbc9",
-      "sni": "c1f25bdb-tmm5c0-tmj4pk-1kcpe.sg7.hyhuawei.com",
-      "skip-cert-verify": false
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "sni": "127.0.0.1",
+      "skip-cert-verify": true
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #48",
+      "name": "Hysteria2 🇳🇱 QUIC+OBFS [8443] #50",
       "type": "hysteria2",
-      "server": "203.198.86.142",
-      "port": 443,
-      "password": "3fed19ea-1671-11f0-bd2e-f23c9164ca5d",
-      "sni": "bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "51.15.19.206",
+      "port": 8443,
+      "password": "HowdyHysteria2023w0W",
+      "sni": "vkvd127.mycdn.me",
+      "skip-cert-verify": true,
+      "obfs": "salamander",
+      "obfs-password": "HysteriaHowdy"
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #49",
+      "name": "Hysteria2 🇳🇱 QUIC+OBFS [8443] #51",
       "type": "hysteria2",
-      "server": "26227f83-tpneo0-twj07b-fm2v.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "3fed19ea-1671-11f0-bd2e-f23c9164ca5d",
-      "sni": "26227f83-tpneo0-twj07b-fm2v.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "hysteria.udpgw.com",
+      "port": 8443,
+      "password": "HowdyHysteria2023w0W",
+      "sni": "sni-here.com",
+      "skip-cert-verify": true,
+      "obfs": "salamander",
+      "obfs-password": "HysteriaHowdy"
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #52",
+      "name": "Hysteria2 🇦🇺 QUIC+OBFS [20000] #78",
       "type": "hysteria2",
-      "server": "bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "3fed19ea-1671-11f0-bd2e-f23c9164ca5d",
-      "sni": "bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "159.13.55.48",
+      "port": 20000,
+      "password": "b42d90fa667942aebc734d60",
+      "sni": "hy2-au2.whuiy.xyz",
+      "skip-cert-verify": false,
+      "obfs": "salamander",
+      "obfs-password": "b42d90fa667942aebc734d60"
     },
     {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #53",
+      "name": "Hysteria2 🇸🇪 QUIC [443] #91",
       "type": "hysteria2",
-      "server": "fd3cfea7-tpneo0-twj07b-fm2v.sg7.hyhuawei.com",
+      "server": "promo.betust.net",
       "port": 443,
-      "password": "3fed19ea-1671-11f0-bd2e-f23c9164ca5d",
-      "sni": "fd3cfea7-tpneo0-twj07b-fm2v.sg7.hyhuawei.com",
-      "skip-cert-verify": false
+      "password": "d4ca9415f0eac7897472e1e5b86d2e96",
+      "sni": "promo.betust.net",
+      "skip-cert-verify": true
     },
     {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #55",
+      "name": "Hysteria2 🇫🇷 QUIC [22000] #94",
       "type": "hysteria2",
-      "server": "cdee86d8-tpneo0-tsr0am-z93q.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "40639730-e027-11ea-87ad-f23c913c8d2b",
-      "sni": "cdee86d8-tpneo0-tsr0am-z93q.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #58",
-      "type": "hysteria2",
-      "server": "b9555132-tpneo0-u0aht1-1rz5s.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "40e084d6-0316-11f0-90e2-f23c913c8d2b",
-      "sni": "b9555132-tpneo0-u0aht1-1rz5s.sg7.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇷🇺 QUIC [11592] #59",
-      "type": "hysteria2",
-      "server": "103.88.243.142",
-      "port": 11592,
-      "password": "41edb44c8e",
-      "sni": "srv-17e124.21freedom.net",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #62",
-      "type": "hysteria2",
-      "server": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "460749c2-bcef-11ee-89fc-f23c913c8d2b",
-      "sni": "0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #64",
-      "type": "hysteria2",
-      "server": "911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "460749c2-bcef-11ee-89fc-f23c913c8d2b",
-      "sni": "911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #69",
-      "type": "hysteria2",
-      "server": "aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "526a1128-7487-11ee-9bca-f23c913c8d2b",
-      "sni": "aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #70",
-      "type": "hysteria2",
-      "server": "d38a8fb8-tpneo0-tpw4i4-1pckg.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "526a1128-7487-11ee-9bca-f23c913c8d2b",
-      "sni": "d38a8fb8-tpneo0-tpw4i4-1pckg.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #73",
-      "type": "hysteria2",
-      "server": "d858e4fb-tpneo0-tpda83-1lkbs.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "5a4c13ae-6673-11ee-a149-f23c9164ca5d",
-      "sni": "d858e4fb-tpneo0-tpda83-1lkbs.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #74",
-      "type": "hysteria2",
-      "server": "7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "5acc7a7c-d7ea-11eb-8673-f23c9164ca5d",
-      "sni": "7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #76",
-      "type": "hysteria2",
-      "server": "0d309893-tpp9c0-tvvhcz-tl32.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b",
-      "sni": "0d309893-tpp9c0-tvvhcz-tl32.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #78",
-      "type": "hysteria2",
-      "server": "a4c15874-tmm5c0-tvvhcz-tl32.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b",
-      "sni": "a4c15874-tmm5c0-tvvhcz-tl32.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #84",
-      "type": "hysteria2",
-      "server": "1c97b7ec-tpneo0-tzxeoy-hns7.sg7.hyhuawei.com",
-      "port": 443,
-      "password": "6857f1bc-f27b-11ea-87ad-f23c913c8d2b",
-      "sni": "1c97b7ec-tpneo0-tzxeoy-hns7.sg7.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #85",
-      "type": "hysteria2",
-      "server": "ec12f682-tpneo0-tzxeoy-hns7.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "6857f1bc-f27b-11ea-87ad-f23c913c8d2b",
-      "sni": "ec12f682-tpneo0-tzxeoy-hns7.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #90",
-      "type": "hysteria2",
-      "server": "9e766788-tpneo0-tw2fdz-1s824.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "6d4abac0-86e6-11ef-83cc-f23c913c8d2b",
-      "sni": "9e766788-tpneo0-tw2fdz-1s824.nw4.hyhuawei.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇭🇰 QUIC [443] #91",
-      "type": "hysteria2",
-      "server": "12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com",
-      "port": 443,
-      "password": "6ddb6a68-d5f5-ca30-3943-cf0c9876d50c",
-      "sni": "12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com",
-      "skip-cert-verify": false
+      "server": "62.210.124.146",
+      "port": 22000,
+      "password": "dongtaiwang.com",
+      "sni": "www.microsoft.com",
+      "skip-cert-verify": true
     }
   ],
   "proxy-groups": [
@@ -616,58 +635,53 @@
       "type": "select",
       "proxies": [
         "🚀 Best Ping",
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
-        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
-        "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #3",
-        "VLESS 🇸🇬 TLS+UTLS [443] #4",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #5",
-        "VLESS 🇧🇪 GRPC+TLS+UTLS [443] #7",
-        "VLESS 🇩🇪 GRPC+REALITY+PBK+SID [443] #8",
-        "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #13",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #15",
-        "SS 🇭🇰 2022+BLAKE3 [8388] #1",
-        "SS 🇳🇱 AEAD [443] #2",
-        "SS 🇺🇸 AEAD [443] #3",
-        "SS 🇫🇷 AEAD [443] #5",
-        "SS 🇺🇸 AEAD [23331] #6",
-        "SS 🇦🇹 AEAD [8388] #7",
-        "SS 🇺🇸 AEAD [443] #8",
+        "VLESS 🇷🇺 RAW+REALITY+PBK+VISION+UTLS [443] #1",
+        "VLESS 🇷🇺 REALITY+PBK+VISION+UTLS [443] #2",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #5",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #6",
+        "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #7",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #8",
+        "VLESS 🇪🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #11",
+        "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #12",
+        "VLESS 🇫🇮 WS+TLS+UTLS [993] #13",
+        "VLESS 🇫🇮 WS+TLS+UTLS [993] #14",
+        "VLESS 🇭🇰 REALITY+PBK+SID+UTLS [443] #15",
+        "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #16",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #17",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #18",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #19",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #20",
+        "SS 🇵🇱 AEAD [51628] #1",
+        "SS 🇫🇷 AEAD [443] #2",
+        "SS 🇺🇸 AEAD [23331] #3",
+        "SS 🇦🇹 AEAD [8388] #4",
+        "SS 🇺🇸 AEAD [443] #5",
+        "SS 🇺🇸 AEAD [28960] #6",
+        "SS 🇦🇱 AEAD [43558] #7",
+        "SS 🇩🇪 AEAD [8388] #8",
         "SS 🇳🇱 AEAD [8080] #9",
         "SS 🇳🇱 AEAD [8080] #10",
-        "Hysteria2 🇳🇱 QUIC [42848] #2",
-        "Hysteria2 🇵🇱 QUIC [42848] #3",
-        "Hysteria2 🇭🇰 QUIC [443] #12",
-        "Hysteria2 🇸🇬 QUIC [443] #14",
-        "Hysteria2 🇭🇰 QUIC [443] #19",
-        "Hysteria2 🇸🇬 QUIC [443] #22",
-        "Hysteria2 🇭🇰 QUIC [443] #30",
-        "Hysteria2 🇭🇰 QUIC [443] #31",
-        "Hysteria2 🇸🇬 QUIC [443] #32",
-        "Hysteria2 🇭🇰 QUIC [443] #36",
-        "Hysteria2 🇸🇬 QUIC [443] #37",
-        "Hysteria2 🇭🇰 QUIC [443] #41",
-        "Hysteria2 🇸🇬 QUIC [443] #43",
+        "SS 🇺🇸 AEAD [443] #11",
+        "SS 🇺🇸 AEAD [443] #12",
+        "Hysteria2 🇳🇱 QUIC [42848] #1",
+        "Hysteria2 🇵🇱 QUIC [42848] #2",
+        "Hysteria2 🇺🇸 QUIC [8443] #10",
+        "Hysteria2 🇺🇸 QUIC [13337] #24",
+        "Hysteria2 🇺🇸 QUIC [13337] #25",
+        "Hysteria2 🇺🇸 QUIC [13337] #26",
+        "Hysteria2 🇺🇸 QUIC [13337] #27",
+        "Hysteria2 🇺🇸 QUIC [13337] #28",
+        "Hysteria2 🇺🇸 QUIC [13337] #29",
+        "Hysteria2 🇺🇸 QUIC [13337] #30",
+        "Hysteria2 🇺🇸 QUIC [13337] #31",
+        "Hysteria2 🇹🇼 QUIC [443] #43",
         "Hysteria2 🇭🇰 QUIC [443] #45",
-        "Hysteria2 🇸🇬 QUIC [443] #47",
-        "Hysteria2 🇭🇰 QUIC [443] #48",
-        "Hysteria2 🇭🇰 QUIC [443] #49",
-        "Hysteria2 🇭🇰 QUIC [443] #52",
-        "Hysteria2 🇸🇬 QUIC [443] #53",
-        "Hysteria2 🇭🇰 QUIC [443] #55",
-        "Hysteria2 🇸🇬 QUIC [443] #58",
-        "Hysteria2 🇷🇺 QUIC [11592] #59",
-        "Hysteria2 🇭🇰 QUIC [443] #62",
-        "Hysteria2 🇸🇬 QUIC [443] #64",
-        "Hysteria2 🇭🇰 QUIC [443] #69",
-        "Hysteria2 🇭🇰 QUIC [443] #70",
-        "Hysteria2 🇭🇰 QUIC [443] #73",
-        "Hysteria2 🇭🇰 QUIC [443] #74",
-        "Hysteria2 🇭🇰 QUIC [443] #76",
-        "Hysteria2 🇭🇰 QUIC [443] #78",
-        "Hysteria2 🇸🇬 QUIC [443] #84",
-        "Hysteria2 🇭🇰 QUIC [443] #85",
-        "Hysteria2 🇭🇰 QUIC [443] #90",
-        "Hysteria2 🇭🇰 QUIC [443] #91",
+        "Hysteria2 🇹🇼 QUIC [443] #49",
+        "Hysteria2 🇳🇱 QUIC+OBFS [8443] #50",
+        "Hysteria2 🇳🇱 QUIC+OBFS [8443] #51",
+        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #78",
+        "Hysteria2 🇸🇪 QUIC [443] #91",
+        "Hysteria2 🇫🇷 QUIC [22000] #94",
         "DIRECT"
       ]
     },
@@ -675,58 +689,53 @@
       "name": "🚀 Best Ping",
       "type": "url-test",
       "proxies": [
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
-        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
-        "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #3",
-        "VLESS 🇸🇬 TLS+UTLS [443] #4",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #5",
-        "VLESS 🇧🇪 GRPC+TLS+UTLS [443] #7",
-        "VLESS 🇩🇪 GRPC+REALITY+PBK+SID [443] #8",
-        "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #13",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #15",
-        "SS 🇭🇰 2022+BLAKE3 [8388] #1",
-        "SS 🇳🇱 AEAD [443] #2",
-        "SS 🇺🇸 AEAD [443] #3",
-        "SS 🇫🇷 AEAD [443] #5",
-        "SS 🇺🇸 AEAD [23331] #6",
-        "SS 🇦🇹 AEAD [8388] #7",
-        "SS 🇺🇸 AEAD [443] #8",
+        "VLESS 🇷🇺 RAW+REALITY+PBK+VISION+UTLS [443] #1",
+        "VLESS 🇷🇺 REALITY+PBK+VISION+UTLS [443] #2",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #5",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #6",
+        "VLESS 🇺🇸 REALITY+PBK+SID+UTLS [2053] #7",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #8",
+        "VLESS 🇪🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #11",
+        "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #12",
+        "VLESS 🇫🇮 WS+TLS+UTLS [993] #13",
+        "VLESS 🇫🇮 WS+TLS+UTLS [993] #14",
+        "VLESS 🇭🇰 REALITY+PBK+SID+UTLS [443] #15",
+        "VLESS 🇧🇾 REALITY+PBK+SID+VISION [10444] #16",
+        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #17",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #18",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #19",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443] #20",
+        "SS 🇵🇱 AEAD [51628] #1",
+        "SS 🇫🇷 AEAD [443] #2",
+        "SS 🇺🇸 AEAD [23331] #3",
+        "SS 🇦🇹 AEAD [8388] #4",
+        "SS 🇺🇸 AEAD [443] #5",
+        "SS 🇺🇸 AEAD [28960] #6",
+        "SS 🇦🇱 AEAD [43558] #7",
+        "SS 🇩🇪 AEAD [8388] #8",
         "SS 🇳🇱 AEAD [8080] #9",
         "SS 🇳🇱 AEAD [8080] #10",
-        "Hysteria2 🇳🇱 QUIC [42848] #2",
-        "Hysteria2 🇵🇱 QUIC [42848] #3",
-        "Hysteria2 🇭🇰 QUIC [443] #12",
-        "Hysteria2 🇸🇬 QUIC [443] #14",
-        "Hysteria2 🇭🇰 QUIC [443] #19",
-        "Hysteria2 🇸🇬 QUIC [443] #22",
-        "Hysteria2 🇭🇰 QUIC [443] #30",
-        "Hysteria2 🇭🇰 QUIC [443] #31",
-        "Hysteria2 🇸🇬 QUIC [443] #32",
-        "Hysteria2 🇭🇰 QUIC [443] #36",
-        "Hysteria2 🇸🇬 QUIC [443] #37",
-        "Hysteria2 🇭🇰 QUIC [443] #41",
-        "Hysteria2 🇸🇬 QUIC [443] #43",
+        "SS 🇺🇸 AEAD [443] #11",
+        "SS 🇺🇸 AEAD [443] #12",
+        "Hysteria2 🇳🇱 QUIC [42848] #1",
+        "Hysteria2 🇵🇱 QUIC [42848] #2",
+        "Hysteria2 🇺🇸 QUIC [8443] #10",
+        "Hysteria2 🇺🇸 QUIC [13337] #24",
+        "Hysteria2 🇺🇸 QUIC [13337] #25",
+        "Hysteria2 🇺🇸 QUIC [13337] #26",
+        "Hysteria2 🇺🇸 QUIC [13337] #27",
+        "Hysteria2 🇺🇸 QUIC [13337] #28",
+        "Hysteria2 🇺🇸 QUIC [13337] #29",
+        "Hysteria2 🇺🇸 QUIC [13337] #30",
+        "Hysteria2 🇺🇸 QUIC [13337] #31",
+        "Hysteria2 🇹🇼 QUIC [443] #43",
         "Hysteria2 🇭🇰 QUIC [443] #45",
-        "Hysteria2 🇸🇬 QUIC [443] #47",
-        "Hysteria2 🇭🇰 QUIC [443] #48",
-        "Hysteria2 🇭🇰 QUIC [443] #49",
-        "Hysteria2 🇭🇰 QUIC [443] #52",
-        "Hysteria2 🇸🇬 QUIC [443] #53",
-        "Hysteria2 🇭🇰 QUIC [443] #55",
-        "Hysteria2 🇸🇬 QUIC [443] #58",
-        "Hysteria2 🇷🇺 QUIC [11592] #59",
-        "Hysteria2 🇭🇰 QUIC [443] #62",
-        "Hysteria2 🇸🇬 QUIC [443] #64",
-        "Hysteria2 🇭🇰 QUIC [443] #69",
-        "Hysteria2 🇭🇰 QUIC [443] #70",
-        "Hysteria2 🇭🇰 QUIC [443] #73",
-        "Hysteria2 🇭🇰 QUIC [443] #74",
-        "Hysteria2 🇭🇰 QUIC [443] #76",
-        "Hysteria2 🇭🇰 QUIC [443] #78",
-        "Hysteria2 🇸🇬 QUIC [443] #84",
-        "Hysteria2 🇭🇰 QUIC [443] #85",
-        "Hysteria2 🇭🇰 QUIC [443] #90",
-        "Hysteria2 🇭🇰 QUIC [443] #91"
+        "Hysteria2 🇹🇼 QUIC [443] #49",
+        "Hysteria2 🇳🇱 QUIC+OBFS [8443] #50",
+        "Hysteria2 🇳🇱 QUIC+OBFS [8443] #51",
+        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #78",
+        "Hysteria2 🇸🇪 QUIC [443] #91",
+        "Hysteria2 🇫🇷 QUIC [22000] #94"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 180,

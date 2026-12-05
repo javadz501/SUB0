@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0bd8c571-79e9-413a-8d82-e59ee8654834@2.27.244.54:443?security=tls&sni=pl4.mediacorp.fyi&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&encryption=none#VLESS 🇧🇪 GRPC+TLS+UTLS [443]
-

@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443?insecure=1&sni=se-213-165-32-210.sslip.io#Hysteria2 🇸🇪 QUIC [8443]
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#Hysteria2 🇸🇪 QUIC [443]
 
