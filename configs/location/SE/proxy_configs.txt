@@ -2,5 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#Hysteria2 🇸🇪 QUIC [443]
+vless://0e9f8f09-0750-4d49-ad76-715d8efc6682@94.228.169.99:443?encryption=none&flow=xtls-rprx-vision&pbk=8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng&security=reality&sid=70e62276c8cbe1e4&sni=www.google.com&type=tcp#VLESS 🇸🇪 REALITY+PBK+SID+VISION [443]
+
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#Hysteria2 🇸🇪 QUIC [443]
 

@@ -2,7 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?security=reality&encryption=none&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=07a66150eac3db28#VLESS 🇸🇬 REALITY+PBK+SID+UTLS [2053]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3NzBiYTdmOWNlZTk0ODUxOGNiN2QxN2I2ODdlMDU0Mg@172.237.73.233:1080#SS 🇸🇬 AEAD [1080]
+
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.176.12:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@47.129.156.138:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+hysteria2://UTMHi2CdZDhmWKEeBcdL9r3q@156.59.254.122:443?insecure=1&sni=sg.zen.fastline0927.com#Hysteria2 🇸🇬 QUIC [443]
 
