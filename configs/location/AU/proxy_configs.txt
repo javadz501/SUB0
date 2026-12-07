@@ -2,3 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+hysteria2://8b1faf91-b14b-49fb-8b48-5e836d1969ce@192.9.179.140:51000?insecure=1&sni=cn.cremedelamer.com&obfs=&obfs-password=#Hysteria2 🇦🇺 QUIC [51000]
+

@@ -4,3 +4,7 @@
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NmQxM2ExYzllMzM0ZjZiOWUwMzczZGU3MGM1MTg0Nw@172.237.13.73:1080#SS 🇯🇵 AEAD [1080]
 
+hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp4.1card.cc:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇯🇵 QUIC [443]
+
+hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp7.1card.cc:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇯🇵 QUIC [443]
+
