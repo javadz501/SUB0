@@ -2,9 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&encryption=none&pbk=RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.cloudconsole.ru&sid=d16188300cd57a53#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [443]
+vless://1424f95b-c05f-43c8-b43c-6eb6c8f87066@185.248.143.193:443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=safari&security=tls&sni=guoshuaitkdg2.chujunwenhua.cc&type=tcp#VLESS 🇩🇪 TLS+VISION+UTLS [443]
 
-vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?encryption=none&flow=xtls-rprx-vision&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&type=tcp#VLESS 🇩🇪 REALITY+PBK+SID+VISION [443]
+vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@de-fra-2.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=/&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#VLESS 🇩🇪 GRPC+REALITY+PBK+SID+UTLS [8443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCTkR0VTkxeDhlT2dleEg5Zm5rV0FBPT0@62.60.217.179:5201#SS 🇩🇪 AEAD [5201]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 

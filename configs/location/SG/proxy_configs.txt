@@ -4,7 +4,9 @@
 
 vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?security=reality&encryption=none&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=07a66150eac3db28#VLESS 🇸🇬 REALITY+PBK+SID+UTLS [2053]
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.176.12:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMDQyZmY4NWZkY2Q0MTc1OTZiNDkyNDI0ODYzMjgxOQ@sg-telegram-khp25-viber-09773510813.premiumx.giize.com:1080#SS 🇸🇬 AEAD [1080]
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@47.128.242.185:443?insecure=1&sni=www.bing.com&pinSHA256=c1fd40941f919b5c7896244097f22d9d958e625cd958b75f34ccfa42181f50b2#Hysteria2 🇸🇬 QUIC [443]
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.214.208.169:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.77.252.163:443?insecure=1&sni=www.bing.com&pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#Hysteria2 🇸🇬 QUIC [443]
 

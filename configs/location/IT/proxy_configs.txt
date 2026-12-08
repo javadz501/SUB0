@@ -2,11 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://01fa380c-ca14-4f22-9a1c-073103bafbae@185.119.19.174:443?security=reality&type=tcp&sni=ru.investing.com&fp=firefox&flow=xtls-rprx-vision&sid=a72c9a8e8ab585b0&pbk=DIlZGHEdX4CPmtoF-7zSHpL53w7et-t_-wJUv7NP2go#VLESS 🇮🇹 REALITY+PBK+SID+VISION+UTLS [443]
-
 hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.162:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#Hysteria2 🇮🇹 QUIC [8443]
 
 hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.163:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#Hysteria2 🇮🇹 QUIC [8443]
-
-hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-it2.251313.xyz:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇮🇹 QUIC [443]
 

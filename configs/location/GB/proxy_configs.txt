@@ -2,11 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://1a5906da-d10b-45d1-a74b-c01716e6a899@157.228.182.174:47443?security=reality&type=tcp&sni=gateway.icloud.com&fp=safari&flow=xtls-rprx-vision&sid=16a2b3c4d5e6f708&pbk=rUVMdgpr8jwM4R_SEVraLl7daVpqaXy8LuhCYyhWrng#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [47443]
-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyUlh0bmNSbXhPQ1BuTkp2cjlFMktv@89.125.151.127:443#SS 🇬🇧 AEAD [443]
-
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?sni=ch.alderfield.apruxdomain.xyz#Hysteria2 🇬🇧 QUIC [443]
-
-hysteria2://GINMlzqF714JjlUQCjeh1i4i@87.86.94.121:62315?insecure=1#Hysteria2 🇬🇧 QUIC [62315]
 
