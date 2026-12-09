@@ -2,11 +2,15 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://100cfbe2-afd5-40cf-84df-063b010ee759@194.233.67.103:2053?security=reality&encryption=none&pbk=un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=07a66150eac3db28#VLESS 🇸🇬 REALITY+PBK+SID+UTLS [2053]
+hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=off&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [50160]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozMDQyZmY4NWZkY2Q0MTc1OTZiNDkyNDI0ODYzMjgxOQ@sg-telegram-khp25-viber-09773510813.premiumx.giize.com:1080#SS 🇸🇬 AEAD [1080]
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [443]
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.214.208.169:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiVk1lc3Mg8J+HuPCfh6wgVExTIFsxMjcwXSIsICJhZGQiOiAiMTQ5Ljg4LjEwNy41MSIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgIm5hbWUiOiAiMDkxNS1MaW5rLTQ5In0=
 
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@52.77.252.163:443?insecure=1&sni=www.bing.com&pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#Hysteria2 🇸🇬 QUIC [443]
+vmess://eyJ2IjogbnVsbCwgInBzIjogIlZNZXNzIPCfh7jwn4esIFsxODAwMF0iLCAiYWRkIjogIjE0OS44OC4yMy4yMDciLCAicG9ydCI6IDE4MDAwLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogInd3MTEubGV2aWtvZ2pnZmRkLmlyIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJub25lIiwgInNuaSI6IG51bGwsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7jwn4esIFNHIDEifQ==
+
+vmess://eyJ2IjogbnVsbCwgInBzIjogIlZNZXNzIPCfh7jwn4esIFRMUyBbMTI3MF0iLCAiYWRkIjogIjE0OS44OC4xMDcuNTEiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICLwn4e48J+HrCBTRyAyIn0=
+
+vmess://eyJ2IjogbnVsbCwgInBzIjogIlZNZXNzIPCfh7jwn4esIFdTIFs1NDMyN10iLCAiYWRkIjogIjguMjIyLjE3Mi4xNDYiLCAicG9ydCI6IDU0MzI3LCAiaWQiOiAiOGEzZDAzYmMtOWIzNS00M2I0LWQ5MDEtYzg1MzFmMmJiYzZkIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAiIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvcGFnZXMiLCAidGxzIjogIm5vbmUiLCAic25pIjogbnVsbCwgImZwIjogbnVsbCwgIm5hbWUiOiAi8J+HuPCfh6wgU0cgNiJ9
 
