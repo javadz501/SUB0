@@ -78,24 +78,7 @@
   },
   "proxies": [
     {
-      "name": "VLESS 🇱🇻 RAW+REALITY+PBK+SID+VISION+UTLS [443] #1",
-      "type": "vless",
-      "server": "195.123.213.28",
-      "port": 443,
-      "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "tls": true,
-      "servername": "www.cloudflare.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo",
-        "short-id": "5c256336e3b673fa"
-      }
-    },
-    {
-      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #2",
+      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
       "type": "vless",
       "server": "147.45.61.144",
       "port": 443,
@@ -112,7 +95,7 @@
       }
     },
     {
-      "name": "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #3",
+      "name": "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
       "type": "vless",
       "server": "82.118.22.161",
       "port": 443,
@@ -129,24 +112,58 @@
       }
     },
     {
-      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #4",
+      "name": "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #3",
       "type": "vless",
-      "server": "47.253.226.114",
+      "server": "144.31.150.19",
       "port": 443,
-      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "tls": true,
-      "servername": "www.cloudflare.com",
+      "servername": "fi-outgress.cdn.msemse.ru",
       "skip-cert-verify": false,
       "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-        "short-id": ""
+        "public-key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+        "short-id": "56cf3d9448b626bf"
       }
     },
     {
-      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #5",
+      "name": "VLESS 🇷🇺 RAW+REALITY+PBK+SID+VISION+UTLS [9443] #4",
+      "type": "vless",
+      "server": "188.225.33.242",
+      "port": 9443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "smotrim.ru",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
+        "short-id": "a72e90b4"
+      }
+    },
+    {
+      "name": "VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443] #5",
+      "type": "vless",
+      "server": "swi-mws.msemse.ru",
+      "port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "swi-mws.msemse.ru",
+      "skip-cert-verify": false,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw",
+        "short-id": "eb13cdb2a5bce514"
+      }
+    },
+    {
+      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #6",
       "type": "vless",
       "server": "38.145.220.193",
       "port": 443,
@@ -163,7 +180,24 @@
       }
     },
     {
-      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #8",
+      "name": "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #10",
+      "type": "vless",
+      "server": "159.89.87.21",
+      "port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "aws.amazon.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+        "short-id": ""
+      }
+    },
+    {
+      "name": "VLESS 🇯🇵 REALITY+PBK+SID+VISION [443] #12",
       "type": "vless",
       "server": "23.175.24.80",
       "port": 443,
@@ -180,40 +214,41 @@
       }
     },
     {
-      "name": "VLESS 🇺🇦 REALITY+PBK+SID+UTLS [443] #9",
+      "name": "VLESS 🇩🇪 REALITY+PBK+SID+VISION [443] #13",
       "type": "vless",
-      "server": "55661dt.nl9.hopnode.icu",
+      "server": "151.241.173.174",
       "port": 443,
-      "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-      "network": "tcp",
-      "tls": true,
-      "servername": "55661dt.nl9.hopnode.icu",
-      "skip-cert-verify": false,
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-        "short-id": "e1fe01eaac657173"
-      }
-    },
-    {
-      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #10",
-      "type": "vless",
-      "server": "195.211.98.43",
-      "port": 443,
-      "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
+      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "tls": true,
-      "servername": "www.cloudflare.com",
+      "servername": "www.apple.com",
       "skip-cert-verify": false,
-      "client-fingerprint": "firefox",
+      "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-        "short-id": "9c56fddf237e8eaf"
+        "public-key": "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU",
+        "short-id": "e868a1491c7bbafe"
       }
     },
     {
-      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #11",
+      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #15",
+      "type": "vless",
+      "server": "2.27.12.161",
+      "port": 443,
+      "uuid": "1b62ebfb-0329-42c5-b26c-358c9efa8a14",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "www.bing.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
+        "short-id": "be7988e8"
+      }
+    },
+    {
+      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #16",
       "type": "vless",
       "server": "nl-egl-1.opentun.net",
       "port": 443,
@@ -230,7 +265,24 @@
       }
     },
     {
-      "name": "VLESS 🇹🇷 REALITY+PBK+SID+VISION+UTLS [443] #13",
+      "name": "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #18",
+      "type": "vless",
+      "server": "77.83.247.149",
+      "port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "tls": true,
+      "servername": "www.cloudflare.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+        "short-id": "1b430b2d"
+      }
+    },
+    {
+      "name": "VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443] #19",
       "type": "vless",
       "server": "178.254.168.56",
       "port": 443,
@@ -247,126 +299,20 @@
       }
     },
     {
-      "name": "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #15",
+      "name": "VLESS 🇮🇹 REALITY+PBK+SID+VISION [443] #20",
       "type": "vless",
-      "server": "78.159.240.11",
-      "port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "grpc"
-      },
-      "tls": true,
-      "servername": "passport.yandex.ru",
-      "skip-cert-verify": false,
-      "client-fingerprint": "ios",
-      "reality-opts": {
-        "public-key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-        "short-id": ""
-      }
-    },
-    {
-      "name": "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #16",
-      "type": "vless",
-      "server": "78.159.246.83",
-      "port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
-      "network": "grpc",
-      "grpc-opts": {
-        "grpc-service-name": "grpc"
-      },
-      "tls": true,
-      "servername": "passport.yandex.ru",
-      "skip-cert-verify": false,
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-        "short-id": ""
-      }
-    },
-    {
-      "name": "VLESS 🇨🇭 RAW+REALITY+PBK+SID+VISION+UTLS [443] #19",
-      "type": "vless",
-      "server": "45.90.59.15",
+      "server": "172.213.240.54",
       "port": 443,
-      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "uuid": "385773c5-dcda-436f-a271-7226ec6da178",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "tls": true,
-      "servername": "www.cloudflare.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "random",
-      "reality-opts": {
-        "public-key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
-        "short-id": "19253fae84102271"
-      }
-    },
-    {
-      "name": "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [23576] #21",
-      "type": "vless",
-      "server": "15.204.97.216",
-      "port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "tls": true,
-      "servername": "fuck.rkn",
+      "servername": "dl.google.com",
       "skip-cert-verify": false,
       "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-        "short-id": "01"
-      }
-    },
-    {
-      "name": "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #22",
-      "type": "vless",
-      "server": "15.204.97.219",
-      "port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "tls": true,
-      "servername": "fuck.rkn",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-        "short-id": "01"
-      }
-    },
-    {
-      "name": "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #23",
-      "type": "vless",
-      "server": "51.158.206.26",
-      "port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "tls": true,
-      "servername": "fuck.rkn",
-      "skip-cert-verify": false,
-      "client-fingerprint": "firefox",
-      "reality-opts": {
-        "public-key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-        "short-id": "01"
-      }
-    },
-    {
-      "name": "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #24",
-      "type": "vless",
-      "server": "51.158.206.34",
-      "port": 23576,
-      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "tls": true,
-      "servername": "fuck.rkn",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-        "short-id": "01"
+        "public-key": "NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE",
+        "short-id": "8d068b86dc62227f"
       }
     },
     {
@@ -378,39 +324,15 @@
       "password": "xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #2",
+      "name": "SS 🇩🇪 AEAD [4444] #2",
       "type": "ss",
-      "server": "193.29.139.234",
-      "port": 8080,
+      "server": "2.31.148.116",
+      "port": 4444,
       "cipher": "chacha20-ietf-poly1305",
-      "password": "4a2rfixophdjffa8KVA4Aa"
+      "password": "6rb6UxUGSCTM1c-Grz3QyRbnsjynlDbv"
     },
     {
-      "name": "SS 🇳🇱 AEAD [443] #3",
-      "type": "ss",
-      "server": "108.181.124.226",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "6daLqV3AjUb3"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [443] #4",
-      "type": "ss",
-      "server": "108.181.88.2",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "6yzcGxLalx0T"
-    },
-    {
-      "name": "SS 🇦🇱 AEAD [43558] #5",
-      "type": "ss",
-      "server": "130.49.189.158",
-      "port": 43558,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
-    },
-    {
-      "name": "SS 🇵🇱 AEAD [51628] #6",
+      "name": "SS 🇵🇱 AEAD [51628] #3",
       "type": "ss",
       "server": "156.67.120.205",
       "port": 51628,
@@ -418,7 +340,7 @@
       "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
     },
     {
-      "name": "SS 🇫🇷 AEAD [443] #7",
+      "name": "SS 🇫🇷 AEAD [443] #4",
       "type": "ss",
       "server": "23.162.152.245",
       "port": 443,
@@ -426,7 +348,7 @@
       "password": "ySGkGhr2sKHV"
     },
     {
-      "name": "SS 🇦🇹 AEAD [8388] #8",
+      "name": "SS 🇦🇹 AEAD [8388] #5",
       "type": "ss",
       "server": "152.53.1.57",
       "port": 8388,
@@ -434,79 +356,7 @@
       "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
-      "name": "SS 🇩🇪 AEAD [5201] #9",
-      "type": "ss",
-      "server": "62.60.217.179",
-      "port": 5201,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "BNDtU91x8eOgexH9fnkWAA=="
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [443] #10",
-      "type": "ss",
-      "server": "108.181.122.170",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "CJmTCCx7Ltud"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [443] #11",
-      "type": "ss",
-      "server": "67.220.73.247",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "DGjtV63aPW3E"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [28960] #12",
-      "type": "ss",
-      "server": "138.197.89.234",
-      "port": 28960,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "DZRy4Q3QH0jUGfKFl2jDCZ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [48048] #13",
-      "type": "ss",
-      "server": "184.174.69.147",
-      "port": 48048,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [48048] #14",
-      "type": "ss",
-      "server": "lists.damnsanket.link",
-      "port": 48048,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [443] #15",
-      "type": "ss",
-      "server": "108.181.9.202",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "G5p6ww4o67HB"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [443] #16",
-      "type": "ss",
-      "server": "108.181.133.138",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "H12pAAJYL"
-    },
-    {
-      "name": "SS 🇨🇦 AEAD [443] #17",
-      "type": "ss",
-      "server": "134.195.198.163",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "PmCqK98WqhSC"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #18",
+      "name": "SS 🇳🇱 AEAD [8080] #6",
       "type": "ss",
       "server": "193.29.139.168",
       "port": 8080,
@@ -514,7 +364,7 @@
       "password": "QCXDxuDlTTMD7jtgHUjIoj"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #19",
+      "name": "SS 🇳🇱 AEAD [8080] #7",
       "type": "ss",
       "server": "193.29.139.212",
       "port": 8080,
@@ -522,7 +372,7 @@
       "password": "QCXDxuDlTTMD7jtgHUjIoj"
     },
     {
-      "name": "SS 🇺🇸 AEAD [443] #20",
+      "name": "SS 🇺🇸 AEAD [443] #8",
       "type": "ss",
       "server": "136.176.66.193",
       "port": 443,
@@ -530,31 +380,7 @@
       "password": "SWBJ2eOCrLJkAAA"
     },
     {
-      "name": "SS 🇺🇸 AEAD [443] #21",
-      "type": "ss",
-      "server": "38.99.82.34",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "TyWIy6paiFUX"
-    },
-    {
-      "name": "SS 🇪🇸 AEAD [443] #22",
-      "type": "ss",
-      "server": "108.181.121.178",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [40643] #23",
-      "type": "ss",
-      "server": "216.172.144.199",
-      "port": 40643,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c"
-    },
-    {
-      "name": "SS 🇿🇦 AEAD [16233] #24",
+      "name": "SS 🇿🇦 AEAD [16233] #9",
       "type": "ss",
       "server": "102.133.165.160",
       "port": 16233,
@@ -562,15 +388,7 @@
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
-      "name": "SS 🇨🇦 AEAD [8080] #25",
-      "type": "ss",
-      "server": "15.235.121.109",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "bel7vxco6e742k9y"
-    },
-    {
-      "name": "SS 🇺🇸 AEAD [443] #26",
+      "name": "SS 🇺🇸 AEAD [443] #10",
       "type": "ss",
       "server": "198.98.53.130",
       "port": 443,
@@ -578,7 +396,7 @@
       "password": "eDfN7SODQceIOmIAbtJJtK"
     },
     {
-      "name": "SS 🇯🇵 AEAD [8087] #27",
+      "name": "SS 🇯🇵 AEAD [8087] #11",
       "type": "ss",
       "server": "54.64.16.147",
       "port": 8087,
@@ -586,23 +404,7 @@
       "password": "fuckfuckxjpgfw"
     },
     {
-      "name": "SS 🇯🇵 AEAD [8087] #28",
-      "type": "ss",
-      "server": "ipv4.ap-northeast-1.aws.proxy.moslb.com",
-      "port": 8087,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "fuckfuckxjpgfw"
-    },
-    {
-      "name": "SS 🇨🇦 AEAD [8080] #29",
-      "type": "ss",
-      "server": "54.39.96.233",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "gpw3chbi1bquce0s"
-    },
-    {
-      "name": "SS 🇷🇴 AEAD [8044] #30",
+      "name": "SS 🇷🇴 AEAD [8044] #12",
       "type": "ss",
       "server": "82.152.132.211",
       "port": 8044,
@@ -610,7 +412,7 @@
       "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
-      "name": "SS 🇺🇸 AEAD [42878] #31",
+      "name": "SS 🇺🇸 AEAD [42878] #13",
       "type": "ss",
       "server": "23.230.52.119",
       "port": 42878,
@@ -618,39 +420,7 @@
       "password": "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
     },
     {
-      "name": "SS 🇺🇸 AEAD [42878] #32",
-      "type": "ss",
-      "server": "news.bushyjenz.cyou",
-      "port": 42878,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #33",
-      "type": "ss",
-      "server": "193.29.139.147",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #34",
-      "type": "ss",
-      "server": "193.29.139.198",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #35",
-      "type": "ss",
-      "server": "193.29.139.223",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #36",
+      "name": "SS 🇳🇱 AEAD [8080] #14",
       "type": "ss",
       "server": "82.38.31.176",
       "port": 8080,
@@ -658,7 +428,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #37",
+      "name": "SS 🇳🇱 AEAD [8080] #15",
       "type": "ss",
       "server": "82.38.31.179",
       "port": 8080,
@@ -666,7 +436,15 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #38",
+      "name": "SS 🇳🇱 AEAD [8080] #16",
+      "type": "ss",
+      "server": "82.38.31.182",
+      "port": 8080,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "name": "SS 🇳🇱 AEAD [8080] #17",
       "type": "ss",
       "server": "82.38.31.186",
       "port": 8080,
@@ -674,15 +452,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #39",
-      "type": "ss",
-      "server": "82.38.31.191",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #40",
+      "name": "SS 🇳🇱 AEAD [8080] #18",
       "type": "ss",
       "server": "82.38.31.198",
       "port": 8080,
@@ -690,7 +460,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #41",
+      "name": "SS 🇳🇱 AEAD [8080] #19",
       "type": "ss",
       "server": "82.38.31.199",
       "port": 8080,
@@ -698,7 +468,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #42",
+      "name": "SS 🇳🇱 AEAD [8080] #20",
       "type": "ss",
       "server": "82.38.31.201",
       "port": 8080,
@@ -706,15 +476,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #43",
-      "type": "ss",
-      "server": "82.38.31.202",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #44",
+      "name": "SS 🇳🇱 AEAD [8080] #21",
       "type": "ss",
       "server": "82.38.31.205",
       "port": 8080,
@@ -722,15 +484,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #45",
-      "type": "ss",
-      "server": "82.38.31.213",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #46",
+      "name": "SS 🇳🇱 AEAD [8080] #22",
       "type": "ss",
       "server": "82.38.31.215",
       "port": 8080,
@@ -738,7 +492,7 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇳🇱 AEAD [8080] #47",
+      "name": "SS 🇳🇱 AEAD [8080] #23",
       "type": "ss",
       "server": "82.38.31.217",
       "port": 8080,
@@ -746,7 +500,15 @@
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
-      "name": "SS 🇺🇸 AEAD [1080] #48",
+      "name": "SS 🇳🇱 AEAD [1080] #24",
+      "type": "ss",
+      "server": "213.176.16.147",
+      "port": 1080,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
+    },
+    {
+      "name": "SS 🇩🇪 AEAD [1080] #25",
       "type": "ss",
       "server": "80.253.251.2",
       "port": 1080,
@@ -754,15 +516,15 @@
       "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
     },
     {
-      "name": "SS 🇬🇧 AEAD [443] #49",
+      "name": "SS 🇨🇭 AEAD [443] #26",
       "type": "ss",
-      "server": "66.163.117.245",
+      "server": "leviko-ch0902.shopingggg.ir",
       "port": 443,
       "cipher": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
+      "password": "ncIkubmoDGslAA"
     },
     {
-      "name": "SS 🇨🇭 AEAD [443] #50",
+      "name": "SS 🇨🇭 AEAD [443] #27",
       "type": "ss",
       "server": "208.69.78.133",
       "port": 443,
@@ -770,15 +532,7 @@
       "password": "ncIkubmoDGslAA"
     },
     {
-      "name": "SS 🇩🇪 AEAD [8080] #51",
-      "type": "ss",
-      "server": "178.83.185.156",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [443] #52",
+      "name": "SS 🇳🇱 AEAD [443] #28",
       "type": "ss",
       "server": "193.29.139.235",
       "port": 443,
@@ -786,7 +540,15 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "name": "SS 🇳🇱 AEAD [443] #53",
+      "name": "SS 🇳🇱 AEAD [8080] #29",
+      "type": "ss",
+      "server": "82.38.31.157",
+      "port": 8080,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "name": "SS 🇳🇱 AEAD [443] #30",
       "type": "ss",
       "server": "82.38.31.162",
       "port": 443,
@@ -794,79 +556,7 @@
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
     },
     {
-      "name": "SS 🇳🇱 AEAD [443] #54",
-      "type": "ss",
-      "server": "82.38.31.165",
-      "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #55",
-      "type": "ss",
-      "server": "82.38.31.35",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #56",
-      "type": "ss",
-      "server": "82.38.31.39",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #57",
-      "type": "ss",
-      "server": "82.38.31.47",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #58",
-      "type": "ss",
-      "server": "82.38.31.48",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #59",
-      "type": "ss",
-      "server": "82.38.31.49",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #60",
-      "type": "ss",
-      "server": "82.38.31.61",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #61",
-      "type": "ss",
-      "server": "82.38.31.62",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇳🇱 AEAD [8080] #62",
-      "type": "ss",
-      "server": "82.38.31.66",
-      "port": 8080,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "name": "SS 🇪🇸 AEAD [443] #63",
+      "name": "SS 🇪🇸 AEAD [443] #31",
       "type": "ss",
       "server": "108.181.121.170",
       "port": 443,
@@ -874,259 +564,383 @@
       "password": "qItG8SueYQcP"
     },
     {
-      "name": "SS 🇯🇵 AEAD [53758] #64",
+      "name": "SS 🇬🇧 AEAD [443] #32",
       "type": "ss",
-      "server": "168.138.205.100",
-      "port": 53758,
-      "cipher": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
-    },
-    {
-      "name": "SS 🇯🇵 AEAD [53758] #65",
-      "type": "ss",
-      "server": "jpa.123069.xyz",
-      "port": 53758,
-      "cipher": "aes-128-gcm",
-      "password": "Bwlqh7GcFB"
-    },
-    {
-      "name": "SS 🇬🇧 AEAD [443] #66",
-      "type": "ss",
-      "server": "141.98.101.178",
+      "server": "141.98.101.182",
       "port": 443,
       "cipher": "aes-128-gcm",
       "password": "shadowsocks"
     },
     {
-      "name": "SS 🇬🇧 AEAD [443] #67",
+      "name": "SS 🇯🇵 AEAD [80] #33",
       "type": "ss",
-      "server": "141.98.101.179",
+      "server": "84.247.155.196",
+      "port": 80,
+      "cipher": "aes-256-gcm",
+      "password": "3eOFeNssde7PYYMv"
+    },
+    {
+      "name": "SS 🇯🇵 AEAD [5555] #34",
+      "type": "ss",
+      "server": "8.216.3.83",
+      "port": 5555,
+      "cipher": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "name": "SS 🇯🇵 AEAD [5555] #35",
+      "type": "ss",
+      "server": "8.216.6.19",
+      "port": 5555,
+      "cipher": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "name": "SS 🇯🇵 AEAD [5555] #36",
+      "type": "ss",
+      "server": "8.216.7.48",
+      "port": 5555,
+      "cipher": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "name": "SS 🇯🇵 AEAD [5555] #37",
+      "type": "ss",
+      "server": "8.216.9.41",
+      "port": 5555,
+      "cipher": "aes-256-gcm",
+      "password": "123456"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [7307] #38",
+      "type": "ss",
+      "server": "15.204.246.132",
+      "port": 7307,
+      "cipher": "aes-256-gcm",
+      "password": "FoOiGlkAA9yPEGP"
+    },
+    {
+      "name": "SS 🇬🇧 AEAD [7001] #39",
+      "type": "ss",
+      "server": "94.156.250.148",
+      "port": 7001,
+      "cipher": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [8888] #40",
+      "type": "ss",
+      "server": "15.204.246.107",
+      "port": 8888,
+      "cipher": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
+    },
+    {
+      "name": "SS 🇪🇸 AEAD [19999] #41",
+      "type": "ss",
+      "server": "185.215.132.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #42",
+      "type": "ss",
+      "server": "137.184.89.151",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #43",
+      "type": "ss",
+      "server": "149.40.57.133",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #44",
+      "type": "ss",
+      "server": "149.40.57.135",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇸🇬 AEAD [19999] #45",
+      "type": "ss",
+      "server": "149.88.106.73",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇸🇬 AEAD [19999] #46",
+      "type": "ss",
+      "server": "149.88.106.74",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #47",
+      "type": "ss",
+      "server": "162.251.62.31",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇮🇹 AEAD [19999] #48",
+      "type": "ss",
+      "server": "185.164.175.81",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇬🇧 AEAD [19999] #49",
+      "type": "ss",
+      "server": "185.176.204.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇪🇸 AEAD [19999] #50",
+      "type": "ss",
+      "server": "185.215.132.9",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #51",
+      "type": "ss",
+      "server": "185.230.230.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #52",
+      "type": "ss",
+      "server": "193.151.160.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇨🇿 AEAD [19999] #53",
+      "type": "ss",
+      "server": "193.151.163.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇬🇧 AEAD [19999] #54",
+      "type": "ss",
+      "server": "198.244.202.215",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇫🇷 AEAD [19999] #55",
+      "type": "ss",
+      "server": "23.162.152.22",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #56",
+      "type": "ss",
+      "server": "38.107.226.140",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #57",
+      "type": "ss",
+      "server": "38.22.17.139",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #58",
+      "type": "ss",
+      "server": "38.91.107.19",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇨🇿 AEAD [19999] #59",
+      "type": "ss",
+      "server": "45.86.51.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #60",
+      "type": "ss",
+      "server": "95.215.201.18",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇨🇭 AEAD [19999] #61",
+      "type": "ss",
+      "server": "leviko-ch4663.shopingggg.ir",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇦 AEAD [19999] #62",
+      "type": "ss",
+      "server": "leviko-it0888.shopingggg.ir",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇮🇹 AEAD [19999] #63",
+      "type": "ss",
+      "server": "leviko-it5734.shopingggg.ir",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [19999] #64",
+      "type": "ss",
+      "server": "149.40.57.134",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇬🇧 AEAD [19999] #65",
+      "type": "ss",
+      "server": "198.244.201.129",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇨🇭 AEAD [19999] #66",
+      "type": "ss",
+      "server": "79.127.184.75",
+      "port": 19999,
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [2375] #67",
+      "type": "ss",
+      "server": "15.204.247.124",
+      "port": 2375,
+      "cipher": "aes-256-gcm",
+      "password": "faBAoD54k87UJG7"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [8882] #68",
+      "type": "ss",
+      "server": "15.204.233.41",
+      "port": 8882,
+      "cipher": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [8881] #69",
+      "type": "ss",
+      "server": "15.204.246.108",
+      "port": 8881,
+      "cipher": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [8388] #70",
+      "type": "ss",
+      "server": "136.148.77.250",
+      "port": 8388,
+      "cipher": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [8388] #71",
+      "type": "ss",
+      "server": "40.160.86.43",
+      "port": 8388,
+      "cipher": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "name": "SS 🇮🇹 AEAD [8388] #72",
+      "type": "ss",
+      "server": "57.131.27.21",
+      "port": 8388,
+      "cipher": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [5498] #73",
+      "type": "ss",
+      "server": "15.204.246.111",
+      "port": 5498,
+      "cipher": "aes-256-gcm",
+      "password": "lGqs95QkFHo2NV"
+    },
+    {
+      "name": "SS 🇺🇸 AEAD [4444] #74",
+      "type": "ss",
+      "server": "15.204.247.206",
+      "port": 4444,
+      "cipher": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "name": "Trojan 🇫🇮 GRPC+TLS+UTLS [443] #1",
+      "type": "trojan",
+      "server": "132.243.223.7",
       "port": 443,
-      "cipher": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "name": "Hysteria2 🇳🇱 QUIC [42848] #1",
-      "type": "hysteria2",
-      "server": "171.22.183.158",
-      "port": 42848,
-      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
-      "sni": "171.22.183.158",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇵🇱 QUIC [42848] #2",
-      "type": "hysteria2",
-      "server": "91.211.27.231",
-      "port": 42848,
-      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
-      "sni": "91.211.27.231",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC+OBFS [8443] #10",
-      "type": "hysteria2",
-      "server": "179.254.186.152",
-      "port": 8443,
-      "password": "2c11e026-9a44-47f4-9232-712c7a5288ce",
-      "sni": "portal-702s5.tokmods.top",
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "sni": "fl.global-cdn.org",
       "skip-cert-verify": false,
-      "obfs": "salamander",
-      "obfs-password": "QDubtywIPbBBrO05cbzysuqjcsQf66JE"
+      "network": "grpc",
+      "grpc-opts": {
+        "grpc-service-name": "ajv"
+      },
+      "client-fingerprint": "firefox",
+      "alpn": [
+        "h2"
+      ]
     },
     {
-      "name": "Hysteria2 🇳🇱 QUIC [443] #14",
-      "type": "hysteria2",
-      "server": "45.139.196.53",
-      "port": 443,
-      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
-      "sni": "us.oneokser.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇳🇱 QUIC [443] #15",
-      "type": "hysteria2",
-      "server": "45.139.196.56",
-      "port": 443,
-      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
-      "sni": "edge1.oneokser.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇳🇱 QUIC [443] #16",
-      "type": "hysteria2",
-      "server": "45.139.196.59",
-      "port": 443,
-      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
-      "sni": "proxy.oneokser.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇳🇱 QUIC [443] #17",
-      "type": "hysteria2",
-      "server": "45.139.196.60",
-      "port": 443,
-      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
-      "sni": "cache.oneokser.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇷🇺 QUIC [11592] #18",
-      "type": "hysteria2",
-      "server": "103.88.243.142",
-      "port": 11592,
-      "password": "41edb44c8e",
-      "sni": "srv-17e124.21freedom.net",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇱🇻 QUIC [8443] #20",
-      "type": "hysteria2",
-      "server": "104.165.205.42",
-      "port": 8443,
-      "password": "54d2f622-fd71-4f5f-8813-832b68f4ca3b",
-      "sni": "speedtestmark.com",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇪 QUIC [14443] #22",
-      "type": "hysteria2",
-      "server": "nl.angelinavpn.com",
-      "port": 14443,
-      "password": "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158",
-      "sni": "top8hs.online",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #25",
-      "type": "hysteria2",
-      "server": "128.254.186.113",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #27",
-      "type": "hysteria2",
-      "server": "128.254.186.163",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #28",
-      "type": "hysteria2",
-      "server": "128.254.186.190",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #30",
-      "type": "hysteria2",
-      "server": "128.254.186.222",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #31",
-      "type": "hysteria2",
-      "server": "128.254.186.38",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [13337] #32",
-      "type": "hysteria2",
-      "server": "128.254.186.57",
-      "port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "sni": "mother-earth.fyi",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇳🇱 QUIC [443] #36",
-      "type": "hysteria2",
-      "server": "146.103.102.187",
-      "port": 443,
-      "password": "9acefc01-f649-42f8-a09e-9d62414f140b",
-      "sni": "docs.blog-forme.ru",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇳🇿 QUIC [25443] #38",
-      "type": "hysteria2",
-      "server": "hy2.u-xo.ru",
-      "port": 25443,
-      "password": "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA",
-      "sni": "hy2.u-xo.ru",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [443] #72",
-      "type": "hysteria2",
-      "server": "48.102.130.17",
-      "port": 443,
-      "password": "PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4",
-      "sni": "de2.substituteme.space",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇦🇺 QUIC+OBFS [20000] #85",
-      "type": "hysteria2",
-      "server": "159.13.55.48",
-      "port": 20000,
-      "password": "b42d90fa667942aebc734d60",
-      "sni": "hy2-au2.whuiy.xyz",
+      "name": "Trojan 🇩🇪 TLS [3232] #2",
+      "type": "trojan",
+      "server": "156.226.174.41",
+      "port": 3232,
+      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "sni": "t29.emnode.top",
       "skip-cert-verify": false,
-      "obfs": "salamander",
-      "obfs-password": "b42d90fa667942aebc734d60"
+      "network": "tcp",
+      "client-fingerprint": "chrome",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ]
     },
     {
-      "name": "Hysteria2 🇪🇸 QUIC [443] #89",
-      "type": "hysteria2",
-      "server": "31.58.118.183",
-      "port": 443,
-      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
-      "sni": "dc1.evilnet.lat",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇺🇸 QUIC [443] #90",
-      "type": "hysteria2",
-      "server": "dc1.evilnet.lat",
-      "port": 443,
-      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
-      "sni": "dc1.evilnet.lat",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇪 QUIC [443] #91",
-      "type": "hysteria2",
-      "server": "50.7.38.243",
-      "port": 443,
-      "password": "d4ca9415f0eac7897472e1e5b86d2e96",
-      "sni": "promo.betust.net",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Hysteria2 🇸🇬 QUIC [443] #107",
-      "type": "hysteria2",
-      "server": "66.90.116.144",
-      "port": 443,
-      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
-      "sni": "app.streamru30.net",
-      "skip-cert-verify": false
-    },
-    {
-      "name": "Trojan 🇺🇸 TLS [20003] #1",
+      "name": "Trojan 🇺🇸 TLS [20003] #3",
       "type": "trojan",
       "server": "sclass-c2.catcat321.com",
       "port": 20003,
@@ -1141,9 +955,185 @@
       ]
     },
     {
-      "name": "VMess 🇧🇷 TLS [1270] #1",
+      "name": "Hysteria2 🇳🇱 QUIC [42848] #1",
+      "type": "hysteria2",
+      "server": "171.22.183.158",
+      "port": 42848,
+      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
+      "sni": "171.22.183.158",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇺🇸 QUIC+OBFS [8443] #5",
+      "type": "hysteria2",
+      "server": "179.254.186.152",
+      "port": 8443,
+      "password": "2c11e026-9a44-47f4-9232-712c7a5288ce",
+      "sni": "portal-702s5.tokmods.top",
+      "skip-cert-verify": false,
+      "obfs": "salamander",
+      "obfs-password": "QDubtywIPbBBrO05cbzysuqjcsQf66JE"
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [443] #8",
+      "type": "hysteria2",
+      "server": "45.139.196.53",
+      "port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "sni": "us.oneokser.com",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [443] #9",
+      "type": "hysteria2",
+      "server": "45.139.196.56",
+      "port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "sni": "edge1.oneokser.com",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [443] #10",
+      "type": "hysteria2",
+      "server": "45.139.196.59",
+      "port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "sni": "proxy.oneokser.com",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [443] #11",
+      "type": "hysteria2",
+      "server": "45.139.196.60",
+      "port": 443,
+      "password": "409d337a-0b96-44a4-a034-ff0febbbd2a5",
+      "sni": "cache.oneokser.com",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇦🇪 QUIC [13337] #19",
+      "type": "hysteria2",
+      "server": "128.254.186.163",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇦🇪 QUIC [13337] #20",
+      "type": "hysteria2",
+      "server": "128.254.186.222",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇦🇪 QUIC [13337] #21",
+      "type": "hysteria2",
+      "server": "128.254.186.38",
+      "port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "sni": "mother-earth.fyi",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇳🇱 QUIC [443] #26",
+      "type": "hysteria2",
+      "server": "146.103.102.187",
+      "port": 443,
+      "password": "9acefc01-f649-42f8-a09e-9d62414f140b",
+      "sni": "docs.blog-forme.ru",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇷🇴 QUIC [443] #28",
+      "type": "hysteria2",
+      "server": "buch-3.turbo-tunnel.com",
+      "port": 443,
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
+      "sni": "buch-3.turbo-tunnel.com",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇳🇿 QUIC [25443] #29",
+      "type": "hysteria2",
+      "server": "hy2.u-xo.ru",
+      "port": 25443,
+      "password": "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA",
+      "sni": "hy2.u-xo.ru",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇩🇪 QUIC [443] #57",
+      "type": "hysteria2",
+      "server": "48.102.130.17",
+      "port": 443,
+      "password": "PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4",
+      "sni": "de2.substituteme.space",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇺🇸 QUIC [443] #69",
+      "type": "hysteria2",
+      "server": "177.3.209.210",
+      "port": 443,
+      "password": "a297506d-7144-40dd-95a8-8f36294ca7ba",
+      "sni": "se.alderfield.apruxdomain.xyz",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇦🇺 QUIC+OBFS [20000] #71",
+      "type": "hysteria2",
+      "server": "159.13.55.48",
+      "port": 20000,
+      "password": "b42d90fa667942aebc734d60",
+      "sni": "hy2-au2.whuiy.xyz",
+      "skip-cert-verify": false,
+      "obfs": "salamander",
+      "obfs-password": "b42d90fa667942aebc734d60"
+    },
+    {
+      "name": "Hysteria2 🇩🇪 QUIC [443] #78",
+      "type": "hysteria2",
+      "server": "31.58.118.183",
+      "port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "sni": "dc1.evilnet.lat",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇩🇪 QUIC [443] #79",
+      "type": "hysteria2",
+      "server": "dc1.evilnet.lat",
+      "port": 443,
+      "password": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "sni": "dc1.evilnet.lat",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "Hysteria2 🇸🇬 QUIC [443] #91",
+      "type": "hysteria2",
+      "server": "66.90.116.144",
+      "port": 443,
+      "password": "ff7af332-575f-4078-b4cc-0c6945a90fa6",
+      "sni": "app.streamru30.net",
+      "skip-cert-verify": false
+    },
+    {
+      "name": "VMess 🇩🇪 [8889] #1",
       "type": "vmess",
-      "server": "103.14.27.207",
+      "server": "62.60.217.179",
+      "port": 8889,
+      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+      "alterId": 0,
+      "cipher": "auto",
+      "network": "tcp"
+    },
+    {
+      "name": "VMess 🇫🇷 TLS [1270] #2",
+      "type": "vmess",
+      "server": "46.105.222.156",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -1159,43 +1149,17 @@
       ]
     },
     {
-      "name": "VMess 🇧🇷 TLS [1270] #3",
+      "name": "VMess 🇩🇪 [8888] #5",
       "type": "vmess",
-      "server": "103.88.232.55",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "62.60.217.179",
+      "port": 8888,
+      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
       "alterId": 0,
       "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
+      "network": "tcp"
     },
     {
-      "name": "VMess 🇸🇬 TLS [1270] #4",
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇦🇹 TLS [1270] #5",
+      "name": "VMess 🇦🇹 TLS [1270] #7",
       "type": "vmess",
       "server": "154.47.19.225",
       "port": 1270,
@@ -1213,7 +1177,25 @@
       ]
     },
     {
-      "name": "VMess 🇺🇸 [18000] #6",
+      "name": "VMess 🇦🇹 TLS [1270] #8",
+      "type": "vmess",
+      "server": "154.47.19.225",
+      "port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "alterId": 0,
+      "cipher": "auto",
+      "network": "tcp",
+      "tls": true,
+      "servername": "xmfhlpy.com",
+      "skip-cert-verify": false,
+      "client-fingerprint": "chrome",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ]
+    },
+    {
+      "name": "VMess 🇺🇸 [18000] #9",
       "type": "vmess",
       "server": "169.197.142.22",
       "port": 18000,
@@ -1223,7 +1205,7 @@
       "network": "tcp"
     },
     {
-      "name": "VMess 🇩🇪 [4443] #7",
+      "name": "VMess 🇩🇪 [4443] #10",
       "type": "vmess",
       "server": "178.105.180.142",
       "port": 4443,
@@ -1233,55 +1215,9 @@
       "network": "tcp"
     },
     {
-      "name": "VMess 🇺🇸 [18000] #8",
-      "type": "vmess",
-      "server": "67.220.85.46",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇦🇹 TLS [1270] #9",
+      "name": "VMess 🇦🇹 TLS [1270] #11",
       "type": "vmess",
       "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #10",
-      "type": "vmess",
-      "server": "38.91.107.57",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #11",
-      "type": "vmess",
-      "server": "46.105.222.156",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -1299,7 +1235,7 @@
     {
       "name": "VMess 🇫🇷 TLS [1270] #12",
       "type": "vmess",
-      "server": "162.19.82.57",
+      "server": "46.105.222.157",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -1317,1558 +1253,7 @@
     {
       "name": "VMess 🇫🇷 TLS [1270] #13",
       "type": "vmess",
-      "server": "46.105.222.155",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #14",
-      "type": "vmess",
-      "server": "46.105.222.157",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #15",
-      "type": "vmess",
       "server": "46.105.222.153",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #16",
-      "type": "vmess",
-      "server": "91.134.35.72",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇩🇪 [4443] #17",
-      "type": "vmess",
-      "server": "178.105.180.142",
-      "port": 4443,
-      "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇳🇱 TLS [1270] #18",
-      "type": "vmess",
-      "server": "188.166.81.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇳🇱 TLS [1270] #19",
-      "type": "vmess",
-      "server": "209.38.42.238",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇳🇱 TLS [1270] #20",
-      "type": "vmess",
-      "server": "188.166.81.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇰🇷 [800] #21",
-      "type": "vmess",
-      "server": "129.154.61.196",
-      "port": 800,
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇰🇷 [800] #22",
-      "type": "vmess",
-      "server": "129.154.61.196",
-      "port": 800,
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇵🇱 [8443] #23",
-      "type": "vmess",
-      "server": "51.83.225.123",
-      "port": 8443,
-      "uuid": "cd4ffcc0-c1cc-4ffe-843d-202abc332dbe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 [48111] #24",
-      "type": "vmess",
-      "server": "129.146.143.80",
-      "port": 48111,
-      "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 [48111] #25",
-      "type": "vmess",
-      "server": "129.146.143.80",
-      "port": 48111,
-      "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇦🇹 TLS [1270] #27",
-      "type": "vmess",
-      "server": "154.47.19.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇨🇦 [18000] #28",
-      "type": "vmess",
-      "server": "134.195.196.211",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇨🇭 TLS [1270] #29",
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇨🇭 TLS [1270] #30",
-      "type": "vmess",
-      "server": "186.190.215.4",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇩🇪 TLS [1270] #31",
-      "type": "vmess",
-      "server": "193.108.119.87",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇩🇪 TLS [1270] #32",
-      "type": "vmess",
-      "server": "193.108.119.87",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇩🇪 TLS [1270] #33",
-      "type": "vmess",
-      "server": "193.108.117.61",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇩🇪 TLS [1270] #34",
-      "type": "vmess",
-      "server": "185.177.229.95",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #35",
-      "type": "vmess",
-      "server": "162.19.82.57",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #36",
-      "type": "vmess",
-      "server": "46.105.222.157",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #37",
-      "type": "vmess",
-      "server": "91.134.35.72",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #38",
-      "type": "vmess",
-      "server": "46.105.222.155",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #39",
-      "type": "vmess",
-      "server": "23.162.152.127",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #40",
-      "type": "vmess",
-      "server": "46.105.222.155",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #41",
-      "type": "vmess",
-      "server": "46.105.222.153",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇫🇷 TLS [1270] #42",
-      "type": "vmess",
-      "server": "46.105.222.156",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇬🇧 TLS [1270] #43",
-      "type": "vmess",
-      "server": "142.202.51.42",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇬🇧 TLS [1270] #44",
-      "type": "vmess",
-      "server": "149.7.16.228",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇬🇧 TLS [1270] #46",
-      "type": "vmess",
-      "server": "142.202.51.42",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇳🇱 TLS [1270] #48",
-      "type": "vmess",
-      "server": "188.166.81.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇳🇱 TLS [1270] #49",
-      "type": "vmess",
-      "server": "188.166.81.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇸🇪 TLS [1270] #50",
-      "type": "vmess",
-      "server": "62.93.166.184",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇸🇪 TLS [1270] #51",
-      "type": "vmess",
-      "server": "138.199.55.230",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇸🇪 TLS [1270] #52",
-      "type": "vmess",
-      "server": "138.199.55.230",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇸🇬 [18000] #53",
-      "type": "vmess",
-      "server": "149.88.23.207",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇸🇬 TLS [1270] #54",
-      "type": "vmess",
-      "server": "149.88.107.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 WS [39495] #56",
-      "type": "vmess",
-      "server": "129.146.77.248",
-      "port": 39495,
-      "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "129.146.77.248"
-        }
-      }
-    },
-    {
-      "name": "VMess 🇺🇸 WS [39495] #57",
-      "type": "vmess",
-      "server": "129.146.77.248",
-      "port": 39495,
-      "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/cctv13.m3u8"
-      }
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #58",
-      "type": "vmess",
-      "server": "23.150.152.65",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 [48111] #59",
-      "type": "vmess",
-      "server": "129.146.143.80",
-      "port": 48111,
-      "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #60",
-      "type": "vmess",
-      "server": "38.64.138.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #61",
-      "type": "vmess",
-      "server": "38.22.17.197",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #62",
-      "type": "vmess",
-      "server": "38.22.17.64",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #63",
-      "type": "vmess",
-      "server": "38.91.106.159",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 [18000] #64",
-      "type": "vmess",
-      "server": "67.220.85.46",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "aes-128-gcm",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #66",
-      "type": "vmess",
-      "server": "38.128.66.212",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #68",
-      "type": "vmess",
-      "server": "38.128.66.241",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #69",
-      "type": "vmess",
-      "server": "38.22.17.89",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #70",
-      "type": "vmess",
-      "server": "67.220.95.49",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #71",
-      "type": "vmess",
-      "server": "38.143.66.142",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #72",
-      "type": "vmess",
-      "server": "38.143.66.142",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #73",
-      "type": "vmess",
-      "server": "38.22.17.89",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #74",
-      "type": "vmess",
-      "server": "23.150.152.65",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #75",
-      "type": "vmess",
-      "server": "38.107.226.5",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #76",
-      "type": "vmess",
-      "server": "38.128.66.212",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #77",
-      "type": "vmess",
-      "server": "38.91.100.16",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #78",
-      "type": "vmess",
-      "server": "38.91.107.188",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #79",
-      "type": "vmess",
-      "server": "38.91.107.188",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 [18000] #80",
-      "type": "vmess",
-      "server": "38.110.1.246",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #81",
-      "type": "vmess",
-      "server": "38.128.66.241",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #82",
-      "type": "vmess",
-      "server": "38.107.226.5",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #83",
-      "type": "vmess",
-      "server": "172.111.38.246",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 [18000] #84",
-      "type": "vmess",
-      "server": "84.17.41.2",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #85",
-      "type": "vmess",
-      "server": "38.64.138.135",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 [18000] #86",
-      "type": "vmess",
-      "server": "84.17.41.2",
-      "port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp"
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #88",
-      "type": "vmess",
-      "server": "216.106.182.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #89",
-      "type": "vmess",
-      "server": "38.64.138.187",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #90",
-      "type": "vmess",
-      "server": "38.91.107.84",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #91",
-      "type": "vmess",
-      "server": "38.91.100.16",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 WS+TLS [443] #92",
-      "type": "vmess",
-      "server": "169.197.141.159",
-      "port": 443,
-      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "ws",
-      "ws-opts": {
-        "path": "/linkvws",
-        "headers": {
-          "Host": "avgobeat.org"
-        }
-      },
-      "tls": true,
-      "servername": "avgobeat.org",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #93",
-      "type": "vmess",
-      "server": "66.163.125.149",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #94",
-      "type": "vmess",
-      "server": "38.128.66.249",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #95",
-      "type": "vmess",
-      "server": "67.220.74.188",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #97",
-      "type": "vmess",
-      "server": "38.91.100.69",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #98",
-      "type": "vmess",
-      "server": "67.220.74.188",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #99",
-      "type": "vmess",
-      "server": "38.91.106.182",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #100",
-      "type": "vmess",
-      "server": "38.91.107.57",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #101",
-      "type": "vmess",
-      "server": "67.220.74.250",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #102",
-      "type": "vmess",
-      "server": "216.106.182.225",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #103",
-      "type": "vmess",
-      "server": "38.22.17.64",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #104",
-      "type": "vmess",
-      "server": "162.251.62.42",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #105",
-      "type": "vmess",
-      "server": "38.91.107.84",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #106",
-      "type": "vmess",
-      "server": "38.91.106.182",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #107",
-      "type": "vmess",
-      "server": "162.251.62.44",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #108",
-      "type": "vmess",
-      "server": "167.88.63.39",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #109",
-      "type": "vmess",
-      "server": "66.163.125.51",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #110",
-      "type": "vmess",
-      "server": "67.220.74.197",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #111",
-      "type": "vmess",
-      "server": "172.111.36.147",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇺🇸 TLS [1270] #112",
-      "type": "vmess",
-      "server": "38.22.17.251",
-      "port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "alterId": 0,
-      "cipher": "auto",
-      "network": "tcp",
-      "tls": true,
-      "servername": "xmfhlpy.com",
-      "skip-cert-verify": false,
-      "client-fingerprint": "chrome",
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ]
-    },
-    {
-      "name": "VMess 🇸🇪 TLS [1270] #114",
-      "type": "vmess",
-      "server": "62.93.166.184",
       "port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "alterId": 0,
@@ -2890,219 +1275,125 @@
       "type": "select",
       "proxies": [
         "🚀 Best Ping",
-        "VLESS 🇱🇻 RAW+REALITY+PBK+SID+VISION+UTLS [443] #1",
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #2",
-        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #3",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #4",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #5",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #8",
-        "VLESS 🇺🇦 REALITY+PBK+SID+UTLS [443] #9",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #10",
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #11",
-        "VLESS 🇹🇷 REALITY+PBK+SID+VISION+UTLS [443] #13",
-        "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #15",
-        "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #16",
-        "VLESS 🇨🇭 RAW+REALITY+PBK+SID+VISION+UTLS [443] #19",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [23576] #21",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #22",
-        "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #23",
-        "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #24",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
+        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
+        "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #3",
+        "VLESS 🇷🇺 RAW+REALITY+PBK+SID+VISION+UTLS [9443] #4",
+        "VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443] #5",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #6",
+        "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #10",
+        "VLESS 🇯🇵 REALITY+PBK+SID+VISION [443] #12",
+        "VLESS 🇩🇪 REALITY+PBK+SID+VISION [443] #13",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #15",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #16",
+        "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #18",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443] #19",
+        "VLESS 🇮🇹 REALITY+PBK+SID+VISION [443] #20",
         "SS 🇸🇪 2022+BLAKE3 [21655] #1",
-        "SS 🇳🇱 AEAD [8080] #2",
-        "SS 🇳🇱 AEAD [443] #3",
-        "SS 🇺🇸 AEAD [443] #4",
-        "SS 🇦🇱 AEAD [43558] #5",
-        "SS 🇵🇱 AEAD [51628] #6",
-        "SS 🇫🇷 AEAD [443] #7",
-        "SS 🇦🇹 AEAD [8388] #8",
-        "SS 🇩🇪 AEAD [5201] #9",
-        "SS 🇳🇱 AEAD [443] #10",
-        "SS 🇺🇸 AEAD [443] #11",
-        "SS 🇺🇸 AEAD [28960] #12",
-        "SS 🇳🇱 AEAD [48048] #13",
-        "SS 🇳🇱 AEAD [48048] #14",
-        "SS 🇺🇸 AEAD [443] #15",
-        "SS 🇺🇸 AEAD [443] #16",
-        "SS 🇨🇦 AEAD [443] #17",
+        "SS 🇩🇪 AEAD [4444] #2",
+        "SS 🇵🇱 AEAD [51628] #3",
+        "SS 🇫🇷 AEAD [443] #4",
+        "SS 🇦🇹 AEAD [8388] #5",
+        "SS 🇳🇱 AEAD [8080] #6",
+        "SS 🇳🇱 AEAD [8080] #7",
+        "SS 🇺🇸 AEAD [443] #8",
+        "SS 🇿🇦 AEAD [16233] #9",
+        "SS 🇺🇸 AEAD [443] #10",
+        "SS 🇯🇵 AEAD [8087] #11",
+        "SS 🇷🇴 AEAD [8044] #12",
+        "SS 🇺🇸 AEAD [42878] #13",
+        "SS 🇳🇱 AEAD [8080] #14",
+        "SS 🇳🇱 AEAD [8080] #15",
+        "SS 🇳🇱 AEAD [8080] #16",
+        "SS 🇳🇱 AEAD [8080] #17",
         "SS 🇳🇱 AEAD [8080] #18",
         "SS 🇳🇱 AEAD [8080] #19",
-        "SS 🇺🇸 AEAD [443] #20",
-        "SS 🇺🇸 AEAD [443] #21",
-        "SS 🇪🇸 AEAD [443] #22",
-        "SS 🇺🇸 AEAD [40643] #23",
-        "SS 🇿🇦 AEAD [16233] #24",
-        "SS 🇨🇦 AEAD [8080] #25",
-        "SS 🇺🇸 AEAD [443] #26",
-        "SS 🇯🇵 AEAD [8087] #27",
-        "SS 🇯🇵 AEAD [8087] #28",
-        "SS 🇨🇦 AEAD [8080] #29",
-        "SS 🇷🇴 AEAD [8044] #30",
-        "SS 🇺🇸 AEAD [42878] #31",
-        "SS 🇺🇸 AEAD [42878] #32",
-        "SS 🇳🇱 AEAD [8080] #33",
-        "SS 🇳🇱 AEAD [8080] #34",
-        "SS 🇳🇱 AEAD [8080] #35",
-        "SS 🇳🇱 AEAD [8080] #36",
-        "SS 🇳🇱 AEAD [8080] #37",
-        "SS 🇳🇱 AEAD [8080] #38",
-        "SS 🇳🇱 AEAD [8080] #39",
-        "SS 🇳🇱 AEAD [8080] #40",
-        "SS 🇳🇱 AEAD [8080] #41",
-        "SS 🇳🇱 AEAD [8080] #42",
-        "SS 🇳🇱 AEAD [8080] #43",
-        "SS 🇳🇱 AEAD [8080] #44",
-        "SS 🇳🇱 AEAD [8080] #45",
-        "SS 🇳🇱 AEAD [8080] #46",
-        "SS 🇳🇱 AEAD [8080] #47",
-        "SS 🇺🇸 AEAD [1080] #48",
-        "SS 🇬🇧 AEAD [443] #49",
-        "SS 🇨🇭 AEAD [443] #50",
-        "SS 🇩🇪 AEAD [8080] #51",
-        "SS 🇳🇱 AEAD [443] #52",
-        "SS 🇳🇱 AEAD [443] #53",
-        "SS 🇳🇱 AEAD [443] #54",
-        "SS 🇳🇱 AEAD [8080] #55",
-        "SS 🇳🇱 AEAD [8080] #56",
-        "SS 🇳🇱 AEAD [8080] #57",
-        "SS 🇳🇱 AEAD [8080] #58",
-        "SS 🇳🇱 AEAD [8080] #59",
-        "SS 🇳🇱 AEAD [8080] #60",
-        "SS 🇳🇱 AEAD [8080] #61",
-        "SS 🇳🇱 AEAD [8080] #62",
-        "SS 🇪🇸 AEAD [443] #63",
-        "SS 🇯🇵 AEAD [53758] #64",
-        "SS 🇯🇵 AEAD [53758] #65",
-        "SS 🇬🇧 AEAD [443] #66",
-        "SS 🇬🇧 AEAD [443] #67",
+        "SS 🇳🇱 AEAD [8080] #20",
+        "SS 🇳🇱 AEAD [8080] #21",
+        "SS 🇳🇱 AEAD [8080] #22",
+        "SS 🇳🇱 AEAD [8080] #23",
+        "SS 🇳🇱 AEAD [1080] #24",
+        "SS 🇩🇪 AEAD [1080] #25",
+        "SS 🇨🇭 AEAD [443] #26",
+        "SS 🇨🇭 AEAD [443] #27",
+        "SS 🇳🇱 AEAD [443] #28",
+        "SS 🇳🇱 AEAD [8080] #29",
+        "SS 🇳🇱 AEAD [443] #30",
+        "SS 🇪🇸 AEAD [443] #31",
+        "SS 🇬🇧 AEAD [443] #32",
+        "SS 🇯🇵 AEAD [80] #33",
+        "SS 🇯🇵 AEAD [5555] #34",
+        "SS 🇯🇵 AEAD [5555] #35",
+        "SS 🇯🇵 AEAD [5555] #36",
+        "SS 🇯🇵 AEAD [5555] #37",
+        "SS 🇺🇸 AEAD [7307] #38",
+        "SS 🇬🇧 AEAD [7001] #39",
+        "SS 🇺🇸 AEAD [8888] #40",
+        "SS 🇪🇸 AEAD [19999] #41",
+        "SS 🇺🇸 AEAD [19999] #42",
+        "SS 🇺🇸 AEAD [19999] #43",
+        "SS 🇺🇸 AEAD [19999] #44",
+        "SS 🇸🇬 AEAD [19999] #45",
+        "SS 🇸🇬 AEAD [19999] #46",
+        "SS 🇺🇸 AEAD [19999] #47",
+        "SS 🇮🇹 AEAD [19999] #48",
+        "SS 🇬🇧 AEAD [19999] #49",
+        "SS 🇪🇸 AEAD [19999] #50",
+        "SS 🇺🇸 AEAD [19999] #51",
+        "SS 🇺🇸 AEAD [19999] #52",
+        "SS 🇨🇿 AEAD [19999] #53",
+        "SS 🇬🇧 AEAD [19999] #54",
+        "SS 🇫🇷 AEAD [19999] #55",
+        "SS 🇺🇸 AEAD [19999] #56",
+        "SS 🇺🇸 AEAD [19999] #57",
+        "SS 🇺🇸 AEAD [19999] #58",
+        "SS 🇨🇿 AEAD [19999] #59",
+        "SS 🇺🇸 AEAD [19999] #60",
+        "SS 🇨🇭 AEAD [19999] #61",
+        "SS 🇺🇦 AEAD [19999] #62",
+        "SS 🇮🇹 AEAD [19999] #63",
+        "SS 🇺🇸 AEAD [19999] #64",
+        "SS 🇬🇧 AEAD [19999] #65",
+        "SS 🇨🇭 AEAD [19999] #66",
+        "SS 🇺🇸 AEAD [2375] #67",
+        "SS 🇺🇸 AEAD [8882] #68",
+        "SS 🇺🇸 AEAD [8881] #69",
+        "SS 🇺🇸 AEAD [8388] #70",
+        "SS 🇺🇸 AEAD [8388] #71",
+        "SS 🇮🇹 AEAD [8388] #72",
+        "SS 🇺🇸 AEAD [5498] #73",
+        "SS 🇺🇸 AEAD [4444] #74",
+        "Trojan 🇫🇮 GRPC+TLS+UTLS [443] #1",
+        "Trojan 🇩🇪 TLS [3232] #2",
+        "Trojan 🇺🇸 TLS [20003] #3",
         "Hysteria2 🇳🇱 QUIC [42848] #1",
-        "Hysteria2 🇵🇱 QUIC [42848] #2",
-        "Hysteria2 🇺🇸 QUIC+OBFS [8443] #10",
-        "Hysteria2 🇳🇱 QUIC [443] #14",
-        "Hysteria2 🇳🇱 QUIC [443] #15",
-        "Hysteria2 🇳🇱 QUIC [443] #16",
-        "Hysteria2 🇳🇱 QUIC [443] #17",
-        "Hysteria2 🇷🇺 QUIC [11592] #18",
-        "Hysteria2 🇱🇻 QUIC [8443] #20",
-        "Hysteria2 🇸🇪 QUIC [14443] #22",
-        "Hysteria2 🇺🇸 QUIC [13337] #25",
-        "Hysteria2 🇺🇸 QUIC [13337] #27",
-        "Hysteria2 🇺🇸 QUIC [13337] #28",
-        "Hysteria2 🇺🇸 QUIC [13337] #30",
-        "Hysteria2 🇺🇸 QUIC [13337] #31",
-        "Hysteria2 🇺🇸 QUIC [13337] #32",
-        "Hysteria2 🇳🇱 QUIC [443] #36",
-        "Hysteria2 🇳🇿 QUIC [25443] #38",
-        "Hysteria2 🇺🇸 QUIC [443] #72",
-        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #85",
-        "Hysteria2 🇪🇸 QUIC [443] #89",
-        "Hysteria2 🇺🇸 QUIC [443] #90",
-        "Hysteria2 🇸🇪 QUIC [443] #91",
-        "Hysteria2 🇸🇬 QUIC [443] #107",
-        "Trojan 🇺🇸 TLS [20003] #1",
-        "VMess 🇧🇷 TLS [1270] #1",
-        "VMess 🇧🇷 TLS [1270] #3",
-        "VMess 🇸🇬 TLS [1270] #4",
-        "VMess 🇦🇹 TLS [1270] #5",
-        "VMess 🇺🇸 [18000] #6",
-        "VMess 🇩🇪 [4443] #7",
-        "VMess 🇺🇸 [18000] #8",
-        "VMess 🇦🇹 TLS [1270] #9",
-        "VMess 🇺🇸 TLS [1270] #10",
-        "VMess 🇫🇷 TLS [1270] #11",
+        "Hysteria2 🇺🇸 QUIC+OBFS [8443] #5",
+        "Hysteria2 🇳🇱 QUIC [443] #8",
+        "Hysteria2 🇳🇱 QUIC [443] #9",
+        "Hysteria2 🇳🇱 QUIC [443] #10",
+        "Hysteria2 🇳🇱 QUIC [443] #11",
+        "Hysteria2 🇦🇪 QUIC [13337] #19",
+        "Hysteria2 🇦🇪 QUIC [13337] #20",
+        "Hysteria2 🇦🇪 QUIC [13337] #21",
+        "Hysteria2 🇳🇱 QUIC [443] #26",
+        "Hysteria2 🇷🇴 QUIC [443] #28",
+        "Hysteria2 🇳🇿 QUIC [25443] #29",
+        "Hysteria2 🇩🇪 QUIC [443] #57",
+        "Hysteria2 🇺🇸 QUIC [443] #69",
+        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #71",
+        "Hysteria2 🇩🇪 QUIC [443] #78",
+        "Hysteria2 🇩🇪 QUIC [443] #79",
+        "Hysteria2 🇸🇬 QUIC [443] #91",
+        "VMess 🇩🇪 [8889] #1",
+        "VMess 🇫🇷 TLS [1270] #2",
+        "VMess 🇩🇪 [8888] #5",
+        "VMess 🇦🇹 TLS [1270] #7",
+        "VMess 🇦🇹 TLS [1270] #8",
+        "VMess 🇺🇸 [18000] #9",
+        "VMess 🇩🇪 [4443] #10",
+        "VMess 🇦🇹 TLS [1270] #11",
         "VMess 🇫🇷 TLS [1270] #12",
         "VMess 🇫🇷 TLS [1270] #13",
-        "VMess 🇫🇷 TLS [1270] #14",
-        "VMess 🇫🇷 TLS [1270] #15",
-        "VMess 🇫🇷 TLS [1270] #16",
-        "VMess 🇩🇪 [4443] #17",
-        "VMess 🇳🇱 TLS [1270] #18",
-        "VMess 🇳🇱 TLS [1270] #19",
-        "VMess 🇳🇱 TLS [1270] #20",
-        "VMess 🇰🇷 [800] #21",
-        "VMess 🇰🇷 [800] #22",
-        "VMess 🇵🇱 [8443] #23",
-        "VMess 🇺🇸 [48111] #24",
-        "VMess 🇺🇸 [48111] #25",
-        "VMess 🇦🇹 TLS [1270] #27",
-        "VMess 🇨🇦 [18000] #28",
-        "VMess 🇨🇭 TLS [1270] #29",
-        "VMess 🇨🇭 TLS [1270] #30",
-        "VMess 🇩🇪 TLS [1270] #31",
-        "VMess 🇩🇪 TLS [1270] #32",
-        "VMess 🇩🇪 TLS [1270] #33",
-        "VMess 🇩🇪 TLS [1270] #34",
-        "VMess 🇫🇷 TLS [1270] #35",
-        "VMess 🇫🇷 TLS [1270] #36",
-        "VMess 🇫🇷 TLS [1270] #37",
-        "VMess 🇫🇷 TLS [1270] #38",
-        "VMess 🇫🇷 TLS [1270] #39",
-        "VMess 🇫🇷 TLS [1270] #40",
-        "VMess 🇫🇷 TLS [1270] #41",
-        "VMess 🇫🇷 TLS [1270] #42",
-        "VMess 🇬🇧 TLS [1270] #43",
-        "VMess 🇬🇧 TLS [1270] #44",
-        "VMess 🇬🇧 TLS [1270] #46",
-        "VMess 🇳🇱 TLS [1270] #48",
-        "VMess 🇳🇱 TLS [1270] #49",
-        "VMess 🇸🇪 TLS [1270] #50",
-        "VMess 🇸🇪 TLS [1270] #51",
-        "VMess 🇸🇪 TLS [1270] #52",
-        "VMess 🇸🇬 [18000] #53",
-        "VMess 🇸🇬 TLS [1270] #54",
-        "VMess 🇺🇸 WS [39495] #56",
-        "VMess 🇺🇸 WS [39495] #57",
-        "VMess 🇺🇸 TLS [1270] #58",
-        "VMess 🇺🇸 [48111] #59",
-        "VMess 🇺🇸 TLS [1270] #60",
-        "VMess 🇺🇸 TLS [1270] #61",
-        "VMess 🇺🇸 TLS [1270] #62",
-        "VMess 🇺🇸 TLS [1270] #63",
-        "VMess 🇺🇸 [18000] #64",
-        "VMess 🇺🇸 TLS [1270] #66",
-        "VMess 🇺🇸 TLS [1270] #68",
-        "VMess 🇺🇸 TLS [1270] #69",
-        "VMess 🇺🇸 TLS [1270] #70",
-        "VMess 🇺🇸 TLS [1270] #71",
-        "VMess 🇺🇸 TLS [1270] #72",
-        "VMess 🇺🇸 TLS [1270] #73",
-        "VMess 🇺🇸 TLS [1270] #74",
-        "VMess 🇺🇸 TLS [1270] #75",
-        "VMess 🇺🇸 TLS [1270] #76",
-        "VMess 🇺🇸 TLS [1270] #77",
-        "VMess 🇺🇸 TLS [1270] #78",
-        "VMess 🇺🇸 TLS [1270] #79",
-        "VMess 🇺🇸 [18000] #80",
-        "VMess 🇺🇸 TLS [1270] #81",
-        "VMess 🇺🇸 TLS [1270] #82",
-        "VMess 🇺🇸 TLS [1270] #83",
-        "VMess 🇺🇸 [18000] #84",
-        "VMess 🇺🇸 TLS [1270] #85",
-        "VMess 🇺🇸 [18000] #86",
-        "VMess 🇺🇸 TLS [1270] #88",
-        "VMess 🇺🇸 TLS [1270] #89",
-        "VMess 🇺🇸 TLS [1270] #90",
-        "VMess 🇺🇸 TLS [1270] #91",
-        "VMess 🇺🇸 WS+TLS [443] #92",
-        "VMess 🇺🇸 TLS [1270] #93",
-        "VMess 🇺🇸 TLS [1270] #94",
-        "VMess 🇺🇸 TLS [1270] #95",
-        "VMess 🇺🇸 TLS [1270] #97",
-        "VMess 🇺🇸 TLS [1270] #98",
-        "VMess 🇺🇸 TLS [1270] #99",
-        "VMess 🇺🇸 TLS [1270] #100",
-        "VMess 🇺🇸 TLS [1270] #101",
-        "VMess 🇺🇸 TLS [1270] #102",
-        "VMess 🇺🇸 TLS [1270] #103",
-        "VMess 🇺🇸 TLS [1270] #104",
-        "VMess 🇺🇸 TLS [1270] #105",
-        "VMess 🇺🇸 TLS [1270] #106",
-        "VMess 🇺🇸 TLS [1270] #107",
-        "VMess 🇺🇸 TLS [1270] #108",
-        "VMess 🇺🇸 TLS [1270] #109",
-        "VMess 🇺🇸 TLS [1270] #110",
-        "VMess 🇺🇸 TLS [1270] #111",
-        "VMess 🇺🇸 TLS [1270] #112",
-        "VMess 🇸🇪 TLS [1270] #114",
         "DIRECT"
       ]
     },
@@ -3110,219 +1401,125 @@
       "name": "🚀 Best Ping",
       "type": "url-test",
       "proxies": [
-        "VLESS 🇱🇻 RAW+REALITY+PBK+SID+VISION+UTLS [443] #1",
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #2",
-        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #3",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443] #4",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #5",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #8",
-        "VLESS 🇺🇦 REALITY+PBK+SID+UTLS [443] #9",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443] #10",
-        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #11",
-        "VLESS 🇹🇷 REALITY+PBK+SID+VISION+UTLS [443] #13",
-        "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #15",
-        "VLESS 🇷🇺 GRPC+REALITY+PBK+UTLS [445] #16",
-        "VLESS 🇨🇭 RAW+REALITY+PBK+SID+VISION+UTLS [443] #19",
-        "VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [23576] #21",
-        "VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #22",
-        "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #23",
-        "VLESS 🇳🇱 RAW+REALITY+PBK+SID+VISION+UTLS [23576] #24",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #1",
+        "VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443] #2",
+        "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #3",
+        "VLESS 🇷🇺 RAW+REALITY+PBK+SID+VISION+UTLS [9443] #4",
+        "VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443] #5",
+        "VLESS 🇺🇸 REALITY+PBK+SID+VISION [443] #6",
+        "VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190] #10",
+        "VLESS 🇯🇵 REALITY+PBK+SID+VISION [443] #12",
+        "VLESS 🇩🇪 REALITY+PBK+SID+VISION [443] #13",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #15",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION [443] #16",
+        "VLESS 🇫🇮 REALITY+PBK+SID+VISION [443] #18",
+        "VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443] #19",
+        "VLESS 🇮🇹 REALITY+PBK+SID+VISION [443] #20",
         "SS 🇸🇪 2022+BLAKE3 [21655] #1",
-        "SS 🇳🇱 AEAD [8080] #2",
-        "SS 🇳🇱 AEAD [443] #3",
-        "SS 🇺🇸 AEAD [443] #4",
-        "SS 🇦🇱 AEAD [43558] #5",
-        "SS 🇵🇱 AEAD [51628] #6",
-        "SS 🇫🇷 AEAD [443] #7",
-        "SS 🇦🇹 AEAD [8388] #8",
-        "SS 🇩🇪 AEAD [5201] #9",
-        "SS 🇳🇱 AEAD [443] #10",
-        "SS 🇺🇸 AEAD [443] #11",
-        "SS 🇺🇸 AEAD [28960] #12",
-        "SS 🇳🇱 AEAD [48048] #13",
-        "SS 🇳🇱 AEAD [48048] #14",
-        "SS 🇺🇸 AEAD [443] #15",
-        "SS 🇺🇸 AEAD [443] #16",
-        "SS 🇨🇦 AEAD [443] #17",
+        "SS 🇩🇪 AEAD [4444] #2",
+        "SS 🇵🇱 AEAD [51628] #3",
+        "SS 🇫🇷 AEAD [443] #4",
+        "SS 🇦🇹 AEAD [8388] #5",
+        "SS 🇳🇱 AEAD [8080] #6",
+        "SS 🇳🇱 AEAD [8080] #7",
+        "SS 🇺🇸 AEAD [443] #8",
+        "SS 🇿🇦 AEAD [16233] #9",
+        "SS 🇺🇸 AEAD [443] #10",
+        "SS 🇯🇵 AEAD [8087] #11",
+        "SS 🇷🇴 AEAD [8044] #12",
+        "SS 🇺🇸 AEAD [42878] #13",
+        "SS 🇳🇱 AEAD [8080] #14",
+        "SS 🇳🇱 AEAD [8080] #15",
+        "SS 🇳🇱 AEAD [8080] #16",
+        "SS 🇳🇱 AEAD [8080] #17",
         "SS 🇳🇱 AEAD [8080] #18",
         "SS 🇳🇱 AEAD [8080] #19",
-        "SS 🇺🇸 AEAD [443] #20",
-        "SS 🇺🇸 AEAD [443] #21",
-        "SS 🇪🇸 AEAD [443] #22",
-        "SS 🇺🇸 AEAD [40643] #23",
-        "SS 🇿🇦 AEAD [16233] #24",
-        "SS 🇨🇦 AEAD [8080] #25",
-        "SS 🇺🇸 AEAD [443] #26",
-        "SS 🇯🇵 AEAD [8087] #27",
-        "SS 🇯🇵 AEAD [8087] #28",
-        "SS 🇨🇦 AEAD [8080] #29",
-        "SS 🇷🇴 AEAD [8044] #30",
-        "SS 🇺🇸 AEAD [42878] #31",
-        "SS 🇺🇸 AEAD [42878] #32",
-        "SS 🇳🇱 AEAD [8080] #33",
-        "SS 🇳🇱 AEAD [8080] #34",
-        "SS 🇳🇱 AEAD [8080] #35",
-        "SS 🇳🇱 AEAD [8080] #36",
-        "SS 🇳🇱 AEAD [8080] #37",
-        "SS 🇳🇱 AEAD [8080] #38",
-        "SS 🇳🇱 AEAD [8080] #39",
-        "SS 🇳🇱 AEAD [8080] #40",
-        "SS 🇳🇱 AEAD [8080] #41",
-        "SS 🇳🇱 AEAD [8080] #42",
-        "SS 🇳🇱 AEAD [8080] #43",
-        "SS 🇳🇱 AEAD [8080] #44",
-        "SS 🇳🇱 AEAD [8080] #45",
-        "SS 🇳🇱 AEAD [8080] #46",
-        "SS 🇳🇱 AEAD [8080] #47",
-        "SS 🇺🇸 AEAD [1080] #48",
-        "SS 🇬🇧 AEAD [443] #49",
-        "SS 🇨🇭 AEAD [443] #50",
-        "SS 🇩🇪 AEAD [8080] #51",
-        "SS 🇳🇱 AEAD [443] #52",
-        "SS 🇳🇱 AEAD [443] #53",
-        "SS 🇳🇱 AEAD [443] #54",
-        "SS 🇳🇱 AEAD [8080] #55",
-        "SS 🇳🇱 AEAD [8080] #56",
-        "SS 🇳🇱 AEAD [8080] #57",
-        "SS 🇳🇱 AEAD [8080] #58",
-        "SS 🇳🇱 AEAD [8080] #59",
-        "SS 🇳🇱 AEAD [8080] #60",
-        "SS 🇳🇱 AEAD [8080] #61",
-        "SS 🇳🇱 AEAD [8080] #62",
-        "SS 🇪🇸 AEAD [443] #63",
-        "SS 🇯🇵 AEAD [53758] #64",
-        "SS 🇯🇵 AEAD [53758] #65",
-        "SS 🇬🇧 AEAD [443] #66",
-        "SS 🇬🇧 AEAD [443] #67",
+        "SS 🇳🇱 AEAD [8080] #20",
+        "SS 🇳🇱 AEAD [8080] #21",
+        "SS 🇳🇱 AEAD [8080] #22",
+        "SS 🇳🇱 AEAD [8080] #23",
+        "SS 🇳🇱 AEAD [1080] #24",
+        "SS 🇩🇪 AEAD [1080] #25",
+        "SS 🇨🇭 AEAD [443] #26",
+        "SS 🇨🇭 AEAD [443] #27",
+        "SS 🇳🇱 AEAD [443] #28",
+        "SS 🇳🇱 AEAD [8080] #29",
+        "SS 🇳🇱 AEAD [443] #30",
+        "SS 🇪🇸 AEAD [443] #31",
+        "SS 🇬🇧 AEAD [443] #32",
+        "SS 🇯🇵 AEAD [80] #33",
+        "SS 🇯🇵 AEAD [5555] #34",
+        "SS 🇯🇵 AEAD [5555] #35",
+        "SS 🇯🇵 AEAD [5555] #36",
+        "SS 🇯🇵 AEAD [5555] #37",
+        "SS 🇺🇸 AEAD [7307] #38",
+        "SS 🇬🇧 AEAD [7001] #39",
+        "SS 🇺🇸 AEAD [8888] #40",
+        "SS 🇪🇸 AEAD [19999] #41",
+        "SS 🇺🇸 AEAD [19999] #42",
+        "SS 🇺🇸 AEAD [19999] #43",
+        "SS 🇺🇸 AEAD [19999] #44",
+        "SS 🇸🇬 AEAD [19999] #45",
+        "SS 🇸🇬 AEAD [19999] #46",
+        "SS 🇺🇸 AEAD [19999] #47",
+        "SS 🇮🇹 AEAD [19999] #48",
+        "SS 🇬🇧 AEAD [19999] #49",
+        "SS 🇪🇸 AEAD [19999] #50",
+        "SS 🇺🇸 AEAD [19999] #51",
+        "SS 🇺🇸 AEAD [19999] #52",
+        "SS 🇨🇿 AEAD [19999] #53",
+        "SS 🇬🇧 AEAD [19999] #54",
+        "SS 🇫🇷 AEAD [19999] #55",
+        "SS 🇺🇸 AEAD [19999] #56",
+        "SS 🇺🇸 AEAD [19999] #57",
+        "SS 🇺🇸 AEAD [19999] #58",
+        "SS 🇨🇿 AEAD [19999] #59",
+        "SS 🇺🇸 AEAD [19999] #60",
+        "SS 🇨🇭 AEAD [19999] #61",
+        "SS 🇺🇦 AEAD [19999] #62",
+        "SS 🇮🇹 AEAD [19999] #63",
+        "SS 🇺🇸 AEAD [19999] #64",
+        "SS 🇬🇧 AEAD [19999] #65",
+        "SS 🇨🇭 AEAD [19999] #66",
+        "SS 🇺🇸 AEAD [2375] #67",
+        "SS 🇺🇸 AEAD [8882] #68",
+        "SS 🇺🇸 AEAD [8881] #69",
+        "SS 🇺🇸 AEAD [8388] #70",
+        "SS 🇺🇸 AEAD [8388] #71",
+        "SS 🇮🇹 AEAD [8388] #72",
+        "SS 🇺🇸 AEAD [5498] #73",
+        "SS 🇺🇸 AEAD [4444] #74",
+        "Trojan 🇫🇮 GRPC+TLS+UTLS [443] #1",
+        "Trojan 🇩🇪 TLS [3232] #2",
+        "Trojan 🇺🇸 TLS [20003] #3",
         "Hysteria2 🇳🇱 QUIC [42848] #1",
-        "Hysteria2 🇵🇱 QUIC [42848] #2",
-        "Hysteria2 🇺🇸 QUIC+OBFS [8443] #10",
-        "Hysteria2 🇳🇱 QUIC [443] #14",
-        "Hysteria2 🇳🇱 QUIC [443] #15",
-        "Hysteria2 🇳🇱 QUIC [443] #16",
-        "Hysteria2 🇳🇱 QUIC [443] #17",
-        "Hysteria2 🇷🇺 QUIC [11592] #18",
-        "Hysteria2 🇱🇻 QUIC [8443] #20",
-        "Hysteria2 🇸🇪 QUIC [14443] #22",
-        "Hysteria2 🇺🇸 QUIC [13337] #25",
-        "Hysteria2 🇺🇸 QUIC [13337] #27",
-        "Hysteria2 🇺🇸 QUIC [13337] #28",
-        "Hysteria2 🇺🇸 QUIC [13337] #30",
-        "Hysteria2 🇺🇸 QUIC [13337] #31",
-        "Hysteria2 🇺🇸 QUIC [13337] #32",
-        "Hysteria2 🇳🇱 QUIC [443] #36",
-        "Hysteria2 🇳🇿 QUIC [25443] #38",
-        "Hysteria2 🇺🇸 QUIC [443] #72",
-        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #85",
-        "Hysteria2 🇪🇸 QUIC [443] #89",
-        "Hysteria2 🇺🇸 QUIC [443] #90",
-        "Hysteria2 🇸🇪 QUIC [443] #91",
-        "Hysteria2 🇸🇬 QUIC [443] #107",
-        "Trojan 🇺🇸 TLS [20003] #1",
-        "VMess 🇧🇷 TLS [1270] #1",
-        "VMess 🇧🇷 TLS [1270] #3",
-        "VMess 🇸🇬 TLS [1270] #4",
-        "VMess 🇦🇹 TLS [1270] #5",
-        "VMess 🇺🇸 [18000] #6",
-        "VMess 🇩🇪 [4443] #7",
-        "VMess 🇺🇸 [18000] #8",
-        "VMess 🇦🇹 TLS [1270] #9",
-        "VMess 🇺🇸 TLS [1270] #10",
-        "VMess 🇫🇷 TLS [1270] #11",
+        "Hysteria2 🇺🇸 QUIC+OBFS [8443] #5",
+        "Hysteria2 🇳🇱 QUIC [443] #8",
+        "Hysteria2 🇳🇱 QUIC [443] #9",
+        "Hysteria2 🇳🇱 QUIC [443] #10",
+        "Hysteria2 🇳🇱 QUIC [443] #11",
+        "Hysteria2 🇦🇪 QUIC [13337] #19",
+        "Hysteria2 🇦🇪 QUIC [13337] #20",
+        "Hysteria2 🇦🇪 QUIC [13337] #21",
+        "Hysteria2 🇳🇱 QUIC [443] #26",
+        "Hysteria2 🇷🇴 QUIC [443] #28",
+        "Hysteria2 🇳🇿 QUIC [25443] #29",
+        "Hysteria2 🇩🇪 QUIC [443] #57",
+        "Hysteria2 🇺🇸 QUIC [443] #69",
+        "Hysteria2 🇦🇺 QUIC+OBFS [20000] #71",
+        "Hysteria2 🇩🇪 QUIC [443] #78",
+        "Hysteria2 🇩🇪 QUIC [443] #79",
+        "Hysteria2 🇸🇬 QUIC [443] #91",
+        "VMess 🇩🇪 [8889] #1",
+        "VMess 🇫🇷 TLS [1270] #2",
+        "VMess 🇩🇪 [8888] #5",
+        "VMess 🇦🇹 TLS [1270] #7",
+        "VMess 🇦🇹 TLS [1270] #8",
+        "VMess 🇺🇸 [18000] #9",
+        "VMess 🇩🇪 [4443] #10",
+        "VMess 🇦🇹 TLS [1270] #11",
         "VMess 🇫🇷 TLS [1270] #12",
-        "VMess 🇫🇷 TLS [1270] #13",
-        "VMess 🇫🇷 TLS [1270] #14",
-        "VMess 🇫🇷 TLS [1270] #15",
-        "VMess 🇫🇷 TLS [1270] #16",
-        "VMess 🇩🇪 [4443] #17",
-        "VMess 🇳🇱 TLS [1270] #18",
-        "VMess 🇳🇱 TLS [1270] #19",
-        "VMess 🇳🇱 TLS [1270] #20",
-        "VMess 🇰🇷 [800] #21",
-        "VMess 🇰🇷 [800] #22",
-        "VMess 🇵🇱 [8443] #23",
-        "VMess 🇺🇸 [48111] #24",
-        "VMess 🇺🇸 [48111] #25",
-        "VMess 🇦🇹 TLS [1270] #27",
-        "VMess 🇨🇦 [18000] #28",
-        "VMess 🇨🇭 TLS [1270] #29",
-        "VMess 🇨🇭 TLS [1270] #30",
-        "VMess 🇩🇪 TLS [1270] #31",
-        "VMess 🇩🇪 TLS [1270] #32",
-        "VMess 🇩🇪 TLS [1270] #33",
-        "VMess 🇩🇪 TLS [1270] #34",
-        "VMess 🇫🇷 TLS [1270] #35",
-        "VMess 🇫🇷 TLS [1270] #36",
-        "VMess 🇫🇷 TLS [1270] #37",
-        "VMess 🇫🇷 TLS [1270] #38",
-        "VMess 🇫🇷 TLS [1270] #39",
-        "VMess 🇫🇷 TLS [1270] #40",
-        "VMess 🇫🇷 TLS [1270] #41",
-        "VMess 🇫🇷 TLS [1270] #42",
-        "VMess 🇬🇧 TLS [1270] #43",
-        "VMess 🇬🇧 TLS [1270] #44",
-        "VMess 🇬🇧 TLS [1270] #46",
-        "VMess 🇳🇱 TLS [1270] #48",
-        "VMess 🇳🇱 TLS [1270] #49",
-        "VMess 🇸🇪 TLS [1270] #50",
-        "VMess 🇸🇪 TLS [1270] #51",
-        "VMess 🇸🇪 TLS [1270] #52",
-        "VMess 🇸🇬 [18000] #53",
-        "VMess 🇸🇬 TLS [1270] #54",
-        "VMess 🇺🇸 WS [39495] #56",
-        "VMess 🇺🇸 WS [39495] #57",
-        "VMess 🇺🇸 TLS [1270] #58",
-        "VMess 🇺🇸 [48111] #59",
-        "VMess 🇺🇸 TLS [1270] #60",
-        "VMess 🇺🇸 TLS [1270] #61",
-        "VMess 🇺🇸 TLS [1270] #62",
-        "VMess 🇺🇸 TLS [1270] #63",
-        "VMess 🇺🇸 [18000] #64",
-        "VMess 🇺🇸 TLS [1270] #66",
-        "VMess 🇺🇸 TLS [1270] #68",
-        "VMess 🇺🇸 TLS [1270] #69",
-        "VMess 🇺🇸 TLS [1270] #70",
-        "VMess 🇺🇸 TLS [1270] #71",
-        "VMess 🇺🇸 TLS [1270] #72",
-        "VMess 🇺🇸 TLS [1270] #73",
-        "VMess 🇺🇸 TLS [1270] #74",
-        "VMess 🇺🇸 TLS [1270] #75",
-        "VMess 🇺🇸 TLS [1270] #76",
-        "VMess 🇺🇸 TLS [1270] #77",
-        "VMess 🇺🇸 TLS [1270] #78",
-        "VMess 🇺🇸 TLS [1270] #79",
-        "VMess 🇺🇸 [18000] #80",
-        "VMess 🇺🇸 TLS [1270] #81",
-        "VMess 🇺🇸 TLS [1270] #82",
-        "VMess 🇺🇸 TLS [1270] #83",
-        "VMess 🇺🇸 [18000] #84",
-        "VMess 🇺🇸 TLS [1270] #85",
-        "VMess 🇺🇸 [18000] #86",
-        "VMess 🇺🇸 TLS [1270] #88",
-        "VMess 🇺🇸 TLS [1270] #89",
-        "VMess 🇺🇸 TLS [1270] #90",
-        "VMess 🇺🇸 TLS [1270] #91",
-        "VMess 🇺🇸 WS+TLS [443] #92",
-        "VMess 🇺🇸 TLS [1270] #93",
-        "VMess 🇺🇸 TLS [1270] #94",
-        "VMess 🇺🇸 TLS [1270] #95",
-        "VMess 🇺🇸 TLS [1270] #97",
-        "VMess 🇺🇸 TLS [1270] #98",
-        "VMess 🇺🇸 TLS [1270] #99",
-        "VMess 🇺🇸 TLS [1270] #100",
-        "VMess 🇺🇸 TLS [1270] #101",
-        "VMess 🇺🇸 TLS [1270] #102",
-        "VMess 🇺🇸 TLS [1270] #103",
-        "VMess 🇺🇸 TLS [1270] #104",
-        "VMess 🇺🇸 TLS [1270] #105",
-        "VMess 🇺🇸 TLS [1270] #106",
-        "VMess 🇺🇸 TLS [1270] #107",
-        "VMess 🇺🇸 TLS [1270] #108",
-        "VMess 🇺🇸 TLS [1270] #109",
-        "VMess 🇺🇸 TLS [1270] #110",
-        "VMess 🇺🇸 TLS [1270] #111",
-        "VMess 🇺🇸 TLS [1270] #112",
-        "VMess 🇸🇪 TLS [1270] #114"
+        "VMess 🇫🇷 TLS [1270] #13"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 180,
