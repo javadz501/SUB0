@@ -2,17 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?encryption=none&flow=xtls-rprx-vision&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&security=reality&sid=9c29d5bf24cadfba&sni=www.apple.com&type=tcp#VLESS 🇯🇵 REALITY+PBK+SID+VISION [443]
+hysteria2://CG-LPMl3zidAEVb2mib0SPkW@starlink-fjp8.1card.cc:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇯🇵 QUIC [443]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@54.64.16.147:8087#SS 🇯🇵 AEAD [8087]
+hysteria2://IhxAvkqJjKQvKDeV3VRlGOwd@starlink-fjp3.1card.cc:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇯🇵 QUIC [443]
 
-ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:80#SS 🇯🇵 AEAD [80]
-
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.83:5555#SS 🇯🇵 AEAD [5555]
-
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#SS 🇯🇵 AEAD [5555]
-
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#SS 🇯🇵 AEAD [5555]
-
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.41:5555#SS 🇯🇵 AEAD [5555]
+hysteria2://ae0bdd0d-4269-40df-a263-d3bbebb21ab0@135.149.36.252:3488?insecure=1&sni=admin.blob.core.windows.net#Hysteria2 🇯🇵 QUIC [3488]
 

@@ -2,9 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#SS 🇸🇬 AEAD [19999]
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#SS 🇸🇬 AEAD [19999]
-
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#Hysteria2 🇸🇬 QUIC [443]
+hysteria2://CG-LPMl3zidAEVb2mib0SPkW@starlink-fsg3.6send.com:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇸🇬 QUIC [443]
 

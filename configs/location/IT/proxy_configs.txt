@@ -2,13 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://385773c5-dcda-436f-a271-7226ec6da178@172.213.240.54:443?encryption=none&flow=xtls-rprx-vision&pbk=NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE&security=reality&sid=8d068b86dc62227f&sni=dl.google.com&type=tcp#VLESS 🇮🇹 REALITY+PBK+SID+VISION [443]
+hysteria2://2tGvJsF7BayQpvr071fYtIYo@starlink-fit1.251313.xyz:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇮🇹 QUIC [443]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#SS 🇮🇹 AEAD [19999]
-
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it5734.shopingggg.ir:19999#SS 🇮🇹 AEAD [19999]
-
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#SS 🇮🇹 AEAD [8388]
+hysteria2://MxVP5vREzh_ugO-cdR8F7udW@starlink-fit2.251313.xyz:443?insecure=1&sni=www.cloudflare.com#Hysteria2 🇮🇹 QUIC [443]
 
 hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.162:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#Hysteria2 🇮🇹 QUIC [8443]
+
+hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.163:8443?insecure=1&sni=hopp-netherland-new.dynuddns.net#Hysteria2 🇮🇹 QUIC [8443]
 
