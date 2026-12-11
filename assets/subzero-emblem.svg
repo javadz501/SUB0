@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+<title id="title">Icebound ninja mask emblem</title>
+<desc id="desc">Original stylized ice-ninja mask emblem, a visual tribute to Sub-Zero.</desc>
+<defs>
+  <linearGradient id="ice" x1="80" y1="70" x2="430" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#effcff"/><stop offset=".28" stop-color="#8ce8ff"/><stop offset=".62" stop-color="#39a9e8"/><stop offset="1" stop-color="#526bdb"/></linearGradient>
+  <linearGradient id="shade" x1="120" y1="100" x2="390" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#173b5c"/><stop offset="1" stop-color="#071727"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="260" cy="260" r="218" fill="none" stroke="#67d9ff" stroke-opacity=".16" stroke-width="2" stroke-dasharray="5 13"/>
+<circle cx="260" cy="260" r="185" fill="none" stroke="#9beaff" stroke-opacity=".12"/>
+<path d="M260 43 405 126 442 286 350 426 260 474 170 426 78 286 115 126 260 43Z" fill="url(#shade)" stroke="url(#ice)" stroke-width="5" filter="url(#glow)"/>
+<path d="M260 79 375 145 403 276 329 390 260 431 191 390 117 276 145 145 260 79Z" fill="#0b1c2d" stroke="#58c8f5" stroke-opacity=".5" stroke-width="2"/>
+<path d="M149 174 226 192 260 224 294 192 371 174 347 245 302 264 260 248 218 264 173 245 149 174Z" fill="url(#ice)" opacity=".95"/>
+<path d="m179 211 55 14-21 23-39-9 5-28Zm162 0-55 14 21 23 39-9-5-28Z" fill="#06111e"/>
+<path d="M260 242 228 282 260 315 292 282 260 242Z" fill="url(#ice)"/>
+<path d="m206 286 54 29 54-29-12 72-42 37-42-37-12-72Z" fill="url(#shade)" stroke="url(#ice)" stroke-width="4"/>
+<path d="m218 306 42 21 42-21-10 42-32 27-32-27-10-42Z" fill="url(#ice)" opacity=".9"/>
+<path d="M155 141 117 101M365 141l38-40M126 330l-36 30M394 330l36 30" stroke="#8ce8ff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+<path d="M260 80v92M260 354v72M144 260h-35M376 260h35" stroke="#d8f9ff" stroke-opacity=".45" stroke-width="2"/>
+<path d="m100 100 18 2-8 17M420 100l-18 2 8 17M100 420l18-2-8-17M420 420l-18-2 8-17" fill="none" stroke="#67d9ff" stroke-width="3" opacity=".65"/>
+</svg>
