@@ -1,0 +1,49 @@
+name: Deploy SUB0 dashboard
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - ".github/workflows/deploy-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sub0-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate dashboard files
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          test -s docs/index.html
+          test -s docs/assets/subzero-emblem.svg
+          python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          html = Path("docs/index.html").read_text(encoding="utf-8")
+          assert "SUB0" in html
+          assert 'assets/subzero-emblem.svg' in html
+          ElementTree.parse("docs/assets/subzero-emblem.svg")
+          print("Dashboard source validation passed.")
+          PY
+
+      - name: Publish GitHub Pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: \${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./docs
+          force_orphan: true
+          commit_message: "deploy: publish SUB0 dashboard"
