@@ -2,19 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://16079c57-b94d-4e4a-b974-538acdb8f23a@178.104.67.24:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [9053]
-
 vless://16079c57-b94d-4e4a-b974-538acdb8f23a@xn-free.onlinernet.ir:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [9053]
-
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@178.105.254.165:443?security=reality&encryption=none&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=static85.killershop.shop&sid=1b2a3f#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [443]
-
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?encryption=none&flow=xtls-rprx-vision&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&security=reality&sid=1b2a3f&sni=app66.killershop.shop&type=tcp#VLESS 🇩🇪 REALITY+PBK+SID+VISION [443]
-
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@78.46.249.178:443?encryption=none&flow=xtls-rprx-vision&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&security=reality&sid=1b2a3f&sni=api57.killershop.shop&type=tcp#VLESS 🇩🇪 REALITY+PBK+SID+VISION [443]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#SS 🇩🇪 AEAD [8388]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQWV9GSmV5Z0hPR3ByXzhDLUYxZ2pHTGpHSllBaURvTA@78.18.9.17:154#SS 🇩🇪 AEAD [154]
 
 hysteria2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@93.119.195.207:443?insecure=1&sni=nl.minon.pro#Hysteria2 🇩🇪 QUIC [443]
 
@@ -31,10 +19,6 @@ hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&ob
 hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
 hysteria2://KevinZakarian@179.61.132.96:8443?security=tls&obfs=salamander&obfs-password=KevinZakarian&insecure=1&sni=179.61.132.96#Hysteria2 🇩🇪 QUIC+OBFS [8443]
-
-hysteria2://PxIE6CPCwqanLO9RUSz88f9jELFR1H5B@82.27.2.201:8444?sni=n-eu-oidh.amberfieldtech.com&obfs=salamander&obfs-password=s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv#Hysteria2 🇩🇪 QUIC+OBFS [8444]
-
-hysteria2://Telegram@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#Hysteria2 🇩🇪 QUIC+OBFS [36264]
 
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Hysteria2 🇩🇪 QUIC+OBFS [443]
 

@@ -4,7 +4,7 @@
 
 hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?insecure=1&sni=jp.fuxe-source.top#Hysteria2 🇯🇵 QUIC [443]
 
-hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q==@8.209.253.145:16888?insecure=1&sni=8.209.253.145#Hysteria2 🇯🇵 QUIC [16888]
+hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q==@8.209.253.145:16888?sni=8.209.253.145#Hysteria2 🇯🇵 QUIC [16888]
 
 hysteria2://ae0bdd0d-4269-40df-a263-d3bbebb21ab0@135.149.36.252:3488?insecure=1&sni=admin.blob.core.windows.net#Hysteria2 🇯🇵 QUIC [3488]
 
