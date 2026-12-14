@@ -2,3 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://11610593-fb13-406e-8bbe-91cd64581640@ss.cdnconnss.org:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ss.cdnconnss.org&pbk=7Gi8eiUU9TIVbGuvSU16gl5-Aqt7tcCSB9x6CSxyvik&fp=firefox#VLESS 🇬🇧 REALITY+PBK+VISION+UTLS [443]
+

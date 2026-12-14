@@ -6,5 +6,7 @@ vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTotVzJCNWFJY2tJU0pwTUJNei1OYVR3@172.237.73.233:1081#SS 🇸🇬 AEAD [1081]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTotVzJCNWFJY2tJU0pwTUJNei1OYVR3@sg.sth-outline.giize.com:1081#SS 🇸🇬 AEAD [1081]
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.151.210.160:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+
+hysteria2://WYkP20f6ry2XbFsvQV1T4PPR@13.214.136.57:50000?insecure=1&sni=sg-transit-2.nebulacloud.win#Hysteria2 🇸🇬 QUIC [50000]
 
