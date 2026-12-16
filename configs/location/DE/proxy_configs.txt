@@ -4,7 +4,11 @@
 
 vless://16079c57-b94d-4e4a-b974-538acdb8f23a@xn-free.onlinernet.ir:9053?security=reality&encryption=none&pbk=sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9ef61e7bb420a318#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [9053]
 
-hysteria2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@93.119.195.207:443?insecure=1&sni=nl.minon.pro#Hysteria2 🇩🇪 QUIC [443]
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206OEV6K1NWRlVoMkt0Ri9LdFNzZi9OSThMUHcxUjZ2QThqYlYxV2VzRVZjWT06eEFMUG5RNGxydGc0ZHlHR2hnUDllUmV5aTlCc1QxOFVqR1Fja2NnMVJrTT0@172.104.231.229:8443#SS 🇩🇪 2022+BLAKE3 [8443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4QUxQblE0bHJ0ZzRkeUdHaGdQOWVSZXlpOUJzVDE4VWpHUWNrY2cxUmtNPQ@172.104.231.229:443#SS 🇩🇪 AEAD [443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#SS 🇩🇪 AEAD [8388]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
