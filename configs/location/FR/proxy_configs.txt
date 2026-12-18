@@ -6,8 +6,6 @@ vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&
 
 vless://0f82d566-1273-43c5-a73c-229997b3b4b0@213.199.57.127:2087?encryption=none&flow=xtls-rprx-vision&pbk=Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc&security=reality&sid=42&sni=blog.api.www.cloudflare.com&type=tcp#VLESS 🇫🇷 REALITY+PBK+SID+VISION [2087]
 
-vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@62.210.24.143:32202?security=reality&type=xhttp&path=/G3EEoH63&host=www.amazon.com&sni=www.amazon.com&fp=chrome&sid=f57d8f26&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&mode=auto&encryption=none#VLESS 🇫🇷 XHTTP+REALITY+PBK+SID+UTLS [32202]
-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#SS 🇫🇷 AEAD [443]
 
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?sni=13.36.234.11&path=%2f&allow_insecure=1#Hysteria2 🇫🇷 QUIC [443]
