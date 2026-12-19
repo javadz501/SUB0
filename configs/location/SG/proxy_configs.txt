@@ -2,3 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#Hysteria2 🇸🇬 QUIC [443]
+
+hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#Hysteria2 🇸🇬 QUIC+OBFS [443]
+
