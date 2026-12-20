@@ -6,49 +6,43 @@
 
 
 
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#VLESS 🇵🇱 RAW+REALITY+PBK+SID+VISION [443]
-
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443]
 
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#VLESS 🇺🇸 REALITY+PBK+SID+VISION [443]
 
 vless://07d78cd3-611b-45d9-a6fe-f167f4376940@77.92.157.140:443?security=reality&encryption=none&pbk=0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wwwqa.microsoft.com&sid=69b5e8164bb0a4#VLESS 🇹🇷 REALITY+PBK+SID+VISION+UTLS [443]
 
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [443]
-
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@wwww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=625ca087#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [443]
-
 vless://0f82d566-1273-43c5-a73c-229997b3b4b0@213.199.57.127:2087?security=reality&encryption=none&pbk=Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=blog.api.www.cloudflare.com&sid=42#VLESS 🇫🇷 REALITY+PBK+SID+VISION [2087]
 
-vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?security=reality&encryption=none&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [2087]
-
-vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:8443?security=reality&encryption=none&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [8443]
-
-vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&security=reality&sid=0dfc23fe80778c00&sni=www.cloudflare.com&type=raw#VLESS 🇪🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443]
+vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&type=raw&alpn=h2,http/1.1&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno#VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [28190]
 
 vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443?security=reality&type=raw&sni=www.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&encryption=none#VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443]
 
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@13.141.51.162:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#VLESS 🇭🇰 REALITY+PBK+SID+UTLS [443]
+
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?security=reality&encryption=none&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&host=55661dt.nl9.hopnode.icu&headerType=none&fp=chrome&type=tcp&sni=55661dt.nl9.hopnode.icu&sid=e1fe01eaac657173#VLESS 🇫🇮 REALITY+PBK+SID+UTLS [443]
 
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.144:443?security=reality&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&fp=chrome&sni=55661dt.nl9.hopnode.icu&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu&path=/#VLESS 🇫🇮 REALITY+PBK+SID+UTLS [443]
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?security=reality&encryption=none&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&headerType=none&fp=firefox&type=tcp&sni=55661dt.nl9.hopnode.icu&sid=e1fe01eaac657173#VLESS 🇮🇹 REALITY+PBK+SID+UTLS [443]
 
-vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@84.75.64.115:443?security=reality&packetEncoding=xudp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#VLESS 🇺🇦 REALITY+PBK+SID+UTLS [443]
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@84.75.64.115:443?security=reality&packetEncoding=xudp&sni=55661dt.nl9.hopnode.icu&fp=firefox&sid=e1fe01eaac657173&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY#VLESS 🇺🇸 REALITY+PBK+SID+UTLS [443]
 
 vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&security=reality&sid=9c56fddf237e8eaf&sni=www.cloudflare.com&type=raw#VLESS 🇺🇸 RAW+REALITY+PBK+SID+VISION+UTLS [443]
 
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&host=SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#VLESS 🇫🇮 REALITY+PBK+SID+VISION+UTLS [443]
+vless://1faf34a0-4182-73c4-9db7-545d5ed49723@leviko-de8619.shopingggg.ir:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443]
+
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#VLESS 🇫🇮 REALITY+PBK+SID+VISION [443]
 
 vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@62.210.24.143:32202?security=reality&type=xhttp&path=/G3EEoH63&host=www.amazon.com&sni=www.amazon.com&fp=chrome&sid=f57d8f26&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&mode=auto&encryption=none#VLESS 🇫🇷 XHTTP+REALITY+PBK+SID+UTLS [32202]
 
-vless://30015d0e-c436-427f-81a7-cf00eb383586@188.40.20.154:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&fp=chrome&spx=/e987e7586d6b091&type=tcp&sni=beta.www.cloudflare.com&sid=02b5f434b264#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [8080]
+vless://30141b47-419a-4338-9fae-4b10ec6bc24e@adheres-scruple.quick-cdn.net:443?security=tls&type=ws&path=/ws&host=adheres-scruple.quick-cdn.net&alpn=http/1.1&sni=adheres-scruple.quick-cdn.net&fp=chrome#VLESS 🇺🇸 WS+TLS+UTLS [443]
 
 vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&security=reality&sid=fced7dc1d1f38b1e&sni=www.samsung.com&type=xhttp#VLESS 🇳🇱 XHTTP+REALITY+PBK+SID [443]
 
-vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d1qgbph83a8fw2.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d1qgbph83a8fw2.cloudfront.net#VLESS 🇩🇪 WS+TLS+UTLS [443]
+trojan://123456@34.142.148.208:443?sni=sg.ctt25.uk&type=tcp#Trojan 🇸🇬 TLS [443]
+
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206VFVCTm45Qi8wcXlLc0NIUGhjRFhReGszTUNFWFQ0UDlaZmNTQUtSQjZ1Zz06aE45QjR3ZXRVTHlwdkgyVE5Uc2NwVG5VaVlRSFJ2aUVzdit3OFA1NlRYOD0@vip12.farvyboy.ir:39182#SS 🇳🇱 2022+BLAKE3 [39182]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#SS 🇳🇱 AEAD [443]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOVpaWFZhMzR4N3NDNDh3OUZLUTU0VUtIaUpKR1RWZ0tGcHBCUmd2aUxyVkNBWVZWeUtaZEQzb2JicGpDeWszMVY1YjJHMmQ3eHpxbWFQQkZkY2hlQ1ZCOVVRNFpnaEY@156.67.120.205:51628#SS 🇵🇱 AEAD [51628]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#SS 🇫🇷 AEAD [443]
 
@@ -70,17 +64,19 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ@194.38.23.137:51348#SS 🇺🇦 AEAD [51348]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#SS 🇿🇦 AEAD [443]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZUjhDNW5WQjRCR2dFOVJD@20.238.51.151:443#SS 🇮🇪 AEAD [443]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZHVCOUhHeFFIakEyU0JNUmprSFg2@102.37.156.224:443#SS 🇿🇦 AEAD [443]
 
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
 
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#Hysteria2 🇵🇱 QUIC [42848]
 
 hysteria2://083417772bc618cd61f0cca23dd91680@167.179.34.31:55443?insecure=1&sni=gorbachev-new-th.kvnfreetest.uk#Hysteria2 🇹🇭 QUIC [55443]
 
 hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#Hysteria2 🇺🇸 QUIC [8443]
+
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?sni=127.0.0.1#Hysteria2 🇰🇷 QUIC [50160]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
@@ -91,8 +87,6 @@ hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sn
 hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@89.125.156.80:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
 hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
-
-hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#Hysteria2 🇷🇺 QUIC [11592]
 
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#Hysteria2 🇫🇮 QUIC+OBFS [443]
 
@@ -150,7 +144,11 @@ hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-kr-003.fastervpn.world:443?insecure=1&s
 
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#Hysteria2 🇹🇼 QUIC [443]
 
-hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.178:8080?insecure=1&sni=hopp-romania-new.roxa.org#Hysteria2 🇩🇿 QUIC [8080]
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=vk.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+
+hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.178:8080?insecure=1&sni=hopp-romania-new.roxa.org#Hysteria2 🇷🇴 QUIC [8080]
 
 hysteria2://Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0@85.204.107.181:8080?insecure=1&sni=hopp-romania-new.roxa.org#Hysteria2 🇩🇿 QUIC [8080]
 
@@ -200,8 +198,6 @@ hysteria2://YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc@go.wwwinternetvideo
 
 hysteria2://YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc@go2.wwwinternetvideo.click:443?insecure=1&sni=admin.wwwinternetvideo.click#Hysteria2 🇷🇺 QUIC [443]
 
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?insecure=1&sni=sync.lvregina.top#Hysteria2 🇦🇺 QUIC [34433]
-
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#Hysteria2 🇺🇸 QUIC+OBFS [443]
 
 hysteria2://aad14334740e854a0e24fe5dcf414967@p1ldar.fizikade.ir:8883?security=tls&obfs=salamander&obfs-password=esdxfcghoewaahabvrrbU9dfghjh&insecure=0&sni=p1ldar.fizikade.ir#Hysteria2 🏳️ QUIC+OBFS [8883]
@@ -226,11 +222,11 @@ hysteria2://bce6c821-200d-421f-bf3d-7159e5246ea0@hy2.123266.xyz:33333?sni=hy2.12
 
 hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8444?insecure=1&obfs=salamander&obfs-password=HVD1C0uyo38mMz8B&sni=vpn.local#Hysteria2 🇳🇱 QUIC+OBFS [8444]
 
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#Hysteria2 🇪🇸 QUIC [443]
-
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#Hysteria2 🇺🇸 QUIC [443]
 
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#Hysteria2 🇸🇪 QUIC [443]
+
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz#Hysteria2 🇸🇬 QUIC [16435]
 
 hysteria2://dongtaiwang.com@142.249.37.90:44356?sni=hy2.561891.xyz#Hysteria2 🇺🇸 QUIC [44356]
 
@@ -263,5 +259,3 @@ hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@222.167.212.81:8443?sni=hopp-leg
 hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@222.167.212.82:8443?insecure=1&sni=hopp-legend-se.roxa.org#Hysteria2 🇫🇮 QUIC [8443]
 
 hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#Hysteria2 🇸🇬 QUIC+OBFS [443]
-
-hysteria2://mkL3AfdSZIpTWRB9TcWPn9vywPGN89MRHg3ToRDj@64.188.98.171:443?insecure=1&sni=germany3.h2corp.local#Hysteria2 🇩🇪 QUIC [443]
