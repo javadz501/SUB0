@@ -124,11 +124,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.92.157.140",
+            "address": "163.128.99.186",
             "port": 443,
             "users": [
               {
-                "id": "07d78cd3-611b-45d9-a6fe-f167f4376940",
+                "id": "08e8f802-15b1-4874-8ed5-724a869a359e",
                 "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
@@ -141,11 +141,11 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "wwwqa.microsoft.com",
-          "publicKey": "0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck",
-          "password": "0yW5mXPaqjGM3mB9MXvGiR-reByjKFFFzuDrr6zb4Ck",
-          "shortId": "69b5e8164bb0a4",
-          "fingerprint": "chrome"
+          "serverName": "www.apple.com",
+          "publicKey": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "password": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
+          "shortId": "52cec7b7cc6880ad",
+          "fingerprint": "safari"
         }
       },
       "tag": "proxy-3"
@@ -155,11 +155,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "213.199.57.127",
+            "address": "5.231.240.131",
             "port": 2087,
             "users": [
               {
-                "id": "0f82d566-1273-43c5-a73c-229997b3b4b0",
+                "id": "11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf",
                 "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
@@ -172,10 +172,10 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "blog.api.www.cloudflare.com",
-          "publicKey": "Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc",
-          "password": "Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc",
-          "shortId": "42",
+          "serverName": "storage.yandex.ru",
+          "publicKey": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
+          "password": "3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4",
+          "shortId": "9f3c71a2b8d4e5f6",
           "fingerprint": "chrome"
         }
       },
@@ -186,11 +186,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "159.89.87.21",
-            "port": 28190,
+            "address": "lastvbot.barnikle1.me",
+            "port": 1050,
             "users": [
               {
-                "id": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
+                "id": "1781592b-2487-46d2-a621-e1a0e6d57905",
                 "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
@@ -203,10 +203,10 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "aws.amazon.com",
-          "publicKey": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
-          "password": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
-          "shortId": "",
+          "serverName": "www.linkedin.com",
+          "publicKey": "bNpg56GtTArrVyrnonNlMA-3JyYIAFATdgsH_wn0gmc",
+          "password": "bNpg56GtTArrVyrnonNlMA-3JyYIAFATdgsH_wn0gmc",
+          "shortId": "4ea6a183",
           "fingerprint": "chrome"
         }
       },
@@ -248,12 +248,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "13.141.51.162",
-            "port": 443,
+            "address": "gormesabzi.jafarghasemiturkk.ir",
+            "port": 8080,
             "users": [
               {
-                "id": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-                "flow": "",
+                "id": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
+                "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
               }
@@ -265,11 +265,11 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "55661dt.nl9.hopnode.icu",
-          "publicKey": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "password": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "shortId": "e1fe01eaac657173",
-          "fingerprint": "firefox"
+          "serverName": "beta.www.cloudflare.com",
+          "publicKey": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
+          "password": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
+          "shortId": "02b5f434b264",
+          "fingerprint": "chrome"
         }
       },
       "tag": "proxy-7"
@@ -279,12 +279,12 @@
       "settings": {
         "vnext": [
           {
-            "address": "164.5.225.125",
+            "address": "185.95.231.156",
             "port": 443,
             "users": [
               {
-                "id": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-                "flow": "",
+                "id": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
+                "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
               }
@@ -296,10 +296,10 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "55661dt.nl9.hopnode.icu",
-          "publicKey": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "password": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "shortId": "e1fe01eaac657173",
+          "serverName": "www.apple.com",
+          "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+          "password": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+          "shortId": "a3a578ab",
           "fingerprint": "chrome"
         }
       },
@@ -310,11 +310,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "55661dt.nl9.hopnode.icu",
+            "address": "nl2-cf.manicoder.ir",
             "port": 443,
             "users": [
               {
-                "id": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
+                "id": "26e32143-1d5a-411f-900a-4609300c4f1f",
                 "flow": "",
                 "encryption": "none",
                 "level": 8
@@ -324,141 +324,21 @@
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "55661dt.nl9.hopnode.icu",
-          "publicKey": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "password": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "shortId": "e1fe01eaac657173",
-          "fingerprint": "firefox"
+        "network": "httpupgrade",
+        "security": "tls",
+        "httpupgradeSettings": {
+          "path": "/qqBV1VN6xIWqXkG0XXU4h",
+          "host": "nl2-cf.manicoder.ir"
+        },
+        "tlsSettings": {
+          "serverName": "nl2-cf.manicoder.ir",
+          "fingerprint": "chrome",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       },
       "tag": "proxy-9"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.75.64.115",
-            "port": 443,
-            "users": [
-              {
-                "id": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
-                "flow": "",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "55661dt.nl9.hopnode.icu",
-          "publicKey": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "password": "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY",
-          "shortId": "e1fe01eaac657173",
-          "fingerprint": "firefox"
-        }
-      },
-      "tag": "proxy-10"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "195.211.98.43",
-            "port": 443,
-            "users": [
-              {
-                "id": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
-                "flow": "xtls-rprx-vision",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "publicKey": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-          "password": "xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA",
-          "shortId": "9c56fddf237e8eaf",
-          "fingerprint": "random"
-        }
-      },
-      "tag": "proxy-11"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "leviko-de8619.shopingggg.ir",
-            "port": 443,
-            "users": [
-              {
-                "id": "1faf34a0-4182-73c4-9db7-545d5ed49723",
-                "flow": "xtls-rprx-vision",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "usw.org",
-          "publicKey": "gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ",
-          "password": "gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ",
-          "shortId": "3c49",
-          "fingerprint": "firefox"
-        }
-      },
-      "tag": "proxy-12"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "77.83.247.149",
-            "port": 443,
-            "users": [
-              {
-                "id": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
-                "flow": "xtls-rprx-vision",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "publicKey": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "password": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "shortId": "1b430b2d",
-          "fingerprint": "chrome"
-        }
-      },
-      "tag": "proxy-13"
     },
     {
       "protocol": "vless",
@@ -494,44 +374,7 @@
           "fingerprint": "chrome"
         }
       },
-      "tag": "proxy-14"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "adheres-scruple.quick-cdn.net",
-            "port": 443,
-            "users": [
-              {
-                "id": "30141b47-419a-4338-9fae-4b10ec6bc24e",
-                "flow": "",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "wsSettings": {
-          "path": "/ws",
-          "headers": {
-            "Host": "adheres-scruple.quick-cdn.net"
-          }
-        },
-        "tlsSettings": {
-          "serverName": "adheres-scruple.quick-cdn.net",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      },
-      "tag": "proxy-15"
+      "tag": "proxy-10"
     },
     {
       "protocol": "vless",
@@ -567,43 +410,17 @@
           "fingerprint": "chrome"
         }
       },
-      "tag": "proxy-16"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "34.142.148.208",
-            "port": 443,
-            "password": "123456",
-            "level": 8
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "sg.ctt25.uk",
-          "fingerprint": "chrome",
-          "alpn": [
-            "h2",
-            "http/1.1"
-          ]
-        }
-      },
-      "tag": "proxy-17"
+      "tag": "proxy-11"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "vip12.farvyboy.ir",
-            "port": 39182,
+            "address": "187.54.52.254",
+            "port": 30115,
             "method": "2022-blake3-aes-256-gcm",
-            "password": "TUBNn9B/0qyKsCHPhcDXQxk3MCEXT4P9ZfcSAKRB6ug=:hN9B4wetULypvH2TNTscpTnUiYQHRviEsv+w8P56TX8=",
+            "password": "bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=",
             "level": 8
           }
         ]
@@ -611,7 +428,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-18"
+      "tag": "proxy-12"
     },
     {
       "protocol": "shadowsocks",
@@ -629,7 +446,79 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-19"
+      "tag": "proxy-13"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "108.181.88.2",
+            "port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "6yzcGxLalx0T",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-14"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "174.140.226.228",
+            "port": 45341,
+            "method": "chacha20-ietf-poly1305",
+            "password": "8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-15"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "38.207.142.92",
+            "port": 3443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-16"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "104.224.80.123",
+            "port": 48048,
+            "method": "chacha20-ietf-poly1305",
+            "password": "wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-17"
     },
     {
       "protocol": "shadowsocks",
@@ -647,7 +536,25 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-20"
+      "tag": "proxy-18"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "130.49.189.158",
+            "port": 43558,
+            "method": "chacha20-ietf-poly1305",
+            "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-19"
     },
     {
       "protocol": "shadowsocks",
@@ -665,7 +572,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-21"
+      "tag": "proxy-20"
     },
     {
       "protocol": "shadowsocks",
@@ -683,7 +590,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-22"
+      "tag": "proxy-21"
     },
     {
       "protocol": "shadowsocks",
@@ -701,7 +608,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-23"
+      "tag": "proxy-22"
     },
     {
       "protocol": "shadowsocks",
@@ -719,7 +626,61 @@
       "streamSettings": {
         "network": "tcp"
       },
+      "tag": "proxy-23"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "lists.damnsanket.link",
+            "port": 48048,
+            "method": "chacha20-ietf-poly1305",
+            "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
       "tag": "proxy-24"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "108.181.9.202",
+            "port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "G5p6ww4o67HB",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-25"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "108.181.133.138",
+            "port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "H12pAAJYL",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-26"
     },
     {
       "protocol": "shadowsocks",
@@ -737,17 +698,17 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-25"
+      "tag": "proxy-27"
     },
     {
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "130.49.189.158",
-            "port": 43558,
+            "address": "134.195.198.163",
+            "port": 443,
             "method": "chacha20-ietf-poly1305",
-            "password": "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=",
+            "password": "PmCqK98WqhSC",
             "level": 8
           }
         ]
@@ -755,7 +716,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-26"
+      "tag": "proxy-28"
     },
     {
       "protocol": "shadowsocks",
@@ -773,7 +734,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-27"
+      "tag": "proxy-29"
     },
     {
       "protocol": "shadowsocks",
@@ -791,7 +752,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-28"
+      "tag": "proxy-30"
     },
     {
       "protocol": "shadowsocks",
@@ -809,7 +770,61 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-29"
+      "tag": "proxy-31"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "38.99.82.34",
+            "port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "TyWIy6paiFUX",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-32"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "108.181.121.178",
+            "port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "WSyL4XTwNsdv",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-33"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "102.133.165.160",
+            "port": 16233,
+            "method": "chacha20-ietf-poly1305",
+            "password": "Xsy8Ox4yOV3xLlpxtjzs3X",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      },
+      "tag": "proxy-34"
     },
     {
       "protocol": "shadowsocks",
@@ -827,7 +842,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-30"
+      "tag": "proxy-35"
     },
     {
       "protocol": "shadowsocks",
@@ -845,7 +860,7 @@
       "streamSettings": {
         "network": "tcp"
       },
-      "tag": "proxy-31"
+      "tag": "proxy-36"
     },
     {
       "protocol": "freedom",
