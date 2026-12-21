@@ -2,27 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#VLESS 🇸🇬 REALITY+PBK+SID+VISION+UTLS [443]
+
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@104.224.80.123:48048#SS 🇸🇬 AEAD [48048]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREtRa0tvVVF3a2NtNFY0eXNQTEw4OTRaVmV2WnVqc0JTdzhpVHp5UnBkbmdjODZGTU5iV0gxOGtueHFnVUpmUkNUWU1WWlNTdXRUWVlLVHpqZ2Z4dHRtTGlBQ3R0Qnk@lists.damnsanket.link:48048#SS 🇸🇬 AEAD [48048]
 
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.103:443?sni=hy-direct-sg.w-mebel.pro#Hysteria2 🇸🇬 QUIC [443]
-
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [16435]
-
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435?sni=zaobasg.890718.xyz%252csg&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [16435]
-
-hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=138.2.73.238&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [50160]
-
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#Hysteria2 🇸🇬 QUIC [443]
-
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?sni=www.cloudflare.com&path=%2f&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY&allow_insecure=1#Hysteria2 🇸🇬 QUIC+OBFS [443]
-
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [443]
-
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?sni=vpn-sg-001.fastervpn.world&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [443]
-
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?sni=vpn-sg-001.fastervpn.world&path=%2f&allow_insecure=1#Hysteria2 🇸🇬 QUIC [443]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#Trojan 🇸🇬 TLS [443]
+trojan://123456@34.142.148.208:443?sni=sg.ctt25.uk&type=tcp#Trojan 🇸🇬 TLS [443]
 
