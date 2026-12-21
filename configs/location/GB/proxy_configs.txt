@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443?sni=hy-us-102-154.w-mebel.pro&path=%2f#Hysteria2 🇬🇧 QUIC [443]
-
