@@ -4,9 +4,5 @@
 
 vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#VLESS 🇸🇬 REALITY+PBK+SID+VISION+UTLS [443]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@104.224.80.123:48048#SS 🇸🇬 AEAD [48048]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3dHJUeDJMRzRwMWUyMzdKNFR5RFdtOHViUkU3ajZteFBqanRyNEN2TU5xRzIza01mem9pTlNkZ3FmYVRUa0RlOTV3aHp1MndSMTFlZ0Vqd1duNVFnM0FBWU1yS1RDc2o@lists.damnsanket.link:48048#SS 🇸🇬 AEAD [48048]
-
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.228.25.1:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
+trojan://123456@34.142.148.208:443?sni=sg.ctt25.uk&type=tcp#Trojan 🇸🇬 TLS [443]
 

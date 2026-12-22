@@ -2,9 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://08c66d85-3958-48f7-9292-b09585e21774@leviko-nl4260.shopingggg.ir:443?security=reality&encryption=none&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.blokker.nl&sid=99b8d353e73e0b27#VLESS 🇨🇦 REALITY+PBK+SID+VISION [443]
+vless://08c66d85-3958-48f7-9292-b09585e21774@155.94.135.176:443?security=reality&amp;encryption=none&amp;pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.blokker.nl&amp;sid=99b8d353e73e0b27#VLESS 🇨🇦 REALITY+PBK+SID+VISION [443]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0M@134.195.198.163:443#SS 🇨🇦 AEAD [443]
+vless://08c66d85-3958-48f7-9292-b09585e21774@leviko-nl4260.shopingggg.ir:443?security=reality&encryption=none&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.blokker.nl&sid=99b8d353e73e0b27#VLESS 🇨🇦 REALITY+PBK+SID+VISION [443]
 
 hysteria2://2429bee3-e0c1-47dd-b420-75e6512b184b@40.233.102.224:30300?insecure=1&sni=www.bing.com#Hysteria2 🇨🇦 QUIC [30300]
 
