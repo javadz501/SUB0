@@ -2,3 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://09bd1111-3003-4570-aae3-4f1f09921bd4@aws5-0a94.ir-learn.com:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=azlzwffsssgzk7gc2my9jaqb3vptaisnbitftlakqk5lr0kdfzsf6u8dn9p9wsoh&alpn=http/1.1&sni=aws5-0a94.ir-learn.com&fp=chrome&encryption=none#VLESS 🇮🇪 WS+TLS+UTLS [443]
+

@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-hysteria2://Qgzr9bt3Mk1I7JBPePZa1Q==@8.209.253.145:16888?insecure=1&sni=8.209.253.145#Hysteria2 🇯🇵 QUIC [16888]
-

@@ -2,6 +2,10 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MkNJNVl1MGpuZ3AyVDRXZHlvNE0rRW5PYk1KZmM4M0dIeUowcllDVlA1UT06Q3JMa0pFOFhrWlFOejMvd0o0MGd4M0wvUVc5V3lEdURuamI3c1M0MXdzYz0@5.230.172.235:2322#SS 🇩🇪 2022+BLAKE3 [2322]
+
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206SWNPaWNxU0M3VGVGaEhtVG8yUGJxMWtuM2FKYVZnOHhpVUszMmJkMEFRdz06enZSS2l6TERxWlpaK0JJd2tJdWE1MG8rQlEzdzJPTHprMXRYSWFHVGp3az0@shadow.ehsanazizi-speed-server.com:2128#SS 🇩🇪 2022+BLAKE3 [2128]
+
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@replay.wwwinternetvideo.click:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
@@ -23,8 +27,6 @@ hysteria2://V1UQuwa-4PRIDW2paxrPe58RcxXHPGyFIGS-5QojaM8@144.31.221.57:443?insecu
 hysteria2://V1UQuwa-4PRIDW2paxrPe58RcxXHPGyFIGS-5QojaM8@player.wwwinternetvideo.click:443?insecure=1&sni=player.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
 hysteria2://VPNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Hysteria2 🇩🇪 QUIC+OBFS [36264]
-
-hysteria2://a2685b4e2d5255fa9e0badc996ec8fbc@5.187.3.230:8443?sni=de1.allgoodvpn.su#Hysteria2 🇩🇪 QUIC [8443]
 
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@135.125.204.154:35000?security=tls&obfs=salamander&obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0&sni=api.kermanshahi.org#Hysteria2 🇩🇪 QUIC+OBFS [35000]
 
