@@ -44,7 +44,7 @@ Choose the output compatible with your client and import the corresponding subsc
 | Configuration | Format | Servers | Subscription |
 |:--|:--:|--:|:--|
 <!-- SUB0_COUNTS_START -->
-| **Xray Tested** | `TXT` | 128 | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Xray Tested** | `TXT` | 126 | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
 | **Xray Maximum** | `TXT` | 749 | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
 | **Xray Load Balanced Maximum** | `JSON` | 611 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
 | **sing-box Tested** | `JSON` | 40 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |

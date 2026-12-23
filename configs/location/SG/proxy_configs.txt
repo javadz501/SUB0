@@ -2,9 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#VLESS 🇸🇬 REALITY+PBK+SID+VISION+UTLS [443]
-
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206T3pCdmlEUjd4UGtPTXYyNHh3b3VZUT09OnZua0xvS0dXeHU2UkhFUFNDckFheHc9PQ@45.77.170.234:9443#SS 🇸🇬 2022+BLAKE3 [9443]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOeEVEejZRVThIaFV2T1ZQaXB5amV4@18.139.206.83:60626#SS 🇸🇬 AEAD [60626]
 
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#Hysteria2 🇸🇬 QUIC [443]
 
