@@ -2,11 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#SS 🇫🇷 AEAD [443]
-
 vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#VLESS 🇫🇷 REALITY+PBK+SID+VISION+UTLS [443]
 
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?sni=13.36.234.11&path=%2f&allow_insecure=1#Hysteria2 🇫🇷 QUIC [443]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#SS 🇫🇷 AEAD [443]
 
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@35.181.166.40:443?insecure=1&sni=vpn-fr-002.fastervpn.world#Hysteria2 🇫🇷 QUIC [443]
 

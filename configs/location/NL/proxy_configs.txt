@@ -2,7 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#SS 🇳🇱 AEAD [443]
+vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#VLESS 🇳🇱 XHTTP+REALITY+PBK+SID [443]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ@108.181.122.170:443#SS 🇳🇱 AEAD [443]
 
@@ -12,17 +12,15 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212
 
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
 
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f&allow_insecure=1#Hysteria2 🇳🇱 QUIC [443]
-
 hysteria2://BWAFlp8g53@72.56.102.31:443?insecure=1#Hysteria2 🇳🇱 QUIC [443]
 
 hysteria2://CnVfXXvMzh@72.56.92.120:443?insecure=1&sni=hys13.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
 
 hysteria2://EkF2Yw0Lc7@72.56.16.243:443?insecure=1&sni=hys34.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
 
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
 

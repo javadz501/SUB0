@@ -4,5 +4,7 @@
 
 vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#VLESS 🇸🇬 REALITY+PBK+SID+VISION+UTLS [443]
 
-trojan://123456@34.142.148.208:443?sni=sg.ctt25.uk&type=tcp#Trojan 🇸🇬 TLS [443]
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206T3pCdmlEUjd4UGtPTXYyNHh3b3VZUT09OnZua0xvS0dXeHU2UkhFUFNDckFheHc9PQ@45.77.170.234:9443#SS 🇸🇬 2022+BLAKE3 [9443]
+
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#Hysteria2 🇸🇬 QUIC [443]
 
