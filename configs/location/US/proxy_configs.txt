@@ -2,37 +2,31 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@174.140.226.228:45341#SS 🇺🇸 AEAD [45341]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4WHY4ZVQ1VEhTN2NpUFVWUHJyVDZUYmhRa0pQcDFWak4yQm0ycW5DUUZicHdKQUEySHJCa1dESzlrNW9hQVlpcHpEVDNFcHZYV1FCMmh6UExoVzI4WTFFc3ExYmtZMnY@wiki.funnyzauber.monster:45341#SS 🇺🇸 AEAD [45341]
-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyMGQwYzM5ZjRkMDhjNmMzNmQ3Y2ZiNmE1ZWI2N2IxNQ@136.176.66.193:443#SS 🇺🇸 AEAD [443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#SS 🇺🇸 AEAD [443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#SS 🇺🇸 AEAD [28960]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHNXA2d3c0bzY3SEI@108.181.9.202:443#SS 🇺🇸 AEAD [443]
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMTJwQUFKWUw@108.181.133.138:443#SS 🇺🇸 AEAD [443]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443#SS 🇺🇸 AEAD [443]
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpYZDRHOXhuN0FnVDg4bXNDWUM5TVpmYXZNVXFkM2RXRk5BdnN3aTZLZmFEOVljZXhwdE1iUG40Y1NFQ0VNekRndkFNb21BV0pIeXdlcUplcjk5c3NNVllHSDZUSzhrNGM@216.172.144.199:40643#SS 🇺🇸 AEAD [40643]
-
-vless://00d1384c-5532-49a5-b993-a5602c788317@18.118.70.147:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=sgn2pxtfey3iyaytezmttrd81wrakrs5bjgvad1qw9bapq5927cxlybcxzi37lmu&alpn=http/1.1&sni=aws70-1c23.ir-learn.com&fp=chrome&encryption=none#VLESS 🇺🇸 WS+TLS+UTLS [443]
-
 vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=raw#VLESS 🇺🇸 RAW+REALITY+PBK+VISION+UTLS [443]
+
+vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&alpn=http/1.1&sni=aws99-11a7.ir-learn.com&fp=chrome&encryption=none#VLESS 🇺🇸 WS+TLS+UTLS [443]
 
 vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?security=reality&alpn=networld_vpn-channel&encryption=none&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com#VLESS 🇺🇸 REALITY+PBK+VISION+UTLS [28190]
 
-vless://1966b41c-2b1d-4377-96b4-be1fcf9d7adf@aws18-b40e.ir-learn.com:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22&alpn=http/1.1&sni=aws18-b40e.ir-learn.com&fp=chrome&encryption=none#VLESS 🇺🇸 WS+TLS+UTLS [443]
+vless://1966b41c-2b1d-4377-96b4-be1fcf9d7adf@aws18-b40e.ir-learn.com:443?path=/Cpanel/Api/Logs/key=0i1g2k5967pft1o6e2822fmv7edbdlr5y41ikxu3f0abqebej5xweuvlntkf1g22&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws18-b40e.ir-learn.com#VLESS 🇺🇸 WS+TLS+UTLS [443]
 
-vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#VLESS 🇺🇸 REALITY+PBK+SID+VISION [443]
+vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#VLESS 🇺🇸 REALITY+PBK+SID+VISION [443]
 
 vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com/?&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443]
 
 vless://23b848b7-93e5-4d96-b36d-ed704912e5b7@5.34.178.120:443?security=reality&encryption=none&pbk=4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=e16bbf1a5bee2321#VLESS 🇺🇸 REALITY+PBK+SID+VISION+UTLS [443]
 
 vless://2818bf9f-edde-4fe2-aeb0-dd76ab33abb5@aws52-f20e.ir-learn.com:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=ia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q&alpn=http/1.1&sni=aws52-f20e.ir-learn.com&fp=chrome&encryption=none#VLESS 🇺🇸 WS+TLS+UTLS [443]
-
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@48.103.230.79:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#VLESS 🇺🇸 REALITY+PBK+SID [443]
 
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sni=iosapps.itunes.apple.com#Hysteria2 🇺🇸 QUIC [443]
 

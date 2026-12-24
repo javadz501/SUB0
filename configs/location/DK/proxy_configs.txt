@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://33657c78-c983-4a68-99cc-1758dfe42bf6@3.174.10.126:443?security=tls&type=ws&path=/&host=d14jyezfrcyf60.cloudfront.net&alpn=http/1.1&sni=d14jyezfrcyf60.cloudfront.net&fp=chrome&encryption=none#VLESS 🇩🇰 WS+TLS+UTLS [443]
-
