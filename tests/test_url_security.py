@@ -1,0 +1,77 @@
+import socket
+
+import pytest
+
+from url_security import UnsafeURLError, validate_public_https_url
+
+
+def _dns_record(address):
+    return (
+        socket.AF_INET6 if ":" in address else socket.AF_INET,
+        socket.SOCK_STREAM,
+        6,
+        "",
+        (address, 443, 0, 0) if ":" in address else (address, 443),
+    )
+
+
+def test_accepts_public_https_hostname(monkeypatch):
+    monkeypatch.setattr(
+        socket,
+        "getaddrinfo",
+        lambda *args, **kwargs: [_dns_record("1.1.1.1")],
+    )
+
+    assert validate_public_https_url("https://feeds.example.org/config.txt") == (
+        "https://feeds.example.org/config.txt"
+    )
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "http://feeds.example.org/config.txt",
+        "https://user:password@feeds.example.org/config.txt",
+        "https://feeds.example.org:8443/config.txt",
+        "https://localhost/config.txt",
+        "https://service.local/config.txt",
+        "https://127.0.0.1/config.txt",
+        "https://[::1]/config.txt",
+        "https://feeds.example.org/config.txt#fragment",
+    ],
+)
+def test_rejects_unsafe_url_shapes(url):
+    with pytest.raises(UnsafeURLError):
+        validate_public_https_url(url)
+
+
+@pytest.mark.parametrize(
+    "addresses",
+    [
+        ["127.0.0.1"],
+        ["10.0.0.8"],
+        ["169.254.169.254"],
+        ["::1"],
+        ["fc00::1"],
+        ["1.1.1.1", "192.168.1.10"],
+    ],
+)
+def test_rejects_private_or_mixed_dns_answers(monkeypatch, addresses):
+    monkeypatch.setattr(
+        socket,
+        "getaddrinfo",
+        lambda *args, **kwargs: [_dns_record(address) for address in addresses],
+    )
+
+    with pytest.raises(UnsafeURLError):
+        validate_public_https_url("https://feeds.example.org/config.txt")
+
+
+def test_rejects_unresolvable_hostname(monkeypatch):
+    def fail_resolution(*args, **kwargs):
+        raise socket.gaierror("name resolution failed")
+
+    monkeypatch.setattr(socket, "getaddrinfo", fail_resolution)
+
+    with pytest.raises(UnsafeURLError):
+        validate_public_https_url("https://feeds.example.org/config.txt")
