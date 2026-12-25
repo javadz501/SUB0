@@ -7,6 +7,7 @@ import logging
 import requests
 import shutil
 import resource
+from functools import lru_cache
 from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
 from typing import List, Optional, Set
 from contextlib import closing, contextmanager
@@ -84,6 +85,24 @@ def get_usable_test_urls(candidate_urls: List[str], timeout: int = 6) -> List[st
         logger.warning("No test endpoints passed preflight; retaining only validated HTTPS endpoints")
         return safe_candidates
     return usable
+
+
+@lru_cache(maxsize=32)
+def validate_test_url(url: str) -> str:
+    return validate_public_https_url(url)
+
+
+def prepare_sandbox_file(path: str) -> None:
+    gid = os.environ.get("SUB0_SANDBOX_GID")
+    if gid is None:
+        return
+    if not gid.isdigit():
+        raise RuntimeError("Invalid SUB0_SANDBOX_GID")
+    sudo = shutil.which("sudo")
+    if not sudo:
+        raise RuntimeError("sudo is required to set sandbox file ownership")
+    subprocess.run([sudo, "-n", "chgrp", gid, path], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    os.chmod(path, 0o640)
 
 
 def build_sandbox_invocation(command: List[str]):
