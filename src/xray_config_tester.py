@@ -10,8 +10,8 @@ import sys
 from config import ProxyConfig
 import config_parser as parser
 import transport_builder
-from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port
-from url_security import PinnedHTTPSAdapter, validate_public_endpoint, validate_public_https_url
+from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file
+from url_security import PinnedHTTPSAdapter, validate_public_endpoint
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -178,7 +178,7 @@ class XrayBatchTester:
         session.proxies.update(proxies)
         start_time = time.time()
         try:
-            validate_public_https_url(self.test_url)
+            validate_test_url(self.test_url)
             response = session.get(self.test_url, timeout=self.timeout, allow_redirects=False, stream=True)
             try:
                 delay = int((time.time() - start_time) * 1000)
@@ -218,7 +218,7 @@ class XrayBatchTester:
         try:
             with os.fdopen(fd, 'w') as f:
                 json.dump(batch_config, f)
-            os.chmod(config_file, 0o640)
+            prepare_sandbox_file(config_file)
         except Exception as e:
             os.close(fd)
             logger.error(f"Failed to write batch config: {e}")
