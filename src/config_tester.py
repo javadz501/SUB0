@@ -8,7 +8,7 @@ import time
 import requests
 import sys
 from config import ProxyConfig
-from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, median_of, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file
+from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, median_of, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file, safe_config_protocol
 from url_security import PinnedHTTPSAdapter, validate_public_endpoint
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -148,7 +148,7 @@ class SingBoxBatchTester:
                         diagnostic = ' | '.join(diagnostic_lines)
                     logger.warning(f"Batch of {len(prepared)} failed to start ({diagnostic[:500]}), bisecting")
                     if len(prepared) == 1:
-                        logger.warning(f"Isolated failing outbound: {str(prepared[0][2])[:300]}")
+                        logger.warning("Isolated failing outbound at index %s (type=%s)", prepared[0][0], safe_config_protocol(prepared[0][2]))
                         results[prepared[0][3]] = (False, None)
                         return results
                     mid = len(prepared) // 2
