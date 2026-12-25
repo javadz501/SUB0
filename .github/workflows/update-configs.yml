@@ -30,6 +30,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90e1 # v7.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Ensure workflow runs on main
@@ -407,6 +408,8 @@ jobs:
           sed -i "s/performance_report\.html?v=[0-9]*/performance_report.html?v=$timestamp/" README.md
 
       - name: Commit and push validated outputs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -465,6 +468,9 @@ jobs:
           git diff --cached --check
           git diff --cached --stat
           git commit -m "Update proxy configs, stats and reports"
+
+          # Authenticate only for the publication step; no checkout credential is persisted.
+          gh auth setup-git
 
           # Retry only after a clean rebase onto the latest main. A conflict is fatal.
           for attempt in 1 2 3; do
