@@ -1,6 +1,6 @@
 import socket
 import time
-from testing_utils import wait_for_port, rotate_urls, median_of, find_free_port
+from testing_utils import wait_for_port, rotate_urls, median_of, find_free_port, build_sandbox_invocation
 from fakes import FakeProcess, DeadProcess, SlowListenerServer
 
 
@@ -81,3 +81,33 @@ def test_find_free_port_returns_usable_port():
         s.bind(('127.0.0.1', port))
     finally:
         s.close()
+
+
+def test_sandbox_invocation_drops_tokens_and_uses_restricted_identity(monkeypatch):
+    import testing_utils
+
+    monkeypatch.setenv("SUB0_SANDBOX_UID", "991")
+    monkeypatch.setenv("SUB0_SANDBOX_GID", "1001")
+    monkeypatch.setenv("SUB0_SANDBOX_HOME", "/tmp/sub0-sandbox-home")
+    monkeypatch.setenv("GH_TOKEN", "must-not-be-inherited")
+    monkeypatch.setenv("ACTIONS_RUNTIME_TOKEN", "must-not-be-inherited")
+    monkeypatch.setattr(testing_utils.shutil, "which", lambda name: f"/usr/bin/{name}")
+
+    command, env, enabled = build_sandbox_invocation(["xray", "run", "-c", "/tmp/config.json"])
+
+    assert enabled is True
+    assert command[:2] == ["/usr/bin/sudo", "-n"]
+    assert "--reuid=991" in command
+    assert "--regid=1001" in command
+    assert "--no-new-privs" in command
+    assert command[-4:] == ["xray", "run", "-c", "/tmp/config.json"]
+    assert "GH_TOKEN" not in env
+    assert "ACTIONS_RUNTIME_TOKEN" not in env
+    assert env["HOME"] == "/tmp/sub0-sandbox-home"
+
+
+def test_sandbox_invocation_rejects_partial_identity(monkeypatch):
+    monkeypatch.setenv("SUB0_SANDBOX_UID", "991")
+    monkeypatch.delenv("SUB0_SANDBOX_GID", raising=False)
+    with pytest.raises(RuntimeError):
+        build_sandbox_invocation(["xray", "version"])
