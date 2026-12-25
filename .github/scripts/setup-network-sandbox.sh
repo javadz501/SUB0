@@ -42,6 +42,9 @@ while read -r nameserver; do
   fi
 done < <(awk '$1 == "nameserver" { print $2 }' /etc/resolv.conf)
 
+sudo iptables -w -A SUB0_SANDBOX -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
+sudo ip6tables -w -A SUB0_SANDBOX -m conntrack --ctstate ESTABLISHED,RELATED -j RETURN
+
 for network in \
   0.0.0.0/8 \
   10.0.0.0/8 \
