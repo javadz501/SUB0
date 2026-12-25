@@ -105,15 +105,29 @@ def main():
     }
 
     rows = [
-        f"| **Xray Tested** | `TXT` | {counts['xray']} | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |",
-        f"| **Xray Maximum** | `TXT` | {counts['xray_max']} | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |",
-        f"| **Xray Load Balanced Maximum** | `JSON` | {counts['xray_balanced_max']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |",
-        f"| **sing-box Tested** | `JSON` | {counts['singbox_tested']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |",
-        f"| **sing-box Maximum** | `JSON` | {counts['singbox_max']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |",
-        f"| **Clash Maximum** | `YAML` | {counts['clash_max']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |",
-        f"| **sing-box Secure** | `JSON` | {counts['singbox_secure']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |",
-        f"| **Clash Tested** | `YAML` | {counts['clash_tested']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |",
-        f"| **Clash Secure** | `YAML` | {counts['clash_secure']} | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |",
+        "### Xray",
+        "",
+        "| Feed | Format | Servers | Link |",
+        "|:--|:--:|--:|:--:|",
+        f"| **Tested** | `TXT` | {counts['xray']} | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |",
+        f"| **Maximum** | `TXT` | {counts['xray_max']} | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |",
+        f"| **Load-balanced · Maximum** | `JSON` | {counts['xray_balanced_max']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |",
+        "",
+        "### sing-box",
+        "",
+        "| Feed | Format | Servers | Link |",
+        "|:--|:--:|--:|:--:|",
+        f"| **Tested** | `JSON` | {counts['singbox_tested']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |",
+        f"| **Maximum** | `JSON` | {counts['singbox_max']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |",
+        f"| **Secure** | `JSON` | {counts['singbox_secure']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |",
+        "",
+        "### Clash",
+        "",
+        "| Feed | Format | Servers | Link |",
+        "|:--|:--:|--:|:--:|",
+        f"| **Tested** | `YAML` | {counts['clash_tested']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |",
+        f"| **Maximum** | `YAML` | {counts['clash_max']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |",
+        f"| **Secure** | `YAML` | {counts['clash_secure']} | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |",
     ]
 
     content = README.read_text(encoding="utf-8")
