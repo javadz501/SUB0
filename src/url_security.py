@@ -15,6 +15,7 @@ from urllib3.exceptions import NewConnectionError
 from urllib3.util.connection import create_connection
 
 
+_RESERVED_HOSTS = {"localhost", "local", "localdomain", "internal", "test", "invalid", "example", "home.arpa", "onion"}
 _RESERVED_SUFFIXES = (
     ".localhost", ".local", ".localdomain", ".internal", ".test",
     ".invalid", ".example", ".home.arpa", ".onion",
@@ -38,7 +39,7 @@ def _normalize_host(host: str) -> str:
             normalized = host.rstrip(".").encode("idna").decode("ascii").lower()
         except UnicodeError as exc:
             raise UnsafeURLError("Invalid internationalized hostname") from exc
-        if not normalized or normalized == "localhost" or normalized.endswith(_RESERVED_SUFFIXES):
+        if not normalized or normalized in _RESERVED_HOSTS or normalized.endswith(_RESERVED_SUFFIXES):
             raise UnsafeURLError("Local or reserved hostnames are not allowed")
         return normalized
 
@@ -170,6 +171,7 @@ class PinnedHTTPSAdapter(HTTPAdapter):
                 or proxy_port is None
                 or parsed_proxy.username is not None
                 or parsed_proxy.password is not None
+                or parsed_proxy.path not in ("", "/")
                 or parsed_proxy.query
                 or parsed_proxy.fragment
             ):
@@ -182,13 +184,14 @@ class PinnedHTTPSAdapter(HTTPAdapter):
         port = parsed.port or 443
         if port != 443:
             raise UnsafeURLError("Only the default HTTPS port is allowed")
-        addresses = resolve_public_addresses(parsed.hostname, port)
-        key = (parsed.hostname.lower(), port, addresses)
+        normalized_host = _normalize_host(parsed.hostname)
+        addresses = resolve_public_addresses(normalized_host, port)
+        key = (normalized_host, port, addresses)
         with self._pinned_pools_lock:
             pool = self._pinned_pools.get(key)
             if pool is None:
                 pool = PinnedHTTPSConnectionPool(
-                    host=parsed.hostname,
+                    host=normalized_host,
                     port=port,
                     pinned_ips=addresses,
                     maxsize=self._pool_maxsize,
