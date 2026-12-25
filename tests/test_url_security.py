@@ -3,6 +3,7 @@ import socket
 import pytest
 
 from requests import Request
+import url_security
 from url_security import (PinnedHTTPSAdapter, UnsafeURLError, resolve_public_addresses, validate_public_endpoint, validate_public_https_url)
 
 
@@ -113,3 +114,24 @@ def test_https_adapter_rejects_non_loopback_proxy():
             adapter.get_connection_with_tls_context(request, verify=True, proxies={"https": "http://192.168.1.10:8080"}, cert=None)
     finally:
         adapter.close()
+
+
+
+def test_pinned_connection_dials_only_the_validated_ip(monkeypatch):
+    attempted = []
+    sentinel = object()
+
+    def fake_connect(address, *args, **kwargs):
+        attempted.append(address)
+        return sentinel
+
+    monkeypatch.setattr(url_security, "create_connection", fake_connect)
+    connection = url_security.PinnedHTTPSConnection(
+        host="origin.example.org",
+        port=443,
+        timeout=2,
+        pinned_ips=("1.1.1.1",),
+    )
+
+    assert connection._new_conn() is sentinel
+    assert attempted == [("1.1.1.1", 443)]
