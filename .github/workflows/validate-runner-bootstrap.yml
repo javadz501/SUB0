@@ -8,6 +8,7 @@ on:
       - ".github/workflows/validate-runner-bootstrap.yml"
 
 permissions:
+  # This workflow verifies the exact pinned runner actions.
   contents: read
 
 jobs:
