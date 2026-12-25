@@ -1,7 +1,7 @@
 import pytest
 import socket
 import time
-from testing_utils import wait_for_port, rotate_urls, median_of, find_free_port, build_sandbox_invocation
+from testing_utils import wait_for_port, rotate_urls, median_of, find_free_port, build_sandbox_invocation, safe_config_protocol
 from fakes import FakeProcess, DeadProcess, SlowListenerServer
 
 
@@ -112,3 +112,18 @@ def test_sandbox_invocation_rejects_partial_identity(monkeypatch):
     monkeypatch.delenv("SUB0_SANDBOX_GID", raising=False)
     with pytest.raises(RuntimeError):
         build_sandbox_invocation(["xray", "version"])
+
+
+
+def test_safe_config_protocol_never_exposes_proxy_credentials():
+    uri = "vless://secret-uuid@proxy.example.net:443?path=/private-token#secret-tag"
+    outbound = {
+        "type": "trojan",
+        "server": "proxy.example.net",
+        "password": "secret-password",
+        "server_port": 443,
+    }
+
+    assert safe_config_protocol(uri) == "VLESS"
+    assert safe_config_protocol(outbound) == "TROJAN"
+    assert safe_config_protocol({"uuid": "secret-uuid"}) == "UNKNOWN"
