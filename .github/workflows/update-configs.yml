@@ -2,6 +2,15 @@
 name: Run Config-Updater
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "requirements-dev.txt"
+      - ".github/scripts/setup-network-sandbox.sh"
+      - ".github/workflows/update-configs.yml"
   schedule:
     - cron: '30 4,12,20 * * *' # 08:00, 16:00, 00:00 Tehran
   workflow_dispatch:
@@ -25,6 +34,7 @@ jobs:
     timeout-minutes: ${{ inputs.generate_max_configs && 360 || 25 }}
     env:
       GENERATE_MAX_CONFIGS: ${{ github.event_name == 'workflow_dispatch' && inputs.generate_max_configs || 'false' }}
+      PUBLISH_OUTPUTS: ${{ github.event_name != 'push' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90e1 # v7.0.1
@@ -54,8 +64,16 @@ jobs:
         run: |
           set -Eeuo pipefail
           python -m pip install -r requirements.txt
+          python -m pip install -r requirements-dev.txt
           sudo apt-get update
-          sudo apt-get install -y jq unzip
+          sudo apt-get install -y jq unzip iptables
+
+      - name: Run unit and security regression tests
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          python -m pytest -q
+          bash -n .github/scripts/setup-network-sandbox.sh
 
       - name: Install Xray with retry
         shell: bash
@@ -144,7 +162,13 @@ jobs:
             sleep 15
           done
 
-      - name: Prepare isolated pipeline workspace
+      - name: Configure restricted network process sandbox
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          bash .github/scripts/setup-network-sandbox.sh
+
+      - name: Prepare isolated staging workspace
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -181,6 +205,8 @@ jobs:
           rm -f assets/channel_stats_chart.svg assets/performance_report.html
 
       - name: Run pipeline and validate fresh outputs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -189,11 +215,12 @@ jobs:
 
           if [[ "$GENERATE_MAX_CONFIGS" == "true" ]]; then
             echo "MAX mode enabled for this manual run."
-            python src/fetch_configs.py --maximum-power
+            GH_TOKEN="$GH_TOKEN" python src/fetch_configs.py --maximum-power
           else
             echo "Standard mode enabled; MAX generation is disabled."
-            python src/fetch_configs.py
+            GH_TOKEN="$GH_TOKEN" python src/fetch_configs.py
           fi
+          unset GH_TOKEN
           test -s configs/proxy_configs.txt || {
             echo "Fetch stage produced no fresh proxy_configs.txt; refusing to publish." >&2
             exit 1
@@ -350,6 +377,7 @@ jobs:
           test -s assets/performance_report.html
 
       - name: Publish validated outputs to repository workspace
+        if: env.PUBLISH_OUTPUTS == 'true'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -401,12 +429,14 @@ jobs:
           fi
           
       - name: Update subscription configuration counts
+        if: env.PUBLISH_OUTPUTS == 'true'
         shell: bash
         run: |
           set -Eeuo pipefail
           python .github/scripts/update_subscription_counts.py
           
       - name: Update README cache-busting timestamps
+        if: env.PUBLISH_OUTPUTS == 'true'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -415,6 +445,7 @@ jobs:
           sed -i "s/performance_report\.html?v=[0-9]*/performance_report.html?v=$timestamp/" README.md
 
       - name: Commit and push validated outputs
+        if: env.PUBLISH_OUTPUTS == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         shell: bash
