@@ -11,6 +11,7 @@ from config import ProxyConfig
 import config_parser as parser
 import transport_builder
 from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port
+from url_security import PinnedHTTPSAdapter, validate_public_endpoint, validate_public_https_url
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -57,6 +58,7 @@ class XrayBatchTester:
                 data = parser.decode_vmess(config_str)
                 if not data:
                     return None
+                validate_public_endpoint(data.get('add'), data.get('port'))
                 outbound = {
                     "protocol": "vmess",
                     "settings": {
@@ -77,6 +79,7 @@ class XrayBatchTester:
                 data = parser.parse_vless(config_str)
                 if not data:
                     return None
+                validate_public_endpoint(data.get('address'), data.get('port'))
                 outbound = {
                     "protocol": "vless",
                     "settings": {
@@ -97,6 +100,7 @@ class XrayBatchTester:
                 data = parser.parse_trojan(config_str)
                 if not data:
                     return None
+                validate_public_endpoint(data.get('address'), data.get('port'))
                 outbound = {
                     "protocol": "trojan",
                     "settings": {
@@ -113,6 +117,7 @@ class XrayBatchTester:
                 data = parser.parse_shadowsocks(config_str)
                 if not data:
                     return None
+                validate_public_endpoint(data.get('address'), data.get('port'))
                 outbound = {
                     "protocol": "shadowsocks",
                     "settings": {
@@ -168,16 +173,24 @@ class XrayBatchTester:
             'https': f'http://127.0.0.1:{port}'
         }
         session = requests.Session()
+        session.trust_env = False
+        session.mount('https://', PinnedHTTPSAdapter())
         session.proxies.update(proxies)
         start_time = time.time()
         try:
-            response = session.get(self.test_url, timeout=self.timeout)
-            delay = int((time.time() - start_time) * 1000)
-            if response.status_code in (200, 204):
-                return config_str, True, delay
-            return config_str, False, None
+            validate_public_https_url(self.test_url)
+            response = session.get(self.test_url, timeout=self.timeout, allow_redirects=False, stream=True)
+            try:
+                delay = int((time.time() - start_time) * 1000)
+                if response.status_code in (200, 204):
+                    return config_str, True, delay
+                return config_str, False, None
+            finally:
+                response.close()
         except Exception:
             return config_str, False, None
+        finally:
+            session.close()
 
     def run_batch(self, entries: List[Tuple[str, Dict]]) -> Dict[str, Tuple[bool, Optional[int]]]:
         results: Dict[str, Tuple[bool, Optional[int]]] = {}
@@ -205,6 +218,7 @@ class XrayBatchTester:
         try:
             with os.fdopen(fd, 'w') as f:
                 json.dump(batch_config, f)
+            os.chmod(config_file, 0o640)
         except Exception as e:
             os.close(fd)
             logger.error(f"Failed to write batch config: {e}")
