@@ -68,16 +68,24 @@ class SingBoxBatchTester:
             'https': f'http://127.0.0.1:{port}'
         }
         session = requests.Session()
+        session.trust_env = False
+        session.mount('https://', PinnedHTTPSAdapter())
         session.proxies.update(proxies)
         start_time = time.time()
         try:
-            response = session.get(self.test_url, timeout=timeout if timeout is not None else self.timeout)
-            delay = int((time.time() - start_time) * 1000)
-            if response.status_code in (200, 204):
-                return tag, True, delay
-            return tag, False, None
+            validate_public_https_url(self.test_url)
+            response = session.get(self.test_url, timeout=timeout if timeout is not None else self.timeout, allow_redirects=False, stream=True)
+            try:
+                delay = int((time.time() - start_time) * 1000)
+                if response.status_code in (200, 204):
+                    return tag, True, delay
+                return tag, False, None
+            finally:
+                response.close()
         except Exception:
             return tag, False, None
+        finally:
+            session.close()
 
     def run_batch(self, outbounds: List[Dict]) -> Dict[str, Tuple[bool, Optional[int]]]:
         results: Dict[str, Tuple[bool, Optional[int]]] = {}
@@ -89,6 +97,7 @@ class SingBoxBatchTester:
         for idx, outbound in enumerate(outbounds):
             tag = outbound.get('tag', f'unknown-{idx}')
             try:
+                validate_public_endpoint(outbound.get('server'), outbound.get('server_port'))
                 port = find_free_port(exclude=allocated_ports)
                 allocated_ports.add(port)
             except Exception as e:
@@ -105,6 +114,7 @@ class SingBoxBatchTester:
         try:
             with os.fdopen(fd, 'w') as f:
                 json.dump(batch_config, f)
+            os.chmod(config_file, 0o640)
         except Exception as e:
             os.close(fd)
             logger.error(f"Failed to write batch config: {e}")
@@ -322,20 +332,6 @@ def run_preflight_checks(singbox_path: str) -> None:
                 failures.append(f"{name}: preflight check itself failed ({e})")
                 continue
 
-        if outbound.get('type') in QUIC_PROTOCOLS:
-            start = time.time()
-            try:
-                results = tester.run_batch([outbound])
-            except Exception as e:
-                failures.append(f"{name}: connection probe itself failed ({e})")
-                continue
-            elapsed = time.time() - start
-            ok = results.get(outbound['tag'], (False, None))[0]
-            if not ok and elapsed < PREFLIGHT_FAST_FAIL_THRESHOLD:
-                failures.append(
-                    f"{name}: rejected almost instantly ({elapsed:.1f}s, expected a full {PREFLIGHT_TIMEOUT_SECONDS}s "
-                    f"timeout against an unreachable test address) - likely a shape the installed sing-box core cannot use, not a dead server"
-                )
 
     if failures:
         logger.warning(
@@ -343,7 +339,7 @@ def run_preflight_checks(singbox_path: str) -> None:
             f"with the installed sing-box core:\n" + "\n".join(f"  - {f}" for f in failures)
         )
     else:
-        logger.info(f"Preflight check passed: all {len(PREFLIGHT_SAMPLE_LINKS)} sample outbound shapes behaved normally against the installed sing-box core")
+        logger.info(f"Preflight check passed: all {len(PREFLIGHT_SAMPLE_LINKS)} sample outbound shapes passed offline syntax validation")
 
 
 def main():
