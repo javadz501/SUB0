@@ -27,7 +27,7 @@ permissions:
 
 concurrency:
   group: update-proxy-configs
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   update-configs:
@@ -43,7 +43,11 @@ jobs:
           set -Eeuo pipefail
           git init --quiet "$GITHUB_WORKSPACE"
           git -C "$GITHUB_WORKSPACE" remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          git -C "$GITHUB_WORKSPACE" fetch --no-tags origin "$GITHUB_REF"
+          if [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
+            git -C "$GITHUB_WORKSPACE" fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          else
+            git -C "$GITHUB_WORKSPACE" fetch --no-tags origin "$GITHUB_REF"
+          fi
           git -C "$GITHUB_WORKSPACE" checkout --quiet --detach "$GITHUB_SHA"
           test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)" = "$GITHUB_SHA"
 
@@ -86,8 +90,10 @@ jobs:
           set -Eeuo pipefail
           python -m pip install -r requirements.txt
           python -m pip install -r requirements-dev.txt
-          sudo apt-get update
-          sudo apt-get install -y jq unzip iptables
+          if [[ "$GITHUB_EVENT_NAME" != "push" ]]; then
+            sudo apt-get update
+            sudo apt-get install -y jq unzip iptables
+          fi
 
       - name: Run unit and security regression tests
         shell: bash
@@ -95,8 +101,11 @@ jobs:
           set -Eeuo pipefail
           python -m pytest -q
           bash -n .github/scripts/setup-network-sandbox.sh
+          bash -n .github/scripts/run-pipeline.sh
+          python -m compileall -q src tests
 
       - name: Install Xray with retry
+        if: github.event_name != 'push'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -143,6 +152,7 @@ jobs:
           done
 
       - name: Install sing-box with retry
+        if: github.event_name != 'push'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -184,12 +194,14 @@ jobs:
           done
 
       - name: Configure restricted network process sandbox
+        if: github.event_name != 'push'
         shell: bash
         run: |
           set -Eeuo pipefail
           bash .github/scripts/setup-network-sandbox.sh
 
       - name: Prepare isolated staging workspace
+        if: github.event_name != 'push'
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -226,7 +238,7 @@ jobs:
           rm -f assets/channel_stats_chart.svg assets/performance_report.html
 
       - name: Run standard pipeline and validate fresh outputs
-        if: env.GENERATE_MAX_CONFIGS != 'true'
+        if: github.event_name != 'push' && env.GENERATE_MAX_CONFIGS != 'true'
         timeout-minutes: 25
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -236,7 +248,7 @@ jobs:
           bash .github/scripts/run-pipeline.sh
 
       - name: Run MAX pipeline and validate fresh outputs
-        if: env.GENERATE_MAX_CONFIGS == 'true'
+        if: github.event_name != 'push' && env.GENERATE_MAX_CONFIGS == 'true'
         timeout-minutes: 360
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
