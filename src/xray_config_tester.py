@@ -225,7 +225,14 @@ class XrayBatchTester:
                 json.dump(batch_config, f)
             prepare_sandbox_file(config_file)
         except Exception as e:
-            os.close(fd)
+            try:
+                os.close(fd)
+            except OSError:
+                pass
+            try:
+                os.unlink(config_file)
+            except OSError:
+                pass
             logger.error(f"Failed to write batch config: {e}")
             for _, _, _, cs in prepared:
                 results[cs] = (False, None)
