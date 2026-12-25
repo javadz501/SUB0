@@ -11,7 +11,7 @@ from typing import Dict, Optional, Tuple, List, Set
 from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings'))
 from user_settings import LOCATION_APIS
-from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, safe_url_label, validate_public_https_url
 import config_parser as parser
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -160,7 +160,7 @@ class ConfigEnricher:
                     })
                     logger.info(f"Registered API: {domain}")
             except Exception as e:
-                logger.warning(f"Failed to register '{api_input}': {e}")
+                logger.warning("Failed to register location API (%s)", type(e).__name__)
         
         if not apis:
             logger.error("No location APIs configured!")
@@ -171,7 +171,7 @@ class ConfigEnricher:
         try:
             safe_url = validate_public_https_url(url)
         except UnsafeURLError as exc:
-            logger.warning("Rejected unsafe location API URL %s: %s", url, exc)
+            logger.warning("Rejected unsafe location API URL %s (%s)", safe_url_label(url), type(exc).__name__)
             return None, None
 
         for attempt in range(retries):
@@ -198,14 +198,14 @@ class ConfigEnricher:
                     except (UnicodeDecodeError, json.JSONDecodeError):
                         return None, None
             except requests.exceptions.Timeout:
-                logger.debug("Timeout for %s (attempt %s/%s)", safe_url, attempt + 1, retries)
+                logger.debug("Timeout for %s (attempt %s/%s)", safe_url_label(safe_url), attempt + 1, retries)
                 if attempt < retries - 1:
                     time.sleep(0.5)
             except requests.exceptions.RequestException as exc:
-                logger.debug("Request error for %s: %s", safe_url, exc)
+                logger.debug("Request error for %s (%s)", safe_url_label(safe_url), type(exc).__name__)
                 break
             except Exception as exc:
-                logger.debug("Unexpected error for %s: %s", safe_url, exc)
+                logger.debug("Unexpected error for %s (%s)", safe_url_label(safe_url), type(exc).__name__)
                 break
             finally:
                 if response is not None:
