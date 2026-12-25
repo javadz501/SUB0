@@ -4,7 +4,7 @@ import pytest
 
 from requests import Request
 import url_security
-from url_security import (PinnedHTTPSAdapter, UnsafeURLError, resolve_public_addresses, validate_public_endpoint, validate_public_https_url)
+from url_security import (PinnedHTTPSAdapter, UnsafeURLError, resolve_public_addresses, safe_url_label, validate_public_endpoint, validate_public_https_url)
 
 
 def _dns_record(address):
@@ -135,3 +135,24 @@ def test_pinned_connection_dials_only_the_validated_ip(monkeypatch):
 
     assert connection._new_conn() is sentinel
     assert attempted == [("1.1.1.1", 443)]
+
+
+
+def test_safe_url_label_redacts_credentials_path_query_and_fragment():
+    label = safe_url_label(
+        "https://user:secret@api.example.org:8443/private/path?token=hidden#fragment"
+    )
+
+    assert label == "https://api.example.org:8443"
+    assert "user" not in label
+    assert "secret" not in label
+    assert "private" not in label
+    assert "token" not in label
+    assert "hidden" not in label
+
+
+def test_safe_url_label_handles_ipv6_and_invalid_urls():
+    assert safe_url_label("https://[2606:4700:4700::1111]:443/path?key=value") == (
+        "https://[2606:4700:4700::1111]:443"
+    )
+    assert safe_url_label("not a url") == "<invalid-url>"
