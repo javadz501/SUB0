@@ -77,6 +77,10 @@ jobs:
                 echo "Xray download failed; trying next candidate if available." >&2
                 continue
               fi
+              if ! printf '%s  %s\\n' 'e4bd9119f50ae7c41658b1abd0679ae06f98bd864a2907ff33f2f2cf7081b214' xray.zip | sha256sum --check --status; then
+                echo "Xray archive SHA-256 verification failed." >&2
+                continue
+              fi
               if ! unzip -o xray.zip xray geoip.dat geosite.dat; then
                 echo "Xray archive extraction failed." >&2
                 continue
@@ -117,6 +121,10 @@ jobs:
               rm -f sing-box.deb
               if ! curl --fail --silent --show-error --location --retry 3 --max-time 90 -o sing-box.deb "$candidate"; then
                 echo "sing-box download failed; trying next candidate if available." >&2
+                continue
+              fi
+              if ! printf '%s  %s\\n' '4e9b8809aed0e3ac78ad14fa3a0af533402425d736f0cc9dc75b1c03d381b614' sing-box.deb | sha256sum --check --status; then
+                echo "sing-box package SHA-256 verification failed." >&2
                 continue
               fi
               if sudo apt-get install -y ./sing-box.deb && sing-box version; then
