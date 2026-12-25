@@ -5,7 +5,7 @@ SANDBOX_GROUP="sub0-sandbox"
 SANDBOX_USER="sub0-sandbox"
 SANDBOX_HOME="/tmp/sub0-sandbox-home"
 
-if [[ -z "\${GITHUB_ENV:-}" ]]; then
+if [[ -z "${GITHUB_ENV:-}" ]]; then
   echo "GITHUB_ENV is required." >&2
   exit 1
 fi
@@ -85,5 +85,5 @@ printf 'SUB0_SANDBOX_UID=%s\n' "$SANDBOX_UID" >> "$GITHUB_ENV"
 printf 'SUB0_SANDBOX_GID=%s\n' "$SANDBOX_GID" >> "$GITHUB_ENV"
 printf 'SUB0_SANDBOX_HOME=%s\n' "$SANDBOX_HOME" >> "$GITHUB_ENV"
 
-echo "Restricted process sandbox configured for UID \${SANDBOX_UID}."
+echo "Restricted process sandbox configured for UID ${SANDBOX_UID}."
 echo "Public egress is allowed; private, loopback, link-local and reserved destinations are blocked except DNS to configured resolvers."
