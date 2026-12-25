@@ -5,6 +5,9 @@ import signal
 import subprocess
 import logging
 import requests
+import shutil
+import resource
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
 from typing import List, Optional, Set
 from contextlib import closing, contextmanager
 
@@ -56,17 +59,73 @@ def wait_for_port(process, port: int, max_wait: float = 3.0, poll_interval: floa
 
 def get_usable_test_urls(candidate_urls: List[str], timeout: int = 6) -> List[str]:
     usable = []
-    for url in candidate_urls:
-        try:
-            response = requests.get(url, timeout=timeout)
-            if response.status_code in (200, 204):
-                usable.append(url)
-        except Exception as e:
-            logger.warning(f"Test endpoint unreachable, skipping: {url} ({str(e)[:80]})")
+    safe_candidates = []
+    session = requests.Session()
+    session.trust_env = False
+    session.mount("https://", PinnedHTTPSAdapter())
+    try:
+        for url in candidate_urls:
+            try:
+                safe_url = validate_public_https_url(url)
+                safe_candidates.append(safe_url)
+                response = session.get(safe_url, timeout=timeout, allow_redirects=False, stream=True)
+                try:
+                    if response.status_code in (200, 204):
+                        usable.append(safe_url)
+                finally:
+                    response.close()
+            except UnsafeURLError as exc:
+                logger.warning("Rejected unsafe test endpoint %s: %s", url, exc)
+            except Exception as exc:
+                logger.warning("Test endpoint unreachable, skipping: %s (%s)", url, str(exc)[:80])
+    finally:
+        session.close()
     if not usable:
-        logger.warning("No test endpoints passed preflight check, falling back to full configured list")
-        return list(candidate_urls)
+        logger.warning("No test endpoints passed preflight; retaining only validated HTTPS endpoints")
+        return safe_candidates
     return usable
+
+
+def build_sandbox_invocation(command: List[str]):
+    uid = os.environ.get("SUB0_SANDBOX_UID")
+    gid = os.environ.get("SUB0_SANDBOX_GID")
+    if uid is None and gid is None:
+        return list(command), os.environ.copy(), False
+    if not uid or not gid or not uid.isdigit() or not gid.isdigit():
+        raise RuntimeError("Incomplete or invalid SUB0 sandbox identity")
+    sudo = shutil.which("sudo")
+    setpriv = shutil.which("setpriv")
+    if not sudo or not setpriv:
+        raise RuntimeError("The SUB0 process sandbox requires sudo and setpriv")
+    sandbox_env = {
+        "PATH": os.environ.get("PATH", "/usr/local/bin:/usr/bin:/bin"),
+        "HOME": os.environ.get("SUB0_SANDBOX_HOME", "/tmp/sub0-sandbox-home"),
+        "TMPDIR": "/tmp",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+    }
+    sandbox_command = [
+        sudo, "-n", setpriv, f"--reuid={uid}", f"--regid={gid}",
+        "--clear-groups", "--no-new-privs", "--bounding-set=-all",
+        "--inh-caps=-all", "--", *command,
+    ]
+    return sandbox_command, sandbox_env, True
+
+
+def _sandbox_preexec():
+    os.setsid()
+    limits = (
+        (resource.RLIMIT_CPU, (900, 900)),
+        (resource.RLIMIT_FSIZE, (64 * 1024 * 1024, 64 * 1024 * 1024)),
+        (resource.RLIMIT_NOFILE, (512, 512)),
+        (resource.RLIMIT_NPROC, (256, 256)),
+        (resource.RLIMIT_CORE, (0, 0)),
+    )
+    for limit, value in limits:
+        try:
+            resource.setrlimit(limit, value)
+        except (OSError, ValueError):
+            raise RuntimeError(f"Unable to apply sandbox resource limit {limit}")
 
 def rotate_urls(urls: List[str], offset: int) -> List[str]:
     if not urls:
@@ -84,11 +143,13 @@ def median_of(values: List[int]) -> int:
 def managed_process(command: List[str]):
     process = None
     try:
+        sandbox_command, sandbox_env, sandbox_enabled = build_sandbox_invocation(command)
         process = subprocess.Popen(
-            command,
+            sandbox_command,
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
-            preexec_fn=os.setsid
+            env=sandbox_env,
+            preexec_fn=_sandbox_preexec if sandbox_enabled else os.setsid
         )
         yield process
     finally:
