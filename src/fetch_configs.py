@@ -5,7 +5,7 @@ import logging
 import re
 import sys
 from urllib.parse import quote, urljoin, urlparse
-from url_security import UnsafeURLError, validate_public_https_url
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
 from datetime import datetime, timedelta, timezone
 from typing import List, Dict, Optional, Set
 import requests
@@ -35,6 +35,7 @@ class ConfigFetcher:
         self.channel_protocol_counts: Dict[str, Dict[str, int]] = {}
         self.session = requests.Session()
         self.session.trust_env = False
+        self.session.mount("https://", PinnedHTTPSAdapter())
         self.session.headers.update(config.HEADERS)
 
     def remove_duplicates_by_endpoint(self, configs: List[str]) -> List[str]:
