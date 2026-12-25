@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  # The validator only reads public workflow source.
   contents: read
 
 jobs:
