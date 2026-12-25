@@ -4,7 +4,8 @@ import json
 import logging
 import re
 import sys
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urljoin, urlparse
+from url_security import UnsafeURLError, validate_public_https_url
 from datetime import datetime, timedelta, timezone
 from typing import List, Dict, Optional, Set
 import requests
@@ -33,6 +34,7 @@ class ConfigFetcher:
         self.seen_configs: Set[str] = set()
         self.channel_protocol_counts: Dict[str, Dict[str, int]] = {}
         self.session = requests.Session()
+        self.session.trust_env = False
         self.session.headers.update(config.HEADERS)
 
     def remove_duplicates_by_endpoint(self, configs: List[str]) -> List[str]:
@@ -77,40 +79,119 @@ class ConfigFetcher:
             logger.error(f"Error in extract_config: {str(e)}")
             return None
 
-    def fetch_with_retry(self, url: str) -> Optional[requests.Response]:
+    def _request_with_redirects(
+        self,
+        url: str,
+        headers: Optional[Dict[str, str]] = None,
+        max_bytes: int = 5 * 1024 * 1024
+    ) -> requests.Response:
+        current_url = url
+        request_headers = dict(headers or {})
+
+        for redirect_count in range(6):
+            validate_public_https_url(current_url)
+            response = self.session.get(
+                current_url,
+                headers=request_headers,
+                timeout=(10, self.config.REQUEST_TIMEOUT),
+                allow_redirects=False,
+                stream=True
+            )
+
+            if response.status_code in {301, 302, 303, 307, 308}:
+                location = response.headers.get("Location")
+                response.close()
+                if not location:
+                    raise UnsafeURLError("Redirect response has no Location header")
+                next_url = urljoin(current_url, location)
+                current_host = urlparse(current_url).hostname
+                next_host = urlparse(next_url).hostname
+                if current_host and next_host and current_host.lower() != next_host.lower():
+                    request_headers.pop("Authorization", None)
+                current_url = next_url
+                continue
+
+            response.raise_for_status()
+            content_length = response.headers.get("Content-Length")
+            if content_length:
+                try:
+                    if int(content_length) > max_bytes:
+                        response.close()
+                        raise UnsafeURLError("Source response exceeds the configured size limit")
+                except ValueError:
+                    pass
+
+            chunks = []
+            total_bytes = 0
+            try:
+                for chunk in response.iter_content(chunk_size=65536):
+                    if not chunk:
+                        continue
+                    total_bytes += len(chunk)
+                    if total_bytes > max_bytes:
+                        raise UnsafeURLError("Source response exceeds the configured size limit")
+                    chunks.append(chunk)
+            except Exception:
+                response.close()
+                raise
+
+            response._content = b"".join(chunks)
+            response._content_consumed = True
+            response.close()
+            return response
+
+        raise UnsafeURLError("Too many redirects")
+
+    def fetch_with_retry(
+        self,
+        url: str,
+        headers: Optional[Dict[str, str]] = None,
+        max_bytes: int = 5 * 1024 * 1024
+    ) -> Optional[requests.Response]:
         backoff = 1
         for attempt in range(self.config.MAX_RETRIES):
             try:
-                response = self.session.get(url, timeout=self.config.REQUEST_TIMEOUT)
-                response.raise_for_status()
-                return response
-            except requests.exceptions.HTTPError as e:
-                status_code = e.response.status_code if e.response is not None else None
-                is_retryable = status_code is not None and (status_code in RETRYABLE_STATUS_CODES or status_code >= 500)
-                
+                return self._request_with_redirects(url, headers=headers, max_bytes=max_bytes)
+            except UnsafeURLError as exc:
+                logger.error("Blocked unsafe source URL %s: %s", url, exc)
+                return None
+            except requests.exceptions.HTTPError as exc:
+                status_code = exc.response.status_code if exc.response is not None else None
+                is_retryable = status_code is not None and (
+                    status_code in RETRYABLE_STATUS_CODES or status_code >= 500
+                )
                 if not is_retryable:
-                    logger.error(f"Failed to fetch {url}: permanent HTTP error {status_code}")
+                    logger.error("Failed to fetch %s: permanent HTTP error %s", url, status_code)
                     return None
-                
                 if attempt == self.config.MAX_RETRIES - 1:
-                    logger.error(f"Failed to fetch {url} after {self.config.MAX_RETRIES} attempts: {str(e)}")
+                    logger.error(
+                        "Failed to fetch %s after %s attempts: %s",
+                        url, self.config.MAX_RETRIES, exc
+                    )
                     return None
-                
                 wait_time = min(self.config.RETRY_DELAY * backoff, 60)
-                logger.warning(f"Attempt {attempt + 1} failed with HTTP {status_code}, retrying in {wait_time}s")
+                logger.warning(
+                    "Attempt %s failed with HTTP %s, retrying in %ss",
+                    attempt + 1, status_code, wait_time
+                )
                 time.sleep(wait_time)
                 backoff *= 2
-            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
+            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
                 if attempt == self.config.MAX_RETRIES - 1:
-                    logger.error(f"Failed to fetch {url} after {self.config.MAX_RETRIES} attempts: {str(e)}")
+                    logger.error(
+                        "Failed to fetch %s after %s attempts: %s",
+                        url, self.config.MAX_RETRIES, exc
+                    )
                     return None
-                
                 wait_time = min(self.config.RETRY_DELAY * backoff, 60)
-                logger.warning(f"Attempt {attempt + 1} failed, retrying in {wait_time}s: {str(e)}")
+                logger.warning(
+                    "Attempt %s failed, retrying in %ss: %s",
+                    attempt + 1, wait_time, exc
+                )
                 time.sleep(wait_time)
                 backoff *= 2
-            except requests.RequestException as e:
-                logger.error(f"Failed to fetch {url}: non-retryable error: {str(e)}")
+            except requests.RequestException as exc:
+                logger.error("Failed to fetch %s: non-retryable request error: %s", url, exc)
                 return None
         return None
 
@@ -159,18 +240,20 @@ class ConfigFetcher:
             headers["Authorization"] = f"Bearer {token}"
 
         try:
-            repo_response = self.session.get(
-                f"https://api.github.com/repos/{owner}/{repo}",
-                headers=headers, timeout=self.config.REQUEST_TIMEOUT
+            repo_response = self.fetch_with_retry(
+                f"https://api.github.com/repos/{quote(owner, safe='')}/{quote(repo, safe='')}",
+                headers=headers
             )
-            repo_response.raise_for_status()
+            if repo_response is None:
+                return None
             branch = repo_response.json().get("default_branch", "main")
-            tree_response = self.session.get(
-                f"https://api.github.com/repos/{owner}/{repo}/git/trees/{quote(branch, safe='')}",
-                params={"recursive": "1"}, headers=headers,
-                timeout=self.config.REQUEST_TIMEOUT
+            tree_url = (
+                f"https://api.github.com/repos/{quote(owner, safe='')}/{quote(repo, safe='')}"
+                f"/git/trees/{quote(branch, safe='')}?recursive=1"
             )
-            tree_response.raise_for_status()
+            tree_response = self.fetch_with_retry(tree_url, headers=headers)
+            if tree_response is None:
+                return None
             tree = tree_response.json().get("tree", [])
         except (requests.RequestException, ValueError) as exc:
             logger.warning(f"Could not discover config files in GitHub repository {owner}/{repo}: {exc}")
@@ -204,8 +287,9 @@ class ConfigFetcher:
         for _, path, _ in selected:
             raw_url = f"https://raw.githubusercontent.com/{owner}/{repo}/{quote(branch, safe='')}/{quote(path, safe='/')}"
             try:
-                response = self.session.get(raw_url, timeout=self.config.REQUEST_TIMEOUT)
-                response.raise_for_status()
+                response = self.fetch_with_retry(raw_url, max_bytes=2_000_000)
+                if response is None:
+                    continue
                 content = response.text
                 if content and not content.lstrip().lower().startswith(("<!doctype html", "<html")):
                     total_bytes += len(content.encode("utf-8", errors="ignore"))
