@@ -50,8 +50,11 @@ class ChannelConfig:
         if not url or not isinstance(url, str):
             raise ValueError("Invalid URL")
         url = url.strip()
-        if not url.startswith(('http://', 'https://', 'ssconf://')):
-            raise ValueError("Invalid URL protocol")
+        parsed = urlparse(url)
+        if parsed.scheme.lower() not in {'https', 'ssconf'} or not parsed.hostname:
+            raise ValueError("Only HTTPS and ssconf source URLs are allowed")
+        if parsed.username is not None or parsed.password is not None:
+            raise ValueError("Source URLs must not contain credentials")
         return url
         
     
