@@ -8,7 +8,8 @@ import time
 import requests
 import sys
 from config import ProxyConfig
-from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, median_of, managed_process, wait_for_port
+from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, median_of, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file
+from url_security import PinnedHTTPSAdapter, validate_public_endpoint
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
