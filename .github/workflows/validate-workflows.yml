@@ -1,0 +1,30 @@
+name: Validate GitHub Actions workflows
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/validate-workflows.yml"
+      - ".github/workflows/update-configs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch workflow at this commit
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/.github/workflows/update-configs.yml" -o /tmp/update-configs.yml
+
+      - name: Validate workflow syntax and expressions
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.7 -no-color /tmp/update-configs.yml
