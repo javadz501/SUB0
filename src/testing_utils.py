@@ -14,6 +14,29 @@ from contextlib import closing, contextmanager
 
 logger = logging.getLogger(__name__)
 
+def safe_config_protocol(value) -> str:
+    """Extract only a protocol label; never return proxy credentials or endpoints."""
+    if isinstance(value, str):
+        protocol, separator, _ = value.partition("://")
+        if not separator:
+            return "UNKNOWN"
+    elif isinstance(value, dict):
+        protocol = value.get("type", "UNKNOWN")
+    else:
+        return "UNKNOWN"
+
+    if (
+        isinstance(protocol, str)
+        and protocol
+        and len(protocol) <= 32
+        and protocol.isascii()
+        and all(char.isalnum() or char in "_-" for char in protocol)
+    ):
+        return protocol.upper()
+    return "UNKNOWN"
+
+
+
 def find_free_port(exclude: Optional[Set[int]] = None) -> int:
     exclude = exclude or set()
     max_attempts = 20
