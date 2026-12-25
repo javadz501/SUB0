@@ -3,6 +3,7 @@
 import ipaddress
 import socket
 import threading
+from functools import lru_cache
 from collections import OrderedDict
 from urllib.parse import urlsplit, urlunsplit
 
@@ -77,6 +78,7 @@ def resolve_public_addresses(host: str, port: int = 443) -> tuple[str, ...]:
     return tuple(public_addresses)
 
 
+@lru_cache(maxsize=4096)
 def validate_public_endpoint(host: str, port: int | str | None = None) -> tuple[str, ...]:
     """Validate a proxy endpoint and return its public, normalized IP addresses."""
     try:
