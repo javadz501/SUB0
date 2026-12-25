@@ -26,7 +26,7 @@ sudo groupadd --system "$SANDBOX_GROUP"
 sudo useradd --system --no-create-home --shell /usr/sbin/nologin --gid "$SANDBOX_GROUP" "$SANDBOX_USER"
 SANDBOX_UID="$(id -u "$SANDBOX_USER")"
 SANDBOX_GID="$(getent group "$SANDBOX_GROUP" | cut -d: -f3)"
-install -d -m 0700 -o "$SANDBOX_UID" -g "$SANDBOX_GID" "$SANDBOX_HOME"
+sudo install -d -m 0700 -o "$SANDBOX_UID" -g "$SANDBOX_GID" "$SANDBOX_HOME"
 
 sudo iptables -w -N SUB0_SANDBOX
 sudo ip6tables -w -N SUB0_SANDBOX
