@@ -1,3 +1,9 @@
+<h1 align="center">❄️ <a href="https://javadz501.github.io/SUB0/">OPEN THE LIVE SUB0 DASHBOARD</a> ❄️</h1>
+
+<p align="center"><strong>Latest published configurations · Live feed counts · Xray · sing-box · Clash</strong></p>
+
+---
+
  <p align="center">
   <img src="https://github.com/javadz501/SUB0/blob/main/SUB0.jpg" alt="SUB0 Logo" width="220">
 </p>
