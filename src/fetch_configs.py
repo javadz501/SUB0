@@ -111,15 +111,21 @@ class ConfigFetcher:
                 current_url = next_url
                 continue
 
-            response.raise_for_status()
+            try:
+                response.raise_for_status()
+            except requests.HTTPError:
+                response.close()
+                raise
+
             content_length = response.headers.get("Content-Length")
             if content_length:
                 try:
-                    if int(content_length) > max_bytes:
-                        response.close()
-                        raise UnsafeURLError("Source response exceeds the configured size limit")
+                    declared_length = int(content_length)
                 except ValueError:
-                    pass
+                    declared_length = None
+                if declared_length is not None and declared_length > max_bytes:
+                    response.close()
+                    raise UnsafeURLError("Source response exceeds the configured size limit")
 
             chunks = []
             total_bytes = 0
