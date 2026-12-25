@@ -5,7 +5,7 @@ import logging
 import re
 import sys
 from urllib.parse import quote, urljoin, urlparse
-from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, safe_url_label, validate_public_https_url
 from datetime import datetime, timedelta, timezone
 from typing import List, Dict, Optional, Set
 import requests
@@ -160,7 +160,7 @@ class ConfigFetcher:
             try:
                 return self._request_with_redirects(url, headers=headers, max_bytes=max_bytes)
             except UnsafeURLError as exc:
-                logger.error("Blocked unsafe source URL %s: %s", url, exc)
+                logger.error("Blocked unsafe source URL %s (%s)", safe_url_label(url), type(exc).__name__)
                 return None
             except requests.exceptions.HTTPError as exc:
                 status_code = exc.response.status_code if exc.response is not None else None
@@ -168,12 +168,12 @@ class ConfigFetcher:
                     status_code in RETRYABLE_STATUS_CODES or status_code >= 500
                 )
                 if not is_retryable:
-                    logger.error("Failed to fetch %s: permanent HTTP error %s", url, status_code)
+                    logger.error("Failed to fetch %s: permanent HTTP error %s", safe_url_label(url), status_code)
                     return None
                 if attempt == self.config.MAX_RETRIES - 1:
                     logger.error(
-                        "Failed to fetch %s after %s attempts: %s",
-                        url, self.config.MAX_RETRIES, exc
+                        "Failed to fetch %s after %s attempts (error=%s)",
+                        safe_url_label(url), self.config.MAX_RETRIES, type(exc).__name__
                     )
                     return None
                 wait_time = min(self.config.RETRY_DELAY * backoff, 60)
@@ -192,13 +192,13 @@ class ConfigFetcher:
                     return None
                 wait_time = min(self.config.RETRY_DELAY * backoff, 60)
                 logger.warning(
-                    "Attempt %s failed, retrying in %ss: %s",
-                    attempt + 1, wait_time, exc
+                    "Attempt %s failed, retrying in %ss (error=%s)",
+                    attempt + 1, wait_time, type(exc).__name__
                 )
                 time.sleep(wait_time)
                 backoff *= 2
             except requests.RequestException as exc:
-                logger.error("Failed to fetch %s: non-retryable request error: %s", url, exc)
+                logger.error("Failed to fetch %s: non-retryable request error (%s)", safe_url_label(url), type(exc).__name__)
                 return None
         return None
 
@@ -420,7 +420,7 @@ class ConfigFetcher:
             self.config.adjust_protocol_limits(channel)
         else:
             self.config.update_channel_stats(channel, False)
-            logger.warning(f"Not enough configs found in {channel.url}: {len(configs)} configs")
+            logger.warning("Not enough configs found at %s: %s configs", safe_url_label(channel.url), len(configs))
         
         return configs
 
@@ -523,7 +523,7 @@ class ConfigFetcher:
         total_channels = len(enabled_channels)
         
         for idx, channel in enumerate(enabled_channels, 1):
-            logger.info(f"Fetching configs from {channel.url} ({idx}/{total_channels})")
+            logger.info("Fetching configs from %s (%s/%s)", safe_url_label(channel.url), idx, total_channels)
             channel_configs = self.fetch_configs_from_source(channel)
             all_configs.extend(channel_configs)
             
