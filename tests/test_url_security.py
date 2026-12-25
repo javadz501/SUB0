@@ -2,7 +2,8 @@ import socket
 
 import pytest
 
-from url_security import UnsafeURLError, validate_public_https_url
+from requests import Request
+from url_security import (PinnedHTTPSAdapter, UnsafeURLError, resolve_public_addresses, validate_public_endpoint, validate_public_https_url)
 
 
 def _dns_record(address):
@@ -37,7 +38,6 @@ def test_accepts_public_https_hostname(monkeypatch):
         "https://service.local/config.txt",
         "https://127.0.0.1/config.txt",
         "https://[::1]/config.txt",
-        "https://feeds.example.org/config.txt#fragment",
     ],
 )
 def test_rejects_unsafe_url_shapes(url):
@@ -75,3 +75,41 @@ def test_rejects_unresolvable_hostname(monkeypatch):
 
     with pytest.raises(UnsafeURLError):
         validate_public_https_url("https://feeds.example.org/config.txt")
+
+
+
+def test_strips_url_fragment_without_rejecting_source(monkeypatch):
+    monkeypatch.setattr(socket, "getaddrinfo", lambda *args, **kwargs: [_dns_record("1.1.1.1")])
+    assert validate_public_https_url("https://feeds.example.org/config.txt#source-label") == "https://feeds.example.org/config.txt"
+
+
+def test_resolve_public_addresses_returns_normalized_public_ips(monkeypatch):
+    monkeypatch.setattr(socket, "getaddrinfo", lambda *args, **kwargs: [_dns_record("1.1.1.1"), _dns_record("2606:4700:4700::1111")])
+    assert resolve_public_addresses("feeds.example.org", 443) == ("1.1.1.1", "2606:4700:4700::1111")
+
+
+def test_validate_public_endpoint_rejects_invalid_port():
+    with pytest.raises(UnsafeURLError):
+        validate_public_endpoint("1.1.1.1", 70000)
+
+
+def test_https_adapter_pins_resolved_ip(monkeypatch):
+    monkeypatch.setattr(socket, "getaddrinfo", lambda *args, **kwargs: [_dns_record("1.1.1.1")])
+    adapter = PinnedHTTPSAdapter()
+    request = Request("GET", "https://feeds.example.org/config.txt").prepare()
+    try:
+        pool = adapter.get_connection_with_tls_context(request, verify=True, proxies={}, cert=None)
+        assert pool.conn_kw["pinned_ips"] == ("1.1.1.1",)
+        assert pool.host == "feeds.example.org"
+    finally:
+        adapter.close()
+
+
+def test_https_adapter_rejects_non_loopback_proxy():
+    adapter = PinnedHTTPSAdapter()
+    request = Request("GET", "https://feeds.example.org/config.txt").prepare()
+    try:
+        with pytest.raises(UnsafeURLError):
+            adapter.get_connection_with_tls_context(request, verify=True, proxies={"https": "http://192.168.1.10:8080"}, cert=None)
+    finally:
+        adapter.close()
