@@ -22,12 +22,12 @@ concurrency:
 jobs:
   update-configs:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: ${{ inputs.generate_max_configs && 360 || 25 }}
     env:
       GENERATE_MAX_CONFIGS: ${{ github.event_name == 'workflow_dispatch' && inputs.generate_max_configs || 'false' }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90e1 # v7.0.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
