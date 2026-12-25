@@ -44,6 +44,22 @@ def _normalize_host(host: str) -> str:
         return normalized
 
 
+def safe_url_label(url: str) -> str:
+    """Return only the origin of a URL, omitting credentials, path, query, and fragment."""
+    try:
+        parsed = urlsplit(str(url))
+        if not parsed.hostname:
+            return "<invalid-url>"
+        host = _normalize_host(parsed.hostname)
+        host_label = f"[{host}]" if ":" in host else host
+        if parsed.port is not None:
+            host_label = f"{host_label}:{parsed.port}"
+        scheme = parsed.scheme.lower() or "unknown"
+        return f"{scheme}://{host_label}"
+    except (TypeError, ValueError, UnsafeURLError):
+        return "<invalid-url>"
+
+
 def resolve_public_addresses(host: str, port: int = 443) -> tuple[str, ...]:
     """Resolve a host and reject the entire answer set if any address is non-public."""
     normalized = _normalize_host(host)
