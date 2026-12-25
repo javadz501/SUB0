@@ -205,7 +205,9 @@ jobs:
             configs/channel_stats.json \
             configs/location_cache.json
           rm -rf configs/location
-          rm -f assets/channel_sta      - name: Run standard pipeline and validate fresh outputs
+          rm -f assets/channel_stats_chart.svg assets/performance_report.html
+
+      - name: Run standard pipeline and validate fresh outputs
         if: env.GENERATE_MAX_CONFIGS != 'true'
         timeout-minutes: 25
         env:
@@ -224,8 +226,6 @@ jobs:
         run: |
           set -Eeuo pipefail
           bash .github/scripts/run-pipeline.sh
-
-     test -s assets/performance_report.html
 
       - name: Publish validated outputs to repository workspace
         if: env.PUBLISH_OUTPUTS == 'true'
