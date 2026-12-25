@@ -11,6 +11,7 @@ from typing import Dict, Optional, Tuple, List, Set
 from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings'))
 from user_settings import LOCATION_APIS
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_https_url
 import config_parser as parser
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -34,6 +35,8 @@ class ConfigEnricher:
         self.location_apis = self._initialize_apis()
         self.successful_patterns: Dict[str, str] = {}
         self.session = requests.Session()
+        self.session.trust_env = False
+        self.session.mount('https://', PinnedHTTPSAdapter())
         self.session.headers.update(self.headers)
         self.consecutive_failures: Dict[str, int] = {}
         self.disabled_domains: Set[str] = set()
@@ -62,7 +65,7 @@ class ConfigEnricher:
     def _generate_url_patterns(self, domain: str, ip: str) -> List[str]:
         patterns = []
         
-        protocols = ['https', 'http']
+        protocols = ['https']
         
         path_templates = [
             '?ip={ip}',
@@ -165,46 +168,48 @@ class ConfigEnricher:
         return apis
 
     def _test_url(self, url: str, retries: int = 2) -> Tuple[Optional[dict], Optional[float]]:
-        for attempt in range(retries):
-            try:
-                response = self.session.get(
-                    url, 
-                    timeout=5, 
-                    allow_redirects=True
-                )
+        try:
+            safe_url = validate_public_https_url(url)
+        except UnsafeURLError as exc:
+            logger.warning("Rejected unsafe location API URL %s: %s", url, exc)
+            return None, None
 
+        for attempt in range(retries):
+            response = None
+            try:
+                response = self.session.get(safe_url, timeout=5, allow_redirects=False, stream=True)
                 if response.status_code == 429:
                     retry_header = response.headers.get('Retry-After') or response.headers.get('X-Ttl')
                     try:
                         wait_seconds = float(retry_header) if retry_header else self.DEFAULT_RATE_LIMIT_COOLDOWN
-                    except ValueError:
+                    except (TypeError, ValueError):
                         wait_seconds = self.DEFAULT_RATE_LIMIT_COOLDOWN
                     return None, wait_seconds
-
                 if response.status_code == 200:
-                    content_type = response.headers.get('content-type', '').lower()
-                    
-                    if 'json' in content_type or 'application/json' in content_type:
-                        try:
-                            return response.json(), None
-                        except json.JSONDecodeError:
-                            pass
-                    else:
-                        try:
-                            return response.json(), None
-                        except:
-                            pass
+                    body = bytearray()
+                    for chunk in response.iter_content(chunk_size=16384):
+                        if not chunk:
+                            continue
+                        body.extend(chunk)
+                        if len(body) > 1024 * 1024:
+                            raise ValueError("Location API response exceeds 1 MiB")
+                    try:
+                        return json.loads(body.decode('utf-8')), None
+                    except (UnicodeDecodeError, json.JSONDecodeError):
+                        return None, None
             except requests.exceptions.Timeout:
-                logger.debug(f"Timeout for {url} (attempt {attempt + 1}/{retries})")
+                logger.debug("Timeout for %s (attempt %s/%s)", safe_url, attempt + 1, retries)
                 if attempt < retries - 1:
                     time.sleep(0.5)
-            except requests.exceptions.RequestException as e:
-                logger.debug(f"Request error for {url}: {e}")
+            except requests.exceptions.RequestException as exc:
+                logger.debug("Request error for %s: %s", safe_url, exc)
                 break
-            except Exception as e:
-                logger.debug(f"Unexpected error for {url}: {e}")
+            except Exception as exc:
+                logger.debug("Unexpected error for %s: %s", safe_url, exc)
                 break
-        
+            finally:
+                if response is not None:
+                    response.close()
         return None, None
 
     def _query_cached_pattern(self, domain: str, ip: str, cached_pattern: str, semaphore) -> Tuple[str, str]:
