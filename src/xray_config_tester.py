@@ -10,7 +10,7 @@ import sys
 from config import ProxyConfig
 import config_parser as parser
 import transport_builder
-from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file
+from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file, safe_config_protocol
 from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_endpoint
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
@@ -257,7 +257,7 @@ class XrayBatchTester:
                         diagnostic = ' | '.join(diagnostic_lines)
                     logger.warning(f"Batch of {len(prepared)} failed to start ({diagnostic[:500]}), bisecting")
                     if len(prepared) == 1:
-                        logger.warning(f"Isolated failing config: {prepared[0][3][:300]}")
+                        logger.warning("Isolated failing config at index %s (protocol=%s)", prepared[0][0], safe_config_protocol(prepared[0][3]))
                         results[prepared[0][3]] = (False, None)
                         return results
                     mid = len(prepared) // 2
