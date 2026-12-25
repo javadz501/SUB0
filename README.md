@@ -41,18 +41,32 @@ The goal is simple: **collect useful configurations, validate what can be tested
 
 Choose the output compatible with your client and import the corresponding subscription URL. Server counts are automatically updated after each successful pipeline run.
 
-| Configuration | Format | Servers | Subscription |
-|:--|:--:|--:|:--|
+Select a client below. Each feed is grouped by client, with its format and current server count shown beside a direct raw link. Tested and Secure feeds are intended as curated lists; Maximum feeds provide the larger available pool.
+
 <!-- SUB0_COUNTS_START -->
-| **Xray Tested** | `TXT` | 329 | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
-| **Xray Maximum** | `TXT` | 749 | [↗ Open Subscription](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
-| **Xray Load Balanced Maximum** | `JSON` | 611 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
-| **sing-box Tested** | `JSON` | 229 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
-| **sing-box Maximum** | `JSON` | 492 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Clash Maximum** | `YAML` | 492 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **sing-box Secure** | `JSON` | 224 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
-| **Clash Tested** | `YAML` | 229 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
-| **Clash Secure** | `YAML` | 224 | [↗ Open Configuration](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+### Xray
+
+| Feed | Format | Servers | Link |
+|:--|:--:|--:|:--:|
+| **Tested** | `TXT` | 329 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Maximum** | `TXT` | 749 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
+| **Load-balanced · Maximum** | `JSON` | 611 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
+
+### sing-box
+
+| Feed | Format | Servers | Link |
+|:--|:--:|--:|:--:|
+| **Tested** | `JSON` | 229 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
+| **Secure** | `JSON` | 224 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+
+### Clash
+
+| Feed | Format | Servers | Link |
+|:--|:--:|--:|:--:|
+| **Tested** | `YAML` | 229 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
+| **Secure** | `YAML` | 224 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
 > **Note:** Subscription links depend on the corresponding files being present and up to date on the `main` branch. Configuration availability and client compatibility may change between runs.
