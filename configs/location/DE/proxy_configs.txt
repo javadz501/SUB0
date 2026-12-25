@@ -2,11 +2,13 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyZTFkMmQ3YTJiZjQ0M2FmYTZlZTM3ZDgzMzcyMjkyYQ@3.70.203.44:489#SS 🇩🇪 AEAD [489]
-
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4bmNWN3U3STlkNFJIMjJ0R3ZfY2lzaml0WGV6ODAwMw@13.140.198.99:7341#SS 🇩🇪 AEAD [7341]
 
-vless://1d6b6a97-a888-4e4e-af7d-13882baee890@rfiwnhkq.easyiran.org:8443?path=/&security=tls&alpn=h2,http/1.1,h3&encryption=none&insecure=0&host=rfiwnhkq.easyiran.org&fp=chrome&type=ws&allowInsecure=0&sni=rfiwnhkq.easyiran.org#VLESS 🇩🇪 WS+TLS+UTLS [8443]
+vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@13.143.197.5:443?flow=xtls-rprx-vision&security=tls&sni=prsv.space.done.s-keno.ru&alpn=h2,http/1.1&fp=firefox#VLESS 🇩🇪 TLS+VISION+UTLS [443]
+
+vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=prsv.space.done.s-keno.ru#VLESS 🇩🇪 TLS+VISION+UTLS [443]
+
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?allowInsecure=1&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&alpn=http/1.1&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560#Trojan 🇩🇪 WS+TLS [2053]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 

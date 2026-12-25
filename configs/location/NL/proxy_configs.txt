@@ -8,6 +8,8 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#SS 🇳
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ@108.181.122.170:443#SS 🇳🇱 AEAD [443]
 
+vless://16eeb33f-625c-4ab5-9992-cfb8d741dda6@189.31.210.50:30528?security=reality&encryption=none&pbk=A6zpF8TiAA88ctrWd8m3U00FQSVUbhIWrg9Wb_Fo3F8&headerType=none&fp=firefox&type=tcp&sni=www.microsoft.com&sid=50a6161aaac02ea1#VLESS 🇳🇱 REALITY+PBK+SID+UTLS [30528]
+
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
 
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#Hysteria2 🇳🇱 QUIC [37447]

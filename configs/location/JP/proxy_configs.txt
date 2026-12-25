@@ -2,3 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000?insecure=1&sni=hy2.kipfel.dev#Hysteria2 🇯🇵 QUIC [33000]
+
