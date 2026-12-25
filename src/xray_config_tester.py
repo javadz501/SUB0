@@ -11,7 +11,7 @@ from config import ProxyConfig
 import config_parser as parser
 import transport_builder
 from testing_utils import find_free_port, get_usable_test_urls, rotate_urls, managed_process, wait_for_port, validate_test_url, prepare_sandbox_file
-from url_security import PinnedHTTPSAdapter, validate_public_endpoint
+from url_security import PinnedHTTPSAdapter, UnsafeURLError, validate_public_endpoint
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -201,6 +201,11 @@ class XrayBatchTester:
         allocated_ports: Set[int] = set()
         for tag_id, (config_str, outbound) in enumerate(entries):
             try:
+                settings = outbound.get("settings", {})
+                endpoint_list = settings.get("vnext") or settings.get("servers") or []
+                if not endpoint_list or not isinstance(endpoint_list[0], dict):
+                    raise UnsafeURLError("Xray outbound has no supported remote endpoint")
+                validate_public_endpoint(endpoint_list[0].get("address"), endpoint_list[0].get("port"))
                 port = find_free_port(exclude=allocated_ports)
                 allocated_ports.add(port)
             except Exception as e:
