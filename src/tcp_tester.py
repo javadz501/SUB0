@@ -3,6 +3,7 @@ import argparse
 import logging
 import os
 import socket
+from url_security import UnsafeURLError, resolve_public_addresses
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Optional, Tuple
 
@@ -82,9 +83,15 @@ def tcp_reachable(config: str, timeout: float = DEFAULT_TIMEOUT) -> Optional[boo
         return False
     host, port = endpoint
     try:
-        with socket.create_connection((host, port), timeout=timeout):
-            return True
-    except (OSError, TimeoutError):
+        addresses = resolve_public_addresses(host, port)
+        for address in addresses:
+            try:
+                with socket.create_connection((address, port), timeout=timeout):
+                    return True
+            except (OSError, TimeoutError):
+                continue
+        return False
+    except (UnsafeURLError, OSError, TimeoutError):
         return False
 
 
