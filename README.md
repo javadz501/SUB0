@@ -54,7 +54,7 @@ Select a client below. Each feed is grouped by client, with its format and curre
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `TXT` | 329 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Tested** | `TXT` | 131 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
 | **Maximum** | `TXT` | 749 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
 | **Load-balanced · Maximum** | `JSON` | 611 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
 
@@ -62,17 +62,17 @@ Select a client below. Each feed is grouped by client, with its format and curre
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `JSON` | 229 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Tested** | `JSON` | 45 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
 | **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Secure** | `JSON` | 224 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+| **Secure** | `JSON` | 35 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
 
 ### Clash
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `YAML` | 229 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Tested** | `YAML` | 45 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
 | **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **Secure** | `YAML` | 224 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+| **Secure** | `YAML` | 35 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
 > **Note:** Subscription links depend on the corresponding files being present and up to date on the `main` branch. Configuration availability and client compatibility may change between runs.
