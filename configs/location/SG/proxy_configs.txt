@@ -2,7 +2,17 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#VLESS 🇸🇬 REALITY+PBK+SID+VISION+UTLS [443]
+
+hysteria2://0768f4c8-8aaa-4f69-aff7-dcc462b93320@bgp3.abyssvpn.com:31151?insecure=1#Hysteria2 🇸🇬 QUIC [31151]
+
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@43.160.210.232:33000?sni=hy0.kipfel.dev#Hysteria2 🇸🇬 QUIC [33000]
+
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy0.kipfel.dev:33000?sni=hy0.kipfel.dev#Hysteria2 🇸🇬 QUIC [33000]
+
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.229.94.83:443?insecure=1&sni=www.bing.com#Hysteria2 🇸🇬 QUIC [443]
 
 hysteria2://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:8443?insecure=1&sni=43.156.36.253#Hysteria2 🇸🇬 QUIC [8443]
+
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#Hysteria2 🇸🇬 QUIC [443]
 

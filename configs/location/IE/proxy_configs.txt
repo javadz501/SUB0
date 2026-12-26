@@ -4,7 +4,3 @@
 
 vless://0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7@austria3.tofreedom.ru:8443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=austria3.tofreedom.ru#VLESS 🇮🇪 XHTTP+TLS+UTLS [8443]
 
-vless://23edfcca-b804-4fbf-a284-f54ca645192c@54.77.118.105:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&alpn=http/1.1&sni=aws50-3e74.ir-learn.com&fp=chrome&encryption=none#VLESS 🇮🇪 WS+TLS+UTLS [443]
-
-vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&alpn=http/1.1&sni=aws50-3e74.ir-learn.com&fp=chrome&encryption=none#VLESS 🇮🇪 WS+TLS+UTLS [443]
-
