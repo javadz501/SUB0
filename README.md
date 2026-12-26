@@ -62,17 +62,17 @@ Select a client below. Each feed is grouped by client, with its format and curre
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `JSON` | 34 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Tested** | `JSON` | 31 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
 | **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Secure** | `JSON` | 24 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+| **Secure** | `JSON` | 28 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
 
 ### Clash
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `YAML` | 34 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Tested** | `YAML` | 31 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
 | **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **Secure** | `YAML` | 24 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+| **Secure** | `YAML` | 28 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
 > **Note:** Subscription links depend on the corresponding files being present and up to date on the `main` branch. Configuration availability and client compatibility may change between runs.

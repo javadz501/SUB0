@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7@austria3.tofreedom.ru:8443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=austria3.tofreedom.ru#VLESS 🇮🇪 XHTTP+TLS+UTLS [8443]
-
