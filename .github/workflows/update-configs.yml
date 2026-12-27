@@ -13,7 +13,7 @@ on:
       - ".github/scripts/run-pipeline.sh"
       - ".github/workflows/update-configs.yml"
   schedule:
-    - cron: '30 4,12,20 * * *' # 08:00, 16:00, 00:00 Tehran
+    - cron: '30 0,6,12,18 * * *' # Every 6 hours: 03:30, 09:30, 15:30, 21:30 Tehran
   workflow_dispatch:
     inputs:
       generate_max_configs:
