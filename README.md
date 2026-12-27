@@ -59,29 +59,29 @@
 Feed counts are maintained by the automated pipeline. Counts represent the latest values written to this README; availability and compatibility can change between runs.
 
 <!-- SUB0_COUNTS_START -->
-### ❄️ Xray
+### Xray
 
-| Feed | Format | Servers | Subscription |
+| Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `TXT` | 121 | [Open feed ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
-| **Maximum** | `TXT` | 749 | [Open feed ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
-| **Load-balanced · Maximum** | `JSON` | 611 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
+| **Tested** | `TXT` | 118 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Maximum** | `TXT` | 749 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
+| **Load-balanced · Maximum** | `JSON` | 611 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
 
-### 🧊 sing-box
+### sing-box
 
-| Feed | Format | Servers | Subscription |
+| Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `JSON` | 39 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
-| **Maximum** | `JSON` | 492 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Secure** | `JSON` | 31 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+| **Tested** | `JSON` | 17 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
+| **Secure** | `JSON` | 17 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
 
-### 💠 Clash
+### Clash
 
-| Feed | Format | Servers | Subscription |
+| Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `YAML` | 39 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
-| **Maximum** | `YAML` | 492 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **Secure** | `YAML` | 31 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+| **Tested** | `YAML` | 17 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
+| **Secure** | `YAML` | 17 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
 > [!NOTE]
