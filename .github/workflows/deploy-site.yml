@@ -31,12 +31,14 @@ jobs:
           set -Eeuo pipefail
           test -s docs/index.html
           test -s docs/assets/subzero-emblem.svg
+          test -s docs/assets/subzero-portrait.webp
           python - <<'PY'
           from pathlib import Path
           from xml.etree import ElementTree
           html = Path("docs/index.html").read_text(encoding="utf-8")
           assert "SUB0" in html
-          assert 'assets/subzero-emblem.svg' in html
+          assert 'assets/subzero-portrait.webp' in html
+          assert Path("docs/assets/subzero-portrait.webp").stat().st_size > 1000
           ElementTree.parse("docs/assets/subzero-emblem.svg")
           print("Dashboard source validation passed.")
           PY
