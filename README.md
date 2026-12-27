@@ -1,10 +1,8 @@
-### 🧊 SUB[0] 🧊
-
 <div align="center">
 
   <img src="SUB0.jpg" alt="SUB[0]" width="190">
 
-  <h1>❄️ SUB[0]</h1>
+  <h1>🧊 SUB[0] 🧊</h1>
   <p><strong>👇 TAP THE BUTTON BELOW TO OPEN THE LIVE DASHBOARD</strong></p>
   <a href="https://javadz501.github.io/SUB0/">
     <img src="https://img.shields.io/badge/❄️%20OPEN%20LIVE%20DASHBOARD-ICE%20BLUE-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white" alt="❄️ Open SUB[0] Live Dashboard">
