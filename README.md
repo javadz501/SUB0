@@ -206,7 +206,7 @@ The original upstream attribution and applicable license notices must be retaine
 ---
 
 <div align="center">
-  <h2>❄️ SUB[0]</h2>
+  <h2>❄️ SUB[0] ❄️</h2>
   <strong>Collect · Validate · Organize · Publish</strong>
   <br>
   <sub>Automated collection and testing of publicly available proxy configurations.</sub>
