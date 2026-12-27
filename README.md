@@ -1,14 +1,19 @@
 <div align="center">
-  <a href="https://javadz501.github.io/SUB0/">
-    <img src="https://img.shields.io/badge/❄️%20OPEN%20SUB%5B0%5D%20LIVE%20DASHBOARD-ICE%20BLUE-38BDF8?style=for-the-badge&logo=icloud&logoColor=white" alt="❄️ Open SUB[0] Live Dashboard">
-  </a>
-</div>
-<div align="center">
 
+  <h3>🧊 SUB[0] 🧊</h3>
   <img src="SUB0.jpg" alt="SUB[0]" width="190">
 
   <h1>❄️ SUB[0]</h1>
-  <h3>FREE PROXY CONFIGURATION COLLECTOR</h3>
+  <p><strong>👇 TAP THE BUTTON BELOW TO OPEN THE LIVE DASHBOARD</strong></p>
+  <a href="https://javadz501.github.io/SUB0/">
+    <img src="https://img.shields.io/badge/❄️%20OPEN%20LIVE%20DASHBOARD-ICE%20BLUE-0EA5E9?style=for-the-badge&logo=icloud&logoColor=white" alt="❄️ Open SUB[0] Live Dashboard">
+  </a>
+
+</div>
+
+*****
+
+### FREE PROXY CONFIGURATION COLLECTOR
   <p><strong>Collect · Validate · Organize · Publish</strong></p>
   <p>An automated pipeline for collecting publicly available proxy configurations, testing supported protocols, filtering duplicates, and publishing client-ready feeds.</p>
   <p>
