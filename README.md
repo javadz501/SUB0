@@ -1,6 +1,7 @@
+### 🧊 SUB[0] 🧊
+
 <div align="center">
 
-  <h3>🧊 SUB[0] 🧊</h3>
   <img src="SUB0.jpg" alt="SUB[0]" width="190">
 
   <h1>❄️ SUB[0]</h1>
@@ -13,7 +14,8 @@
 
 *****
 
-### FREE PROXY CONFIGURATION COLLECTOR
+<div align="center">
+  <h3>FREE PROXY CONFIGURATION COLLECTOR</h3>
   <p><strong>Collect · Validate · Organize · Publish</strong></p>
   <p>An automated pipeline for collecting publicly available proxy configurations, testing supported protocols, filtering duplicates, and publishing client-ready feeds.</p>
   <p>
