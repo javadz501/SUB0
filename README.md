@@ -1,207 +1,201 @@
-<h1 align="center">❄️ <a href="https://javadz501.github.io/SUB0/">OPEN THE LIVE SUB0 DASHBOARD</a> ❄️</h1>
+<div align="center">
 
-<p align="center"><strong>Latest published configurations · Live feed counts · Xray · sing-box · Clash</strong></p>
+  <img src="SUB0.jpg" alt="SUB0" width="190">
 
----
+  <h1>❄️ SUB0</h1>
+  <h3>FREE PROXY CONFIGURATION COLLECTOR</h3>
+  <p><strong>Collect · Validate · Organize · Publish</strong></p>
+  <p>An automated pipeline for collecting publicly available proxy configurations, testing supported protocols, filtering duplicates, and publishing client-ready feeds.</p>
+  <p>
+    <a href="https://javadz501.github.io/SUB0/"><img src="https://img.shields.io/badge/LIVE-DASHBOARD-38BDF8?style=for-the-badge&logo=icloud&logoColor=white" alt="Live Dashboard"></a>
+    <a href="https://github.com/javadz501/SUB0/actions"><img src="https://img.shields.io/badge/AUTOMATION-GITHUB%20ACTIONS-2563EB?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+    <img src="https://img.shields.io/badge/XRAY-SUPPORTED-60A5FA?style=for-the-badge" alt="Xray Supported">
+    <img src="https://img.shields.io/badge/SING--BOX-SUPPORTED-2DD4BF?style=for-the-badge" alt="sing-box Supported">
+    <img src="https://img.shields.io/badge/CLASH-SUPPORTED-A78BFA?style=for-the-badge" alt="Clash Supported">
+  </p>
+  <p><sub>A continuously refreshed collection of public proxy endpoints. Free to access · Use with care.</sub></p>
 
- <p align="center">
-  <img src="https://github.com/javadz501/SUB0/blob/main/SUB0.jpg" alt="SUB0 Logo" width="220">
-</p>
-
-<h1 align="center">「SUB0」 – Free Proxy Configuration Collector</h1>
-
-<p align="center">
-  <strong>Collect. Test. Publish.</strong>
-  <br>
-  Automated collection of public proxy configurations, protocol testing, and subscription publishing.
-</p>
-
-<p align="center">
-  <a href="https://github.com/javadz501/SUB0/actions">
-    <img src="https://img.shields.io/badge/GitHub%20Actions-Automated-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  </a>
-  <img src="https://img.shields.io/badge/Xray-Supported-6366F1?style=for-the-badge" alt="Xray">
-  <img src="https://img.shields.io/badge/sing--box-Supported-00BFA5?style=for-the-badge" alt="sing-box">
-  <img src="https://img.shields.io/badge/Clash-Supported-8B5CF6?style=for-the-badge" alt="Clash">
-  <img src="https://img.shields.io/badge/Cost-Free-22C55E?style=for-the-badge" alt="Free">
-</p>
+</div>
 
 ---
 
-## ⚡ Overview
+## 🧊 Project Overview
 
-**「SUB0」** is an automated pipeline that collects publicly available proxy configurations, tests supported protocols, filters the results, and publishes organized configuration files.
+**SUB0** automates the collection and processing of publicly available proxy configurations. It gathers source data, parses and deduplicates entries, tests supported protocols, converts usable results into client-compatible formats, and publishes subscription files.
 
-The goal is simple: **collect useful configurations, validate what can be tested, and make the results easy to access.**
+### The processing pipeline
 
-| Capability | Description |
+| **COLLECT** | **FILTER** | **TEST** | **PUBLISH** |
+|:---:|:---:|:---:|:---:|
+| Public sources | Parsing & deduplication | Protocol validation | Client-ready feeds |
+| <sub>Gather</sub> | <sub>Clean</sub> | <sub>Check</sub> | <sub>Distribute</sub> |
+
+### Core capabilities
+
+| Capability | What it does |
 |---|---|
-| Automated Collection | Retrieves configurations from public sources |
-| Protocol Testing | Tests supported configurations using available tools |
-| Duplicate Filtering | Reduces duplicate entries in generated outputs |
-| Multiple Formats | Publishes configurations for Xray, sing-box, and Clash |
-| Scheduled Processing | Runs automatically through GitHub Actions |
-| Public Subscriptions | Provides direct raw links to generated files |
+| Automated collection | Retrieves publicly available proxy configurations from configured sources. |
+| Parsing & normalization | Processes collected entries into a consistent internal representation. |
+| Duplicate filtering | Removes duplicate configurations from generated outputs. |
+| Protocol testing | Tests supported configurations using the available client tools. |
+| Multi-client output | Generates feeds for Xray, sing-box, and Clash. |
+| Scheduled processing | Runs through GitHub Actions on the configured schedule. |
+| Direct subscriptions | Publishes raw configuration files for direct client import. |
 
-## 🔗 Configuration Subscriptions
+## 🔹 Subscription Center
 
-Choose the output compatible with your client and import the corresponding subscription URL. Server counts are automatically updated after each successful pipeline run.
+<div align="center"><strong>Choose your client · Select a feed · Import the subscription</strong></div>
 
-Select a client below. Each feed is grouped by client, with its format and current server count shown beside a direct raw link. Tested and Secure feeds are intended as curated lists; Maximum feeds provide the larger available pool.
+Feed counts are maintained by the automated pipeline. Counts represent the latest values written to this README; availability and compatibility can change between runs.
 
 <!-- SUB0_COUNTS_START -->
-### Xray
+### ❄️ Xray
 
-| Feed | Format | Servers | Link |
+| Feed | Format | Servers | Subscription |
 |:--|:--:|--:|:--:|
-| **Tested** | `TXT` | 121 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
-| **Maximum** | `TXT` | 749 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
-| **Load-balanced · Maximum** | `JSON` | 611 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
+| **Tested** | `TXT` | 121 | [Open feed ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Maximum** | `TXT` | 749 | [Open feed ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
+| **Load-balanced · Maximum** | `JSON` | 611 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
 
-### sing-box
+### 🧊 sing-box
 
-| Feed | Format | Servers | Link |
+| Feed | Format | Servers | Subscription |
 |:--|:--:|--:|:--:|
-| **Tested** | `JSON` | 39 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
-| **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Secure** | `JSON` | 31 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+| **Tested** | `JSON` | 39 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Maximum** | `JSON` | 492 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
+| **Secure** | `JSON` | 31 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
 
-### Clash
+### 💠 Clash
 
-| Feed | Format | Servers | Link |
+| Feed | Format | Servers | Subscription |
 |:--|:--:|--:|:--:|
-| **Tested** | `YAML` | 39 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
-| **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **Secure** | `YAML` | 31 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+| **Tested** | `YAML` | 39 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Maximum** | `YAML` | 492 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
+| **Secure** | `YAML` | 31 | [View config ↗](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
-> **Note:** Subscription links depend on the corresponding files being present and up to date on the `main` branch. Configuration availability and client compatibility may change between runs.
->
-> **Standard feeds** are capped at 666 tested configurations and are generated by scheduled and manual runs by default. **Maximum feeds** are optional: when manually starting `Run Config-Updater`, enable the **Generate additional MAX configuration feeds** checkbox to generate and publish them (up to 10,000 candidates per enabled protocol). Scheduled runs never generate MAX feeds. Maximum-mode runs can take substantially longer and use more CPU, memory, and network resources.
+> [!NOTE]
+> Subscription links depend on the corresponding files being present and up to date on the `main` branch. A successful test is only a point-in-time result; it does not guarantee that a configuration will remain available or compatible.
 
-## 🧭 Quick Start
+### Feed profiles
 
-**01 — Choose a Client**
+- **Tested** — configurations that passed the pipeline’s available validation checks.
+- **Secure** — a curated output produced by the project’s configured filtering rules. This label is not a security guarantee.
+- **Maximum** — the larger available candidate pool. It is not equivalent to the Tested or Secure feeds.
 
-Select a compatible client, such as Xray, sing-box, or Clash.
+### Standard and MAX generation
 
-**02 — Select a Subscription**
+- Standard feeds are capped at **666 tested configurations**.
+- Scheduled and manual runs generate the standard feeds by default.
+- MAX feeds are optional. To generate them, manually start **Run Config-Updater** and enable **Generate additional MAX configuration feeds**.
+- MAX mode can process up to **10,000 candidates per enabled protocol** and may require substantially more runtime, CPU, memory, and network resources.
+- Scheduled runs do **not** generate MAX feeds.
 
-Choose the appropriate format from the table above.
+## 🚀 Quick Start
 
-**03 — Import the URL**
+1. **Install a compatible client.** Choose Xray, sing-box, or a Clash-compatible client.
+2. **Choose a feed.** Select the client and feed profile from the tables above.
+3. **Import the subscription.** Copy the feed URL into the client’s subscription manager. If remote subscriptions are unsupported, open the raw file and import it manually.
+4. **Refresh periodically.** Refresh the subscription to retrieve the latest published configurations.
 
-Paste the raw subscription URL into your client's subscription manager. If your client does not support remote subscriptions, download the file and import it manually.
+## ⚙️ Automation & Update Pipeline
 
-**04 — Refresh When Needed**
-
-Refresh the subscription periodically to retrieve the latest published configurations.
-
-## ⚙️ Automated Pipeline
-
-「SUB0」 uses GitHub Actions to automate configuration processing.
+SUB0 uses **GitHub Actions** to run its collection and publication workflow.
 
 ```text
-Public Sources
-     │
-     ▼
-Configuration Collection
-     │
-     ▼
-Parsing & Duplicate Filtering
-     │
-     ▼
-Protocol Testing
-     │
-     ▼
-Format Conversion & Filtering
-     │
-     ▼
-Published Configuration Files
+                 PUBLIC SOURCES
+                       │
+                       ▼
+              CONFIGURATION COLLECTION
+                       │
+                       ▼
+                PARSING & CLEANUP
+                       │
+                       ▼
+              DUPLICATE FILTERING
+                       │
+                       ▼
+                PROTOCOL TESTING
+                       │
+                       ▼
+             FORMAT & PROFILE OUTPUT
+                       │
+                       ▼
+              VALIDATED FEED FILES
+                       │
+                       ▼
+                 PUBLICATION
 ```
 
-### 📡 Workflow Status
+### Workflow details
 
-[![Update Configs](https://img.shields.io/badge/Workflow-Run%20Config--Updater-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/javadz501/SUB0/actions)
+| Setting | Configuration |
+|---|---|
+| Workflow | `Run Config-Updater` |
+| Automation | GitHub Actions |
+| Schedule | 08:00, 16:00, and 00:00 Tehran time |
+| Manual execution | Available through the Actions interface |
+| Standard mode | Default scheduled/manual processing |
+| MAX mode | Manual opt-in; higher runtime and resource usage |
 
-- **Workflow:** `Run Config-Updater`
-- **Automation:** GitHub Actions
-- **Schedule:** Defined in `.github/workflows/update-configs.yml`
-- **Manual Runs:** Available through the Actions interface when enabled
+[![Open workflow runs](https://img.shields.io/badge/VIEW-WORKFLOW%20RUNS-2563EB?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/javadz501/SUB0/actions)
 
-[↗ View Workflow Runs and Logs](https://github.com/javadz501/SUB0/actions)
+Workflow definition: [`.github/workflows/update-configs.yml`](.github/workflows/update-configs.yml).
 
-## 📂 Repository Structure
+## 📁 Repository Layout
 
 ```text
 SUB0/
 ├── .github/
+│   ├── scripts/
 │   └── workflows/
 │       └── update-configs.yml
-├── configs/
-│   ├── proxy_configs_tested.txt
-│   ├── proxy_configs_max.txt
-│   ├── singbox_configs_tested.json
-│   ├── singbox_configs_max.json
-│   ├── clash_configs_max.yaml
-│   ├── xray_loadbalanced_config_max.json
-│   ├── singbox_configs_secure.json
-│   ├── clash_configs_tested.yaml
-│   └── clash_configs_secure.yaml
-├── src/
-├── settings/
-├── tests/
 ├── assets/
+├── configs/
+├── settings/
+├── src/
+├── tests/
 ├── requirements.txt
+├── requirements-dev.txt
 ├── LICENSE
 ├── SUB0.jpg
 └── README.md
 ```
 
-*This is a simplified overview of the main project components. Additional files may be present in the repository.*
+This is a high-level view of the main project directories; additional files and generated outputs may be present.
 
-## ⚠️ Security & Reliability
+## 🛡️ Security, Privacy & Reliability
 
-Public proxy configurations are provided on an **as-is** basis.
+Public proxy configurations are supplied on an **as-is** basis. Treat every public endpoint as untrusted unless you have independently verified its operator and security properties.
 
-- **Availability:** Configurations may stop working or become unavailable at any time.
-- **Testing Limitations:** A successful test does not guarantee long-term availability, privacy, or security.
-- **Traffic Privacy:** Proxy operators may observe connection metadata and any traffic that is not properly encrypted.
-- **Sensitive Information:** Do not use untrusted public proxies for banking, account recovery, confidential communications, or other sensitive activities.
-- **Compatibility:** Not every configuration is compatible with every client, network, or protocol implementation.
+- **No availability guarantee:** Endpoints may become unavailable, change ownership, or stop working without notice.
+- **Testing is limited:** A successful protocol test does not establish long-term reliability, operator trustworthiness, or privacy.
+- **Traffic visibility:** Proxy operators may observe connection metadata and traffic that is not protected by appropriate end-to-end encryption.
+- **Sensitive activity:** Do not use untrusted public proxies for banking, account recovery, confidential communications, or other sensitive activity.
+- **Client compatibility:** Results may vary by client version, network environment, protocol implementation, and local restrictions.
+- **Use encryption:** Prefer trusted services and end-to-end encryption for sensitive communications.
 
-Use trusted services and appropriate end-to-end encryption whenever possible.
+**A Tested or Secure label is a pipeline classification, not a promise of safety.** Review configurations and understand the risks before connecting.
 
-## 🙏 Acknowledgments
+## 🤝 Acknowledgments
 
-「SUB0」 builds upon the work of the original [Multi Proxy Config Fetcher](https://github.com/4n0nymou3/multi-proxy-config-fetcher) project by [@4n0nymou3](https://github.com/4n0nymou3).
+SUB0 is independently maintained and builds upon the original work of [Multi Proxy Config Fetcher](https://github.com/4n0nymou3/multi-proxy-config-fetcher).
 
-This repository is maintained independently, with its own configuration, automation, and project-specific modifications.
+The original project is credited under its MIT License. SUB0 maintains its own implementation, configuration, automation, and project-specific modifications.
 
-Full credit goes to the original author for the foundational work. Please refer to the original repository and its license for the applicable terms.
+See the [LICENSE](LICENSE) file for licensing terms.
 
-## 📜 License & Attribution
+## 📜 License
 
-「SUB0」 is based on an upstream project. The original license conditions, copyright notices, and required attribution must be preserved.
+This repository is distributed under the **MIT License**. The license text and its required copyright and permission notices are provided in [`LICENSE`](LICENSE).
 
-See the [`LICENSE`](https://github.com/javadz501/SUB0/blob/main/LICENSE) file for the applicable license terms.
-
-## 🔗 Project Links
-
-<p align="center">
-  <a href="https://github.com/javadz501/SUB0">Repository</a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/javadz501/SUB0/actions">Actions</a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/javadz501/SUB0/issues">Issues</a>
-</p>
+The original upstream attribution and applicable license notices must be retained in copies or substantial portions of the software.
 
 ---
 
-<p align="center">
-  <strong>「SUB0」</strong>
+<div align="center">
+  <h2>❄️ SUB0</h2>
+  <strong>Collect · Validate · Organize · Publish</strong>
   <br>
-  <sub>Collect. Test. Publish.</sub>
-  <br><br>
-  <sub>Automated collection and testing of public proxy configurations.</sub>
-</p>
+  <sub>Automated collection and testing of publicly available proxy configurations.</sub>
+</div>
