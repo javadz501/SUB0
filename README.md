@@ -1,8 +1,13 @@
 <div align="center">
+  <a href="https://javadz501.github.io/SUB0/">
+    <img src="https://img.shields.io/badge/❄️%20OPEN%20SUB%5B0%5D%20LIVE%20DASHBOARD-ICE%20BLUE-38BDF8?style=for-the-badge&logo=icloud&logoColor=white" alt="❄️ Open SUB[0] Live Dashboard">
+  </a>
+</div>
+<div align="center">
 
-  <img src="SUB0.jpg" alt="SUB0" width="190">
+  <img src="SUB0.jpg" alt="SUB[0]" width="190">
 
-  <h1>❄️ SUB0</h1>
+  <h1>❄️ SUB[0]</h1>
   <h3>FREE PROXY CONFIGURATION COLLECTOR</h3>
   <p><strong>Collect · Validate · Organize · Publish</strong></p>
   <p>An automated pipeline for collecting publicly available proxy configurations, testing supported protocols, filtering duplicates, and publishing client-ready feeds.</p>
@@ -21,7 +26,7 @@
 
 ## 🧊 Project Overview
 
-**SUB0** automates the collection and processing of publicly available proxy configurations. It gathers source data, parses and deduplicates entries, tests supported protocols, converts usable results into client-compatible formats, and publishes subscription files.
+**SUB[0]** automates the collection and processing of publicly available proxy configurations. It gathers source data, parses and deduplicates entries, tests supported protocols, converts usable results into client-compatible formats, and publishes subscription files.
 
 ### The processing pipeline
 
@@ -100,7 +105,7 @@ Feed counts are maintained by the automated pipeline. Counts represent the lates
 
 ## ⚙️ Automation & Update Pipeline
 
-SUB0 uses **GitHub Actions** to run its collection and publication workflow.
+SUB[0] uses **GitHub Actions** to run its collection and publication workflow.
 
 ```text
                  PUBLIC SOURCES
@@ -179,9 +184,9 @@ Public proxy configurations are supplied on an **as-is** basis. Treat every publ
 
 ## 🤝 Acknowledgments
 
-SUB0 is independently maintained and builds upon the original work of [Multi Proxy Config Fetcher](https://github.com/4n0nymou3/multi-proxy-config-fetcher).
+SUB[0] is independently maintained and builds upon the original work of [Multi Proxy Config Fetcher](https://github.com/4n0nymou3/multi-proxy-config-fetcher).
 
-The original project is credited under its MIT License. SUB0 maintains its own implementation, configuration, automation, and project-specific modifications.
+The original project is credited under its MIT License. SUB[0] maintains its own implementation, configuration, automation, and project-specific modifications.
 
 See the [LICENSE](LICENSE) file for licensing terms.
 
@@ -194,7 +199,7 @@ The original upstream attribution and applicable license notices must be retaine
 ---
 
 <div align="center">
-  <h2>❄️ SUB0</h2>
+  <h2>❄️ SUB[0]</h2>
   <strong>Collect · Validate · Organize · Publish</strong>
   <br>
   <sub>Automated collection and testing of publicly available proxy configurations.</sub>
