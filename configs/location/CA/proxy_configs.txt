@@ -2,7 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws93-89e0.ir-learn.com#VLESS 🇨🇦 WS+TLS+UTLS [443]
+vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&alpn=http/1.1&sni=aws93-89e0.ir-learn.com&fp=chrome&encryption=none#VLESS 🇨🇦 WS+TLS+UTLS [443]
+
+vless://08c66d85-3958-48f7-9292-b09585e21774@155.94.135.176:443?security=reality&encryption=none&pbk=tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.blokker.nl&sid=99b8d353e73e0b27#VLESS 🇨🇦 REALITY+PBK+SID+VISION [443]
 
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443?insecure=1&sni=t.me#Hysteria2 🇨🇦 QUIC [443]
+
+hysteria2://capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM#Hysteria2 🇨🇦 QUIC+OBFS [8444]
 
