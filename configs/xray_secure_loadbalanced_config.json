@@ -100,6 +100,68 @@
       "settings": {
         "vnext": [
           {
+            "address": "85.192.31.110",
+            "port": 11443,
+            "users": [
+              {
+                "id": "05522c21-2c05-47eb-824c-75aaa8f2b718",
+                "flow": "xtls-rprx-vision",
+                "encryption": "none",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "library.noralvio.com",
+          "publicKey": "7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0",
+          "password": "7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0",
+          "shortId": "c51cb1633e08f229",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "proxy-3",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "47.253.226.114",
+            "port": 443,
+            "users": [
+              {
+                "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+                "flow": "xtls-rprx-vision",
+                "encryption": "none",
+                "level": 8
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.cloudflare.com",
+          "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+          "password": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+          "shortId": "",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "proxy-4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "141.147.61.235",
             "port": 26261,
             "users": [
@@ -126,38 +188,7 @@
       }
     },
     {
-      "tag": "proxy-3",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "de.jichang.pp.ua",
-            "port": 26261,
-            "users": [
-              {
-                "id": "0a66dfee-7f0c-4a19-b2de-ba632facc32e",
-                "flow": "xtls-rprx-vision",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "publicKey": "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg",
-          "password": "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg",
-          "shortId": "",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "proxy-4",
+      "tag": "proxy-5",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -188,54 +219,17 @@
       }
     },
     {
-      "tag": "proxy-5",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "16.52.223.57",
-            "port": 443,
-            "users": [
-              {
-                "id": "117a1ac9-67ed-4857-afe0-b71e36df2e1c",
-                "flow": "",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "wsSettings": {
-          "path": "/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39",
-          "headers": {
-            "Host": "16.52.223.57"
-          }
-        },
-        "tlsSettings": {
-          "serverName": "aws12-4383.ir-learn.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
-        }
-      }
-    },
-    {
       "tag": "proxy-6",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "aws12-4383.ir-learn.com",
+            "address": "79.108.164.182",
             "port": 443,
             "users": [
               {
-                "id": "117a1ac9-67ed-4857-afe0-b71e36df2e1c",
-                "flow": "",
+                "id": "12f2c5df-affe-48f1-bd49-614288282dd1",
+                "flow": "xtls-rprx-vision",
                 "encryption": "none",
                 "level": 8
               }
@@ -244,20 +238,14 @@
         ]
       },
       "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "wsSettings": {
-          "path": "/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39",
-          "headers": {
-            "Host": "aws12-4383.ir-learn.com"
-          }
-        },
-        "tlsSettings": {
-          "serverName": "aws12-4383.ir-learn.com",
-          "fingerprint": "chrome",
-          "alpn": [
-            "http/1.1"
-          ]
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "swe.srv.hiddenmedia.pw",
+          "publicKey": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
+          "password": "T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00",
+          "shortId": "e496f788cd4b7402",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -293,7 +281,6 @@
           "serverName": "aws99-11a7.ir-learn.com",
           "fingerprint": "chrome",
           "alpn": [
-            "h2",
             "http/1.1"
           ]
         }
@@ -332,33 +319,20 @@
     },
     {
       "tag": "proxy-9",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "47.251.25.74",
+            "address": "149.28.234.125",
             "port": 443,
-            "users": [
-              {
-                "id": "18805ff3-b420-45de-af18-93be14024ae8",
-                "flow": "xtls-rprx-vision",
-                "encryption": "none",
-                "level": 8
-              }
-            ]
+            "method": "2022-blake3-aes-128-gcm",
+            "password": "zcPAz3Sj2qHp4wCOQ+mzgA==",
+            "level": 8
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.amazon.com",
-          "publicKey": "H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8",
-          "password": "H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8",
-          "shortId": "",
-          "fingerprint": "chrome"
-        }
+        "network": "tcp"
       }
     },
     {
@@ -407,6 +381,24 @@
             "port": 43558,
             "method": "chacha20-ietf-poly1305",
             "password": "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4=",
+            "level": 8
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp"
+      }
+    },
+    {
+      "tag": "proxy-13",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "174.140.226.228",
+            "port": 45341,
+            "method": "chacha20-ietf-poly1305",
+            "password": "8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v",
             "level": 8
           }
         ]

@@ -4,9 +4,5 @@
 
 vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws93-89e0.ir-learn.com#VLESS 🇨🇦 WS+TLS+UTLS [443]
 
-vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@16.52.223.57:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&alpn=http/1.1&sni=aws12-4383.ir-learn.com&fp=chrome&encryption=none#VLESS 🇨🇦 WS+TLS+UTLS [443]
-
-vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?security=tls&type=ws&path=/Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&alpn=http/1.1&sni=aws12-4383.ir-learn.com&fp=chrome&encryption=none#VLESS 🇨🇦 WS+TLS+UTLS [443]
-
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443?insecure=1&sni=t.me#Hysteria2 🇨🇦 QUIC [443]
 
