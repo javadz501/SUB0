@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&type=raw&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=79ce32eef8138ae8&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro#VLESS 🇮🇳 RAW+REALITY+PBK+SID+VISION+UTLS [443]
+vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=79ce32eef8138ae8&pbk=wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro#VLESS 🇮🇳 REALITY+PBK+SID+VISION+UTLS [443]
 

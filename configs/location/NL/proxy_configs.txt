@@ -8,6 +8,8 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDSm1UQ0N4N0x0dWQ@108.181.122.170:443#SS 🇳
 
 vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vk.ru&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&fp=chrome&type=tcp&allowInsecure=0#VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443]
 
+vless://196beede-f025-40e9-9843-94837d021dcd@5.8.34.15:443?security=reality&type=tcp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=fdf99e88129d7503&pbk=U98P9CypcbX3kw7CtFwn_comcSe4Pxz6XDXep6WIzj0&encryption=none#VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443]
+
 vless://22d17908-8aa4-4d9f-9c06-658cbae52b28@91.84.115.231:443?mode=auto&path=/v2/sync/af2c0c&security=reality&encryption=none&pbk=nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4&fp=firefox&type=xhttp&sni=music.blog-forme.ru&sid=fb3a5f2d4ca346ed#VLESS 🇳🇱 XHTTP+REALITY+PBK+SID+UTLS [443]
 
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
@@ -20,9 +22,9 @@ hysteria2://CnVfXXvMzh@72.56.92.120:443?insecure=1&sni=hys13.wba-pn.ru#Hysteria2
 
 hysteria2://EkF2Yw0Lc7@72.56.16.243:443?insecure=1&sni=hys34.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
 
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.co#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=t.me#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
-hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=hysteria.udpgw.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
 hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
