@@ -2,9 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://094fc5a0-dfbd-4327-917e-3d0b50efb662@129.225.187.42:20000?security=reality&type=tcp&sni=www.intel.com&fp=firefox&sid=37a9409c&pbk=IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8&encryption=none#VLESS 🇯🇵 REALITY+PBK+SID+UTLS [20000]
+vless://094fc5a0-dfbd-4327-917e-3d0b50efb662@129.225.187.42:20000?security=reality&type=tcp&sni=www.intel.com&fp=chrome&sid=37a9409c&pbk=IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8&encryption=none#VLESS 🇯🇵 REALITY+PBK+SID+UTLS [20000]
 
 vless://094fc5a0-dfbd-4327-917e-3d0b50efb662@japan.447503467.xyz:20000?security=reality&type=raw&sni=www.intel.com&fp=chrome&sid=37a9409c&pbk=IzT_axTKdLtbaqO-iOImSqw2y0TWb_fC-WaDCyzSVG8#VLESS 🇯🇵 RAW+REALITY+PBK+SID+UTLS [20000]
-
-vless://1c6a4944-f1a2-4a16-93c8-1a92f9d18d44@8.211.150.75:56697?security=reality&type=raw&sni=aws.amazon.com&fp=chrome&flow=xtls-rprx-vision&pbk=jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8#VLESS 🇯🇵 RAW+REALITY+PBK+VISION+UTLS [56697]
 

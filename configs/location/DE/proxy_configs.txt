@@ -4,8 +4,6 @@
 
 vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:8443?encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&security=reality&sid=9f3c71a2b8d4e5f6&sni=storage.yandex.ru&type=tcp#VLESS 🇩🇪 REALITY+PBK+SID+VISION [8443]
 
-vless://1e475b26-16d7-4436-85b2-de3c2da4f35e@1565446e5c.xorvia.ir:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.65.198.233.167.clients.your-server.de#VLESS 🇩🇪 TLS+VISION+UTLS [443]
-
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@185.199.71.118:555#SS 🇩🇪 2022+BLAKE3 [555]
 
 hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@144.31.148.87:443?insecure=1&sni=replay.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]

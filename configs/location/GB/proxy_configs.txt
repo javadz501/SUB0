@@ -2,11 +2,15 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0574bf4a-8d71-4eb0-898c-e0505d2bcd06@57.128.159.177:443?security=reality&encryption=none&pbk=ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=91caff7495c0#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
+vless://0574bf4a-8d71-4eb0-898c-e0505d2bcd06@57.128.159.177:443?security=reality&encryption=none&pbk=ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=91caff7495c0#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
 
-vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?security=reality&flow=xtls-rprx-vision&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&sid=56cf3d9448b626bf&fp=chrome&sni=fi-outgress.cdn.msemse.ru&type=tcp&headerType=none&host=fi-outgress.cdn.msemse.ru&path=/#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
+vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?security=reality&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&host=fi-outgress.cdn.msemse.ru&fp=chrome&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
 
-vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&fp=firefox&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=firefox&spx=/?TELEGRAM-TOOTFFARANGI &type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#VLESS 🇬🇧 REALITY+PBK+SID+VISION+UTLS [443]
 
 vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?security=tls&encryption=none&sni=aws94-bffb.ir-learn.com&alpn=http/1.1&fp=chrome&type=ws&path=/Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw#VLESS 🇬🇧 WS+TLS+UTLS [443]
+
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206STlTSVNrdW9RRUxXWC9NM2pYbUoyNWpGWlZmZnZPYmp6YVBSYUt6SlFZND06TW1RZmtMTTB5MVB1aTRvMmZwaGxYanlhSjNkVHhhWWpWY1NEZzYrbExYMD0@107.181.134.76:1010#SS 🇬🇧 2022+BLAKE3 [1010]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dHltN2t1ZnZzY2RwMHV5@185.230.137.193:8443#SS 🇬🇧 AEAD [8443]
 
