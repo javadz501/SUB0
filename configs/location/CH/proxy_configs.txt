@@ -2,11 +2,11 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.66:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
+vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.66:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
 
 vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&sid=eb13cdb2a5bce514#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
 
 hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?sni=www.bing.com&path=%2f&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&allow_insecure=1#Hysteria2 🇨🇭 QUIC+OBFS [443]
 
-hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?sni=140.238.213.114&path=%2f&allow_insecure=1#Hysteria2 🇨🇭 QUIC [50160]
+hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?sni=www.bing.com&path=%2f&allow_insecure=1#Hysteria2 🇨🇭 QUIC [50160]
 
