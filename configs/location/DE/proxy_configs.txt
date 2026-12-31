@@ -2,9 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://05b5ec53-db24-43a5-8630-009cca125b43@89.163.239.238:2053?encryption=none&pbk=vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo&sid=2fa414c6dd1189db&security=reality&type=tcp&sni=www.apple.com&fp=chrome#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [2053]
+vless://02f56b3e-0fb0-4ce9-a6fa-fca46fdfcd79@wwww.fervian.ir:443?encryption=none&security=reality&type=xhttp&headerType=none&path=/&mode=auto&sni=www.cloudflare.com&fp=firefox&alpn=h3,h2,http/1.1&pbk=K9gfrPLqa7i0LiikIKrSp6qcUlGsUZ2vRL8at4LFoSs&sid=11e4c4d6bca470a5#VLESS 🇩🇪 XHTTP+REALITY+PBK+SID+UTLS [443]
 
-vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:8443?encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&security=reality&sid=9f3c71a2b8d4e5f6&sni=storage.yandex.ru&type=tcp#VLESS 🇩🇪 REALITY+PBK+SID+VISION [8443]
+vless://05b5ec53-db24-43a5-8630-009cca125b43@89.163.239.238:2053?encryption=none&pbk=vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo&sid=2fa414c6dd1189db&security=reality&type=tcp&sni=www.apple.com&fp=chrome#VLESS 🇩🇪 REALITY+PBK+SID+UTLS [2053]
 
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@185.199.71.118:555#SS 🇩🇪 2022+BLAKE3 [555]
 
@@ -17,6 +17,8 @@ hysteria2://2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f@replay.wwwinternetv
 hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@89.125.156.80:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
 
 hysteria2://2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o@pixelcast.wwwinternetvideo.click:443?insecure=1&sni=pixelcast.wwwinternetvideo.click#Hysteria2 🇩🇪 QUIC [443]
+
+hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?insecure=1&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&sni=api.push.apple.com#Hysteria2 🇩🇪 QUIC+OBFS [31443]
 
 hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?sni=31.76.27.151&path=%2f&obfs=salamander&obfs-password=141bykif4148rtll#Hysteria2 🇩🇪 QUIC+OBFS [48295]
 
