@@ -51,6 +51,7 @@
 | Multi-client output | Generates feeds for Xray, sing-box, and Clash. |
 | Scheduled processing | Runs through GitHub Actions on the configured schedule. |
 | Direct subscriptions | Publishes raw configuration files for direct client import. |
+| Country feed | Publishes one healthy, lowest-latency server for every detected country. |
 
 ## 🔹 Subscription Center
 
@@ -59,6 +60,12 @@
 Feed counts are maintained by the automated pipeline. Counts represent the latest values written to this README; availability and compatibility can change between runs.
 
 <!-- SUB0_COUNTS_START -->
+### Country
+
+| Feed | Format | Servers | Link |
+|:--|:--:|--:|:--:|
+| **Best Server per Country** | `TXT` | Pending first pipeline run | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/country.txt) |
+
 ### Xray
 
 | Feed | Format | Servers | Link |
@@ -90,6 +97,7 @@ Feed counts are maintained by the automated pipeline. Counts represent the lates
 ### Feed profiles
 
 - **Tested** — configurations that passed the pipeline’s available validation checks.
+- **Country** — one best-performing, healthy server per detected country, ranked by median sing-box test latency.
 - **Secure** — a curated output produced by the project’s configured filtering rules. This label is not a security guarantee.
 - **Maximum** — the larger available candidate pool. It is not equivalent to the Tested or Secure feeds.
 

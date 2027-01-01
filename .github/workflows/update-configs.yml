@@ -233,7 +233,8 @@ jobs:
             configs/xray_fragment_loadbalanced_config.json \
             configs/xray_secure_loadbalanced_config.json \
             configs/channel_stats.json \
-            configs/location_cache.json
+            configs/location_cache.json \
+            configs/country.txt
           rm -rf configs/location
           rm -f assets/channel_stats_chart.svg assets/performance_report.html
 
@@ -269,6 +270,7 @@ jobs:
           files=(
             configs/proxy_configs.txt
             configs/proxy_configs_tested.txt
+            configs/country.txt
             configs/location_cache.json
             configs/singbox_configs_all.json
             configs/singbox_configs_tested.json
@@ -354,6 +356,7 @@ jobs:
           git add -- \
             configs/proxy_configs.txt \
             configs/proxy_configs_tested.txt \
+            configs/country.txt \
             configs/location_cache.json \
             configs/singbox_configs_all.json \
             configs/singbox_configs_tested.json \

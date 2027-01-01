@@ -253,6 +253,11 @@ def update_config_with_working_outbounds(config: Dict, working_outbounds: List[D
         return config
 
     working_tags = {ob['tag'] for ob in working_outbounds}
+    working_order = {
+        ob['tag']: index
+        for index, ob in enumerate(working_outbounds)
+        if ob.get('tag')
+    }
 
     new_outbounds = []
 
@@ -284,7 +289,18 @@ def update_config_with_working_outbounds(config: Dict, working_outbounds: List[D
         elif ob.get('tag') in working_tags:
             new_outbounds.append(ob)
 
-    config['outbounds'] = new_outbounds
+    control_types = {'selector', 'urltest', 'direct', 'block', 'dns'}
+    control_outbounds = [
+        ob for ob in new_outbounds if ob.get('type') in control_types
+    ]
+    proxy_outbounds = [
+        ob for ob in new_outbounds if ob.get('type') not in control_types
+    ]
+    proxy_outbounds.sort(
+        key=lambda ob: working_order.get(ob.get('tag'), len(working_order))
+    )
+
+    config['outbounds'] = control_outbounds + proxy_outbounds
     return config
 
 

@@ -110,6 +110,8 @@ else
 fi
 cp configs/singbox_configs_tested.json configs/singbox_configs_all.json
 
+python src/country_selector.py configs/proxy_configs_tested.txt configs/location_cache.json configs/singbox_configs_tested.json configs/country.txt
+
 python src/security_filter.py
 python src/singbox_to_clash.py
 python src/xray_balancer.py
@@ -119,6 +121,7 @@ python src/xray_fragment_balancer.py
 required_files=(
   configs/proxy_configs.txt
   configs/proxy_configs_tested.txt
+  configs/country.txt
   configs/location_cache.json
   configs/singbox_configs_all.json
   configs/singbox_configs_tested.json

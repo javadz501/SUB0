@@ -85,6 +85,7 @@ def count_clash(filename):
 
 def main():
     counts = {
+        "country": count_xray("country.txt"),
         "xray": count_xray(),
         "xray_max": count_xray("proxy_configs_max.txt"),
         "xray_balanced_max": count_xray_json("xray_loadbalanced_config_max.json"),
@@ -105,6 +106,12 @@ def main():
     }
 
     rows = [
+        "### Country",
+        "",
+        "| Feed | Format | Servers | Link |",
+        "|:--|:--:|--:|:--:|",
+        f"| **Best Server per Country** | `TXT` | {counts['country']} | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/country.txt) |",
+        "",
         "### Xray",
         "",
         "| Feed | Format | Servers | Link |",
