@@ -6,15 +6,21 @@ vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.96:443?security=reality&e
 
 vless://06285b43-b428-4512-9e49-715154406d4a@nl-globalcdn.msemse.ru:443?security=reality&encryption=none&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl-globalcdn.msemse.ru&sid=c68cb2aa8432aeb8#VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#SS 🇳🇱 AEAD [443]
+vless://15c0d2a5-7cf7-459d-9bc5-5f661141bd00@185.181.165.172:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&pbk=IzaPcjmstQaKL_JxeVY-y_buKnIb8bBmddOsYSokT0A&sid=69b3801f8bc7f02b#VLESS 🇳🇱 REALITY+PBK+SID+VISION+UTLS [443]
 
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Hysteria2 🇳🇱 QUIC [42848]
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#SS 🇳🇱 2022+BLAKE3 [35264]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM@108.181.124.226:443#SS 🇳🇱 AEAD [443]
 
 hysteria2://BWAFlp8g53@72.56.102.31:443?insecure=1#Hysteria2 🇳🇱 QUIC [443]
 
 hysteria2://CnVfXXvMzh@72.56.92.120:443?insecure=1&sni=hys13.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
 
 hysteria2://EkF2Yw0Lc7@72.56.16.243:443?insecure=1&sni=hys34.wba-pn.ru#Hysteria2 🇳🇱 QUIC [443]
+
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?sni=hysteria.udpgw.com&path=%2f&obfs=salamander&obfs-password=HysteriaHowdy&allow_insecure=1#Hysteria2 🇳🇱 QUIC+OBFS [8443]
+
+hysteria2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?insecure=1&obfs=salamander&obfs-password=HysteriaHowdy&sni=sni-here.com#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
 hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&path=%2f&obfs=salamander&obfs-password=SalamanderNL2026#Hysteria2 🇳🇱 QUIC+OBFS [8443]
 
