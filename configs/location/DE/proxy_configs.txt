@@ -2,9 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&fp=chrome&type=tcp&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [2087]
+vless://0a0f5105-92d5-4718-97f3-3c8818490032@152.53.198.117:443?security=reality&type=tcp&sni=www.tesla.com&fp=firefox&flow=xtls-rprx-vision&sid=a1b2c3d4e5f60718&pbk=g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [443]
 
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206QjNySUpWcFZ6cTM4NTdINEF6RnQxMEdWT3gyTzNHUHg1aXY4ZElRZlExcz0@2.29.15.198:53135#SS 🇩🇪 2022+BLAKE3 [53135]
+vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&fp=chrome&type=tcp&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#VLESS 🇩🇪 REALITY+PBK+SID+VISION+UTLS [2087]
 
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0@185.199.71.118:555#SS 🇩🇪 2022+BLAKE3 [555]
 

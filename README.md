@@ -70,7 +70,7 @@ Feed counts are maintained by the automated pipeline. Counts represent the lates
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `TXT` | 137 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
+| **Tested** | `TXT` | 146 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_tested.txt) |
 | **Maximum** | `TXT` | 749 | [↗ Open feed](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/proxy_configs_max.txt) |
 | **Load-balanced · Maximum** | `JSON` | 611 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/xray_loadbalanced_config_max.json) |
 
@@ -78,17 +78,17 @@ Feed counts are maintained by the automated pipeline. Counts represent the lates
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `JSON` | 45 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
+| **Tested** | `JSON` | 52 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_tested.json) |
 | **Maximum** | `JSON` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_max.json) |
-| **Secure** | `JSON` | 41 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
+| **Secure** | `JSON` | 49 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/singbox_configs_secure.json) |
 
 ### Clash
 
 | Feed | Format | Servers | Link |
 |:--|:--:|--:|:--:|
-| **Tested** | `YAML` | 45 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
+| **Tested** | `YAML` | 52 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_tested.yaml) |
 | **Maximum** | `YAML` | 492 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_max.yaml) |
-| **Secure** | `YAML` | 41 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
+| **Secure** | `YAML` | 49 | [↗ View config](https://raw.githubusercontent.com/javadz501/SUB0/main/configs/clash_configs_secure.yaml) |
 <!-- SUB0_COUNTS_END -->
 
 > [!NOTE]
