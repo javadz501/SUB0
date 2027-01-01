@@ -210,6 +210,23 @@ def parse_trojan(config: str) -> Optional[Dict]:
         'name': unquote(url.fragment) if url.fragment else ''
     }
 
+def _normalize_hysteria2_sni(value: str, fallback: str) -> str:
+    candidate = str(value or '').strip()
+    if not candidate:
+        return fallback
+
+    try:
+        sni_url = urlparse(candidate if '://' in candidate else f'//{candidate.lstrip("/")}')
+        hostname = sni_url.hostname
+    except ValueError:
+        return fallback
+
+    if not hostname or any(char.isspace() for char in hostname):
+        return fallback
+
+    return hostname.lower()
+
+
 def parse_hysteria2(config: str) -> Optional[Dict]:
     if not config or not isinstance(config, str) or not config.startswith(('hysteria2://', 'hy2://')):
         return None
@@ -242,7 +259,7 @@ def parse_hysteria2(config: str) -> Optional[Dict]:
         'port': port,
         'password': password,
         'security': 'tls',
-        'sni': params.get('sni', [url.hostname])[0],
+        'sni': _normalize_hysteria2_sni(params.get('sni', [url.hostname])[0], url.hostname),
         'obfs': params.get('obfs', [''])[0],
         'obfs-password': params.get('obfs-password', [''])[0],
         'insecure': params.get('insecure', ['0'])[0],

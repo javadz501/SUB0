@@ -94,3 +94,30 @@ def test_compute_identity_differs_for_different_uuid():
     link1 = "vless://11111111-1111-1111-1111-111111111111@1.2.3.4:443?security=tls"
     link2 = "vless://22222222-2222-2222-2222-222222222222@1.2.3.4:443?security=tls"
     assert parser.compute_identity(link1) != parser.compute_identity(link2)
+
+def test_parse_hysteria2_normalizes_url_sni_to_hostname():
+    link = "hysteria2://secret@example.com:443?sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys"
+    data = parser.parse_hysteria2(link)
+    assert data is not None
+    assert data['sni'] == 't.me'
+
+
+def test_parse_hysteria2_preserves_plain_sni_hostname():
+    link = "hysteria2://secret@example.com:443?sni=www.microsoft.com"
+    data = parser.parse_hysteria2(link)
+    assert data is not None
+    assert data['sni'] == 'www.microsoft.com'
+
+
+def test_parse_hysteria2_strips_path_from_sni_hostname():
+    link = "hy2://secret@example.com:443?sni=example.net%2Fpath%2Fsegment"
+    data = parser.parse_hysteria2(link)
+    assert data is not None
+    assert data['sni'] == 'example.net'
+
+
+def test_parse_hysteria2_falls_back_when_sni_has_no_hostname():
+    link = "hysteria2://secret@example.com:443?sni=https%3A%2F%2F%2Fpath"
+    data = parser.parse_hysteria2(link)
+    assert data is not None
+    assert data['sni'] == 'example.com'
