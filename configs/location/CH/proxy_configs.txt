@@ -2,7 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.66:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
+vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.149:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
 
-vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&sid=eb13cdb2a5bce514#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
+vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.66:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
+
+vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&encryption=none&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#VLESS 🇨🇭 REALITY+PBK+SID+VISION+UTLS [443]
 
