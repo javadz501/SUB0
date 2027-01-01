@@ -427,7 +427,7 @@ class ConfigFetcher:
     def process_config(self, config: str, channel: ChannelConfig) -> List[str]:
         processed_configs = []
         
-        if config.startswith('hy2://'):
+        if config.startswith(('hy2://', 'hysteria2://')):
             config = self.validator.normalize_hysteria2_protocol(config)
             
         for protocol in self.config.SUPPORTED_PROTOCOLS:
@@ -482,7 +482,7 @@ class ConfigFetcher:
     def balance_protocols(self, configs: List[str]) -> List[str]:
         protocol_configs: Dict[str, List[str]] = {p: [] for p in self.config.SUPPORTED_PROTOCOLS}
         for config in configs:
-            if config.startswith('hy2://'):
+            if config.startswith(('hy2://', 'hysteria2://')):
                 config = self.validator.normalize_hysteria2_protocol(config)
                 
             for protocol in self.config.SUPPORTED_PROTOCOLS:

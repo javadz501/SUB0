@@ -3,7 +3,7 @@ import base64
 import re
 import logging
 from typing import Dict, Optional
-from urllib.parse import urlparse, parse_qs, unquote
+from urllib.parse import urlparse, parse_qs, parse_qsl, urlencode, unquote
 import binascii
 from functools import lru_cache
 
@@ -225,6 +225,36 @@ def _normalize_hysteria2_sni(value: str, fallback: str) -> str:
         return fallback
 
     return hostname.lower()
+
+
+def normalize_hysteria2_config(config: str) -> str:
+    if not isinstance(config, str) or not config.startswith(('hysteria2://', 'hy2://')):
+        return config
+
+    try:
+        url = urlparse(config)
+        if not url.hostname:
+            return config
+
+        query_pairs = parse_qsl(_fix_query_string(url.query), keep_blank_values=True)
+        sni_values = [value for key, value in query_pairs if key.lower() == 'sni']
+        if not sni_values:
+            return config
+
+        normalized_sni = _normalize_hysteria2_sni(sni_values[0], url.hostname)
+        normalized_pairs = []
+        sni_written = False
+        for key, value in query_pairs:
+            if key.lower() == 'sni':
+                if not sni_written:
+                    normalized_pairs.append((key, normalized_sni))
+                    sni_written = True
+            else:
+                normalized_pairs.append((key, value))
+
+        return url._replace(query=urlencode(normalized_pairs)).geturl()
+    except Exception:
+        return config
 
 
 def parse_hysteria2(config: str) -> Optional[Dict]:

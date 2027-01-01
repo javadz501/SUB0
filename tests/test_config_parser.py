@@ -1,4 +1,5 @@
 import config_parser as parser
+import config_validator as validator
 
 
 def test_parse_vless_basic_fields():
@@ -121,3 +122,18 @@ def test_parse_hysteria2_falls_back_when_sni_has_no_hostname():
     data = parser.parse_hysteria2(link)
     assert data is not None
     assert data['sni'] == 'example.com'
+
+def test_normalize_hysteria2_config_removes_source_path_from_sni():
+    link = "hysteria2://secret@example.com:443?sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys&obfs=salamander"
+    normalized = parser.normalize_hysteria2_config(link)
+    assert "oneclickvpnkeys" not in normalized
+    assert "sni=t.me" in normalized
+    assert "obfs=salamander" in normalized
+
+
+def test_normalize_hysteria2_protocol_canonicalizes_alias_and_sni():
+    link = "hy2://secret@example.com:443?sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys"
+    normalized = validator.ConfigValidator.normalize_hysteria2_protocol(link)
+    assert normalized.startswith("hysteria2://")
+    assert "oneclickvpnkeys" not in normalized
+    assert "sni=t.me" in normalized

@@ -47,8 +47,8 @@ class ConfigValidator:
     @staticmethod
     def normalize_hysteria2_protocol(config: str) -> str:
         if config.startswith('hy2://'):
-            return config.replace('hy2://', 'hysteria2://', 1)
-        return config
+            config = config.replace('hy2://', 'hysteria2://', 1)
+        return parser.normalize_hysteria2_config(config)
 
     @staticmethod
     def is_vmess_config(config: str) -> bool:
