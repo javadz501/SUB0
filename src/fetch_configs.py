@@ -186,8 +186,8 @@ class ConfigFetcher:
             except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
                 if attempt == self.config.MAX_RETRIES - 1:
                     logger.error(
-                        "Failed to fetch %s after %s attempts: %s",
-                        url, self.config.MAX_RETRIES, exc
+                        "Failed to fetch configured source after %s attempts (%s)",
+                        self.config.MAX_RETRIES, type(exc).__name__
                     )
                     return None
                 wait_time = min(self.config.RETRY_DELAY * backoff, 60)
@@ -263,7 +263,7 @@ class ConfigFetcher:
                 return None
             tree = tree_response.json().get("tree", [])
         except (requests.RequestException, ValueError) as exc:
-            logger.warning(f"Could not discover config files in GitHub repository {owner}/{repo}: {exc}")
+            logger.warning("Could not discover config files in a configured GitHub source (%s)", type(exc).__name__)
             return None
 
         extensions = (".txt", ".yaml", ".yml", ".json", ".conf", ".list", ".sub")
@@ -286,7 +286,7 @@ class ConfigFetcher:
         candidates.sort(key=lambda item: (-item[0], item[2], item[1]))
         selected = candidates[:10]
         if not selected:
-            logger.warning(f"No likely config files found in GitHub repository {owner}/{repo}")
+            logger.warning("No likely config files found in a configured GitHub source")
             return None
 
         texts = []
@@ -301,12 +301,12 @@ class ConfigFetcher:
                 if content and not content.lstrip().lower().startswith(("<!doctype html", "<html")):
                     total_bytes += len(content.encode("utf-8", errors="ignore"))
                     if total_bytes > 5_000_000:
-                        logger.warning(f"Stopped reading {owner}/{repo}: 5 MB source limit reached")
+                        logger.warning("Stopped reading a configured GitHub source: 5 MB limit reached")
                         break
                     texts.append(content)
-                    logger.info(f"Fetched GitHub config candidate: {owner}/{repo}/{path}")
+                    logger.info("Fetched a GitHub config candidate from a configured source")
             except requests.RequestException as exc:
-                logger.warning(f"Failed to fetch {owner}/{repo}/{path}: {exc}")
+                logger.warning("Failed to fetch a GitHub config candidate from a configured source (%s)", type(exc).__name__)
         return "\n".join(texts) if texts else None
 
     def fetch_configs_from_source(self, channel: ChannelConfig) -> List[str]:
@@ -420,7 +420,7 @@ class ConfigFetcher:
             self.config.adjust_protocol_limits(channel)
         else:
             self.config.update_channel_stats(channel, False)
-            logger.warning("Not enough configs found at %s: %s configs", safe_url_label(channel.url), len(configs))
+            logger.warning("Not enough configs found in configured source: %s configs", len(configs))
         
         return configs
 
@@ -523,7 +523,7 @@ class ConfigFetcher:
         total_channels = len(enabled_channels)
         
         for idx, channel in enumerate(enabled_channels, 1):
-            logger.info("Fetching configs from %s (%s/%s)", safe_url_label(channel.url), idx, total_channels)
+            logger.info("Fetching configured source (%s/%s)", idx, total_channels)
             channel_configs = self.fetch_configs_from_source(channel)
             all_configs.extend(channel_configs)
             
@@ -580,7 +580,7 @@ def save_channel_stats(config: ProxyConfig, total_saved: int = None):
         
         for channel in config.SOURCE_URLS:
             channel_stats = {
-                'url': channel.url,
+                'url': f"Source {len(stats['channels']) + 1:02d}",
                 'enabled': channel.enabled,
                 'metrics': {
                     'total_configs': channel.metrics.total_configs,
