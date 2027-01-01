@@ -6,10 +6,11 @@ import sys
 from urllib.parse import urlparse
 from dataclasses import dataclass
 import logging
+import json
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'settings'))
 from user_settings import (
-    SOURCE_URLS, USE_MAXIMUM_POWER, SPECIFIC_CONFIG_COUNT, ENABLED_PROTOCOLS,
+    USE_MAXIMUM_POWER, SPECIFIC_CONFIG_COUNT, ENABLED_PROTOCOLS,
     MAX_CONFIG_AGE_DAYS, ENABLE_XRAY_TESTER, XRAY_TESTER_MAX_WORKERS,
     XRAY_TESTER_TIMEOUT_SECONDS, XRAY_TESTER_URLS, XRAY_TESTER_ROUNDS,
     XRAY_TESTER_BATCH_SIZE, ENABLE_SINGBOX_TESTER, SINGBOX_TESTER_MAX_WORKERS,
@@ -104,7 +105,16 @@ class ProxyConfig:
         
         self.LOCATION_APIS = LOCATION_APIS
 
-        initial_urls = [ChannelConfig(url=url) for url in SOURCE_URLS]
+        raw_sources = os.environ.get('SOURCE_URLS_JSON')
+        if not raw_sources:
+            raise RuntimeError('SOURCE_URLS_JSON is required; configure the GitHub Actions secret.')
+        try:
+            source_urls = json.loads(raw_sources)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError('SOURCE_URLS_JSON must contain a valid JSON array.') from exc
+        if not isinstance(source_urls, list) or not source_urls or not all(isinstance(url, str) and url.strip() for url in source_urls):
+            raise RuntimeError('SOURCE_URLS_JSON must be a non-empty JSON array of URL strings.')
+        initial_urls = [ChannelConfig(url=url) for url in source_urls]
         self.SOURCE_URLS = self._remove_duplicate_urls(initial_urls)
         self.SUPPORTED_PROTOCOLS = self._initialize_protocols()
         self._initialize_settings()
