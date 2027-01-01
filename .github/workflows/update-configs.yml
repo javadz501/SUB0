@@ -36,6 +36,7 @@ jobs:
     env:
       GENERATE_MAX_CONFIGS: ${{ github.event_name == 'workflow_dispatch' && inputs.generate_max_configs || 'false' }}
       PUBLISH_OUTPUTS: ${{ github.event_name != 'push' }}
+      SOURCE_URLS_JSON: ${{ secrets.SOURCE_URLS_JSON }}
     steps:
       - name: Checkout repository without external actions
         shell: bash
