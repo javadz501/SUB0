@@ -1,66 +1,6 @@
 # Please modify the settings below according to your needs.
 
-# List of source URLs to fetch proxy configurations from.
-# Add or remove URLs as needed. All URLs in this list are automatically enabled.
-SOURCE_URLS = [
-    "https://raw.githubusercontent.com/imegabiz/mahsa-subscription-exporter/main/configs.txt",
-    "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/32.1.txt",
-    "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt",
-    "https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_universal.txt",
-    "https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix",
-    "https://raw.githubusercontent.com/Ashkan-m/v2ray/main/Sub.txt",
-    "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html",
-    "https://t.me/s/persianvpnhub",
-
-    # User-provided Subscription Endpoints
-    "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt#Patterniha-F",
-    "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt",
-    "https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/mihomo.yaml",
-    "https://raw.githubusercontent.com/10ium/free-config/refs/heads/main/free-mihomo-sub/MKB.yaml",
-    "https://raw.githubusercontent.com/10ium/free-config/refs/heads/main/free-mihomo-sub/test.yaml",
-
-    # User-provided Website Endpoints
-    "https://openproxylist.com/v2ray",
-    "https://shadowmere.xyz/api/sub",
-
-    # User-provided Telegram Channel Endpoints
-    "https://t.me/s/v2cnf",
-    "https://t.me/s/freeclashyaml",
-    "https://t.me/s/prrofile_purple",
-    "https://t.me/s/Capoit",
-    "https://t.me/s/ConfigWireguard",
-    "https://t.me/s/shadowsockskeys",
-    "https://t.me/s/An0nymousTeam",
-    "https://t.me/s/DeamNet_proxy",
-    "https://t.me/s/Avkeys",
-    "https://t.me/s/VPNBaz",
-    "https://t.me/s/oneclickvpnkeys",
-
-    # User-provided GitHub Repositories; The Fetcher Discovers Likely Config Files Automatically
-    "https://github.com/0xRadikal/Free-v2ray-Configs",
-    "https://github.com/itsyebekhe/PSG",
-    "https://github.com/Delta-Kronecker/V2ray-Config",
-    "https://github.com/mahsanet/MahsaFreeConfig",
-    "https://github.com/4n0nymou3/multi-proxy-config-fetcher",
-    "https://github.com/roosterkid/openproxylist",
-    "https://github.com/arshiacomplus/v2rayExtractor",
-    "https://github.com/ShadowException/VPN",
-    "https://github.com/zieng2/wl",
-    "https://github.com/v2FreeHub/v2hub-configs",
-    "https://github.com/prominbro/sub",
-    "https://github.com/Mahdi0024/ProxyCollector",
-    "https://github.com/luxxuria/harvester",
-    "https://github.com/barry-far/v2ray-config",
-    "https://github.com/Epodonios/v2ray-configs",
-    "https://github.com/ebrasha/free-v2ray-public-list",
-    "https://github.com/MatinGhanbari/v2ray-configs",
-    "https://github.com/SoliSpirit/v2ray-configs",
-    "https://github.com/ripaojiedian/freenode",
-    "https://github.com/Pawdroid/Free-servers",
-    "https://github.com/Leon406/SubCrawler",
-    "https://github.com/ermaozi/get_subscribe",
-    "https://github.com/peasoft/NoMoreWalls",
-]
+# Source URLs are supplied at runtime through SOURCE_URLS_JSON.
 
 # Default collection mode. The workflow invokes a separate maximum-power pass
 # with --maximum-power while preserving this standard-mode default.
