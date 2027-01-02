@@ -2,5 +2,9 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
+vless://029811ae-b7bd-4184-beda-81da0cdb1f25@168.110.7.136:443?security=reality&type=tcp&sni=www.microsoft.com&fp=firefox&flow=xtls-rprx-vision&sid=e6130a07&pbk=QAV-C5tzBFhLPUsexbK77xal8QFZiT918gS1WXcIbmw#VLESS 🇯🇵 REALITY+PBK+SID+VISION+UTLS [443]
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@104.105.137.70:1081#SS 🇯🇵 AEAD [1081]
+
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#SS 🇯🇵 AEAD [1081]
 

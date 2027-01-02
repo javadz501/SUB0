@@ -2,10 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?path=/Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws93-89e0.ir-learn.com#VLESS 🇨🇦 WS+TLS+UTLS [443]
-
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206RHk1NDFIeGJKTngxRHltc3o5Wm16N3ZGZ1I4aTNvNDQ2aEQ4c3hPS2RoOD0@ca-mn-002.superfast-vpn.com:31358#SS 🇨🇦 2022+BLAKE3 [31358]
-
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443?insecure=1&sni=t.me#Hysteria2 🇨🇦 QUIC [443]
 
 hysteria2://capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&sni=vpn.local#Hysteria2 🇨🇦 QUIC+OBFS [8444]
